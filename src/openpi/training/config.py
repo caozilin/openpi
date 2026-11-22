@@ -24,6 +24,7 @@ import openpi.policies.droid_policy as droid_policy
 import openpi.policies.franka_mujoco_policy as franka_mujoco_policy
 import openpi.policies.libero_policy as libero_policy
 from openpi.shared import franka_mujoco_dataset as _franka_dataset
+from openpi.shared import tasktol_real_dataset as _tasktol_real_dataset
 import openpi.shared.download as _download
 import openpi.shared.normalize as _normalize
 import openpi.training.droid_rlds_dataset as droid_rlds_dataset
@@ -440,6 +441,24 @@ class LeRobotFrankaMujocoDataConfig(DataConfigFactory):
 
 
 @dataclasses.dataclass(frozen=True)
+class LeRobotTaskTolRealDataConfig(LeRobotFrankaMujocoDataConfig):
+    """Read the labeled real export with either action-only or joint supervision."""
+
+    joint_task_tolerance: bool = True
+
+    @override
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        config = super().create(assets_dirs, model_config)
+        if not self.joint_task_tolerance and config.norm_stats is not None:
+            action_stats = config.norm_stats["actions"]
+            for field in ("mean", "std", "q01", "q99"):
+                values = getattr(action_stats, field)
+                if values is not None and values.shape != (franka_mujoco_policy.ACTION_DIM,):
+                    raise ValueError(f"Real TaskTol action-only normalization {field} must have shape (7,), got {values.shape}")
+        return dataclasses.replace(config, source_schema=_tasktol_real_dataset.SOURCE_SCHEMA)
+
+
+@dataclasses.dataclass(frozen=True)
 class RLDSDroidDataConfig(DataConfigFactory):
     """
     Config for training on DROID, using RLDS data format (for efficient training on larger datasets).
@@ -656,6 +675,8 @@ class TrainConfig:
     # eg. if total device is 4 and fsdp devices is 2; then the model will shard to 2 devices and run
     # data parallel between 2 groups of devices.
     fsdp_devices: int = 1
+    # When set, JAX training requires exactly this many visible devices.
+    expected_device_count: int | None = None
 
     @property
     def assets_dirs(self) -> pathlib.Path:
@@ -694,6 +715,8 @@ class TrainConfig:
     def __post_init__(self) -> None:
         if self.resume and self.overwrite:
             raise ValueError("Cannot resume and overwrite at the same time.")
+        if self.expected_device_count is not None and self.expected_device_count < 1:
+            raise ValueError("expected_device_count must be positive")
         if self.validation_num_batches < 1:
             raise ValueError("validation_num_batches must be positive.")
         if not (math.isfinite(self.validation_batch_size_factor) and self.validation_batch_size_factor > 0):
@@ -907,6 +930,36 @@ _CONFIGS = [
         weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi05_base/params"),
         pytorch_weight_path="/path/to/your/pytorch_weight_path",
         num_train_steps=30_000,
+    ),
+    # Legacy real-Franka checkpoints, including franka_lora_v2/20000.
+    TrainConfig(
+        name="pi05_franka_lora",
+        model=pi0_config.Pi0Config(
+            pi05=True,
+            action_horizon=10,
+            discrete_state_input=False,
+            paligemma_variant="gemma_2b_lora",
+            action_expert_variant="gemma_300m_lora",
+        ),
+        data=LeRobotLiberoDataConfig(
+            repo_id="caozilin/my_franka_dataset",
+            base_config=DataConfig(prompt_from_task=True),
+            extra_delta_transform=False,
+        ),
+        batch_size=24,
+        optimizer=_optimizer.AdamW(clip_gradient_norm=1.0),
+        weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi05_base/params"),
+        pytorch_weight_path="/path/to/your/pytorch_weight_path",
+        num_train_steps=30_000,
+        save_interval=1000,
+        keep_period=5000,
+        fsdp_devices=1,
+        freeze_filter=pi0_config.Pi0Config(
+            pi05=True,
+            paligemma_variant="gemma_2b_lora",
+            action_expert_variant="gemma_300m_lora",
+        ).get_freeze_filter(),
+        ema_decay=None,
     ),
     TrainConfig(
         name="pi05_libero_reconstructed_nostate_6gpu_bs72",
@@ -1358,6 +1411,65 @@ _CONFIGS.extend(
 # Keep the pretrained 32-D model interface and 13-D effective-target statistics.
 # The mix is prepared in the dataset; require its repo_id instead of guessing one.
 _TASKTOL_JOINT32_BASE = next(config for config in _CONFIGS if config.name == "pi05_franka_mujoco_joint32")
+_TASKTOL_REAL_TOKENS_BASE = dataclasses.replace(
+    _TASKTOL_JOINT32_BASE,
+    name="pi05_tasktol_real_tolerance_tokens",
+    project_name="openpi-tasktol",
+    model=dataclasses.replace(_TASKTOL_JOINT32_BASE.model, tolerance_tokens=True),
+    data=LeRobotTaskTolRealDataConfig(
+        repo_id=_tasktol_real_dataset.REPO_ID,
+        lerobot_dataset_root=f"data/lerobot/{_tasktol_real_dataset.REPO_ID}",
+        base_config=DataConfig(prompt_from_task=True),
+    ),
+)
+_CONFIGS.append(_TASKTOL_REAL_TOKENS_BASE)
+
+# Share the real dataset, initialization, training budget, and TTC curriculum.
+_TASKTOL_REAL_TTC_5K = dataclasses.replace(
+    _TASKTOL_REAL_TOKENS_BASE,
+    model=dataclasses.replace(
+        _TASKTOL_REAL_TOKENS_BASE.model,
+        discrete_state_input=False,
+        ttc=dataclasses.replace(_TASKTOL_REAL_TOKENS_BASE.model.ttc, enabled=True),
+    ),
+    batch_size=96,
+    num_workers=8,
+    num_train_steps=5_000,
+    lr_schedule=_optimizer.CosineDecaySchedule(
+        warmup_steps=0,
+        peak_lr=5e-5,
+        decay_steps=5_000,
+        decay_lr=5e-6,
+    ),
+    log_interval=10,
+    save_interval=1_000,
+    keep_period=1_000,
+    fsdp_devices=4,
+    expected_device_count=4,
+    swanlab_enabled=True,
+    swanlab_mode="online",
+    swanlab_workspace="caozilin",
+)
+_CONFIGS.extend(
+    [
+        dataclasses.replace(
+            _TASKTOL_REAL_TTC_5K,
+            name="pi05_tasktol_real_original_ttc_4gpu_bs96_5k",
+            exp_name="TaskTol_real_original_ttc_4x4090_bs96_5k",
+            model=dataclasses.replace(
+                _TASKTOL_REAL_TTC_5K.model,
+                tolerance_tokens=False,
+                action_loss_groups=(("action", 0, 7, 1.0),),
+            ),
+            data=dataclasses.replace(_TASKTOL_REAL_TTC_5K.data, joint_task_tolerance=False),
+        ),
+        dataclasses.replace(
+            _TASKTOL_REAL_TTC_5K,
+            name="pi05_tasktol_real_tokens_ttc_4gpu_bs96_5k",
+            exp_name="TaskTol_real_tokens_ttc_4x4090_bs96_5k",
+        ),
+    ]
+)
 _CONFIGS.append(
     dataclasses.replace(
         _TASKTOL_JOINT32_BASE,

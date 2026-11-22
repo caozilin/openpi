@@ -17,6 +17,7 @@ import torch
 
 import openpi.models.model as _model
 from openpi.shared import franka_mujoco_dataset as _franka_dataset
+from openpi.shared import tasktol_real_dataset as _tasktol_real_dataset
 import openpi.training.config as _config
 from openpi.training.droid_rlds_dataset import DroidRldsDataset
 import openpi.transforms as _transforms
@@ -280,6 +281,8 @@ def create_torch_dataset(
             _franka_dataset.validate_export_info(
                 dataset_meta.info, joint_task_tolerance="rotation_tolerance" in data_config.action_sequence_keys,
             )
+        elif data_config.source_schema == _tasktol_real_dataset.SOURCE_SCHEMA:
+            _tasktol_real_dataset.validate_export_info(dataset_meta.info)
     delta_timestamps = {
         key: [t / dataset_meta.fps for t in range(action_horizon)] for key in data_config.action_sequence_keys
     }

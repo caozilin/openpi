@@ -288,9 +288,12 @@ def main(config: _config.TrainConfig):
     init_logging()
     logging.info(f"Running on: {platform.node()}")
 
-    if config.batch_size % jax.device_count() != 0:
+    device_count = jax.device_count()
+    if config.expected_device_count is not None and device_count != config.expected_device_count:
+        raise ValueError(f"{config.name} requires {config.expected_device_count} visible devices, found {device_count}.")
+    if config.batch_size % device_count != 0:
         raise ValueError(
-            f"Batch size {config.batch_size} must be divisible by the number of devices {jax.device_count()}."
+            f"Batch size {config.batch_size} must be divisible by the number of devices {device_count}."
         )
 
     jax.config.update("jax_compilation_cache_dir", str(epath.Path("~/.cache/jax").expanduser()))
