@@ -13,6 +13,7 @@ from openpi.models import rtc
 import openpi.models.gemma as _gemma
 import openpi.models.siglip as _siglip
 from openpi.shared import array_typing as at
+from openpi.training import sharding
 
 logger = logging.getLogger("openpi")
 
@@ -70,6 +71,16 @@ def _grouped_action_loss_with_breakdown(
             "batch/reweighted_action_fraction": reweighted.astype(weight.dtype),
         })
     return total, breakdown
+
+
+def _paired_rows(values):
+    groups = sharding.activation_sharding_constraint(values.reshape(-1, 5, *values.shape[1:]))
+    return sharding.activation_sharding_constraint(groups[:, 4])
+
+
+def _mean_valid_per_sample(loss, valid):
+    per_sample = jnp.sum(jnp.where(valid, loss, 0.0), axis=-1) / jnp.maximum(valid.sum(axis=-1), 1)
+    return jnp.mean(per_sample)
 
 
 def make_attn_mask(input_mask, mask_ar):
@@ -252,6 +263,61 @@ class Pi0(_model.BaseModel):
     def sample_noise(self, key, shape):
         return jax.random.normal(key, shape)
 
+    def _flow_velocity(self, observation, noisy_actions, model_time):
+        prefix_tokens, prefix_mask, prefix_ar_mask = self.embed_prefix(observation)
+        suffix_tokens, suffix_mask, suffix_ar_mask, adarms_cond = self.embed_suffix(observation, noisy_actions, model_time)
+        input_mask = jnp.concatenate([prefix_mask, suffix_mask], axis=1)
+        ar_mask = jnp.concatenate([prefix_ar_mask, suffix_ar_mask], axis=0)
+        attn_mask = make_attn_mask(input_mask, ar_mask)
+        positions = jnp.cumsum(input_mask, axis=1) - 1
+        (_, suffix_out), _ = self.PaliGemma.llm(
+            [prefix_tokens, suffix_tokens], mask=attn_mask, positions=positions, adarms_cond=[None, adarms_cond]
+        )
+        return self.project_suffix(suffix_out)
+
+    def _sample_flow(self, rng, shape):
+        preprocess_rng, noise_rng, time_rng = jax.random.split(rng, 3)
+        noise = self.sample_noise(noise_rng, shape)
+        time = jax.random.beta(time_rng, 1.5, 1, shape[:-2]) * 0.999 + 0.001
+        return preprocess_rng, noise, time
+
+    def compute_tolerance_flow_alignment(
+        self, rng, nominal, actions, tolerance, *, training_step, total_training_steps,
+    ):
+        if not self.pi05 or not self.ttc.enabled or actions.shape[0] != 5 * tolerance.state.shape[0]:
+            raise ValueError("Flow alignment requires pi0.5 TTC and one pair per five nominal samples.")
+        preprocess_rng, noise, time = self._sample_flow(rng, actions.shape)
+        nominal = _model.preprocess_observation(preprocess_rng, nominal, train=True)
+        tolerance = _model.preprocess_observation(jax.random.fold_in(rng, 732), tolerance, train=True)
+        alpha = rtc.curriculum_alpha(training_step, total_training_steps, self.ttc)
+        probabilities = rtc.delay_probabilities(alpha, self.ttc)
+        delays = rtc.sample_delays(jax.random.fold_in(rng, 731), actions.shape[:-2], probabilities)
+        noisy_actions, target, token_time, valid = rtc.flow_inputs(actions, noise, time, delays)
+
+        nominal_velocity = self._flow_velocity(nominal, noisy_actions, token_time).astype(jnp.float32)
+        tolerance_velocity = self._flow_velocity(
+            tolerance, _paired_rows(noisy_actions), _paired_rows(token_time),
+        ).astype(jnp.float32)
+        anchor = _paired_rows(jax.lax.stop_gradient(nominal_velocity))
+        fm, fm_groups = _grouped_action_loss_with_breakdown(
+            jnp.square(nominal_velocity - target), self.action_loss_groups,
+        )
+        consistency, cons_groups = _grouped_action_loss_with_breakdown(
+            jnp.square(tolerance_velocity - anchor), self.action_loss_groups,
+        )
+        paired_valid = _paired_rows(valid)
+        fm_loss = _mean_valid_per_sample(fm, valid)
+        cons_loss = _mean_valid_per_sample(consistency, paired_valid)
+        return (fm_loss, cons_loss), {
+            **{name: _mean_valid_per_sample(value, valid) for name, value in fm_groups.items()},
+            **{f"consistency/{name}": _mean_valid_per_sample(value, paired_valid)
+               for name, value in cons_groups.items()},
+            "ttc/alpha": alpha,
+            "ttc/delay_mean": jnp.mean(delays.astype(jnp.float32)),
+            **{f"ttc/delay_{delay}_fraction": jnp.mean((delays == delay).astype(jnp.float32))
+               for delay in range(len(self.ttc.target_delay_probabilities))},
+        }
+
     @override
     def compute_loss(
         self, rng: at.KeyArrayLike, observation: _model.Observation, actions: _model.Actions, *, train: bool = False,
@@ -267,31 +333,16 @@ class Pi0(_model.BaseModel):
         self, rng: at.KeyArrayLike, observation: _model.Observation, actions: _model.Actions, *, train: bool = False,
         training_step: at.Int[at.Array, ""] | int | None = None, total_training_steps: int | None = None
     ) -> tuple[at.Float[at.Array, "*b ah"], dict[str, at.Array]]:
-        preprocess_rng, noise_rng, time_rng = jax.random.split(rng, 3)
+        preprocess_rng, noise, time = self._sample_flow(rng, actions.shape)
         observation = _model.preprocess_observation(preprocess_rng, observation, train=train)
 
         batch_shape = actions.shape[:-2]
-        noise = self.sample_noise(noise_rng, actions.shape)
-        time = jax.random.beta(time_rng, 1.5, 1, batch_shape) * 0.999 + 0.001
         time_expanded = time[..., None, None]
         x_t = time_expanded * noise + (1 - time_expanded) * actions
         u_t = noise - actions
 
-        def velocity(noisy_actions, model_time):
-            # One forward pass of image/language prefix and action suffix.
-            prefix_tokens, prefix_mask, prefix_ar_mask = self.embed_prefix(observation)
-            suffix_tokens, suffix_mask, suffix_ar_mask, adarms_cond = self.embed_suffix(observation, noisy_actions, model_time)
-            input_mask = jnp.concatenate([prefix_mask, suffix_mask], axis=1)
-            ar_mask = jnp.concatenate([prefix_ar_mask, suffix_ar_mask], axis=0)
-            attn_mask = make_attn_mask(input_mask, ar_mask)
-            positions = jnp.cumsum(input_mask, axis=1) - 1
-            (prefix_out, suffix_out), _ = self.PaliGemma.llm(
-                [prefix_tokens, suffix_tokens], mask=attn_mask, positions=positions, adarms_cond=[None, adarms_cond]
-            )
-            return self.project_suffix(suffix_out)
-
         def losses(noisy_actions, model_time):
-            squared_error = jnp.square(velocity(noisy_actions, model_time) - u_t)
+            squared_error = jnp.square(self._flow_velocity(observation, noisy_actions, model_time) - u_t)
             return _grouped_action_loss_with_breakdown(
                 squared_error, self.action_loss_groups, observation.action_loss_weight
             )

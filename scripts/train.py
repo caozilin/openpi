@@ -114,12 +114,49 @@ def init_train_state(
     return train_state, state_sharding
 
 
+def flow_alignment_gradients(config, model_def, frozen, trainable, rng, step, batch):
+    nominal, actions, tolerance = batch
+
+    def losses(params):
+        model = nnx.merge(model_def, frozen, params)
+        model.train()
+        return model.compute_tolerance_flow_alignment(
+            rng, nominal, actions, tolerance, training_step=step, total_training_steps=config.num_train_steps,
+        )
+
+    (fm, consistency), pullback, info = jax.vjp(losses, trainable, has_aux=True)
+    completed_step = step + 1
+    weight = jnp.clip((completed_step - 2000) / 1000.0, 0.0, 1.0)
+    one, zero = jnp.ones_like(fm), jnp.zeros_like(fm)
+    log_step = (completed_step % config.log_interval == 0) | (completed_step == config.num_train_steps)
+
+    def gradients_with_norms():
+        fm_grads, = pullback((one, zero))
+        cons_grads, = pullback((zero, one))
+        grads = jax.tree.map(lambda main, cons: main + weight * cons, fm_grads, cons_grads)
+        return grads, optax.global_norm(fm_grads), optax.global_norm(cons_grads)
+
+    def joint_gradients():
+        grads, = pullback((one, weight))
+        return grads, zero, zero
+
+    grads, fm_norm, cons_norm = jax.lax.cond(log_step, gradients_with_norms, joint_gradients)
+    return fm + weight * consistency, {
+        **info,
+        "loss/fm": fm,
+        "loss/consistency": consistency,
+        "alignment/lambda": weight,
+        "grad_norm/fm": fm_norm,
+        "grad_norm/consistency": cons_norm,
+    }, grads
+
+
 @at.typecheck
 def train_step(
     config: _config.TrainConfig,
     rng: at.KeyArrayLike,
     state: training_utils.TrainState,
-    batch: tuple[_model.Observation, _model.Actions],
+    batch: _data_loader.TrainingBatch,
 ) -> tuple[training_utils.TrainState, dict[str, at.Array]]:
     model = nnx.merge(state.model_def, state.params)
     model.train()
@@ -138,15 +175,18 @@ def train_step(
         return jnp.mean(chunked_loss), loss_info
 
     train_rng = jax.random.fold_in(rng, state.step)
-    observation, actions = batch
-
-    # Filter out frozen params.
-    diff_state = nnx.DiffState(0, config.trainable_filter)
-    (loss, loss_info), grads = nnx.value_and_grad(loss_fn, argnums=diff_state, has_aux=True)(
-        model, train_rng, observation, actions
-    )
-
-    params = state.params.filter(config.trainable_filter)
+    if config.tolerance_flow_alignment:
+        params, frozen = state.params.split(config.trainable_filter, ...)
+        loss, loss_info, grads = flow_alignment_gradients(
+            config, state.model_def, frozen, params, train_rng, state.step, batch,
+        )
+    else:
+        observation, actions = batch
+        diff_state = nnx.DiffState(0, config.trainable_filter)
+        (loss, loss_info), grads = nnx.value_and_grad(loss_fn, argnums=diff_state, has_aux=True)(
+            model, train_rng, observation, actions
+        )
+        params = state.params.filter(config.trainable_filter)
     updates, new_opt_state = state.tx.update(grads, state.opt_state, params)
     new_params = optax.apply_updates(params, updates)
 
@@ -372,8 +412,13 @@ def main(config: _config.TrainConfig):
         step_metrics = {}
         infos.append(info)
         if completed_step % config.log_interval == 0 or completed_step == config.num_train_steps:
-            stacked_infos = common_utils.stack_forest(infos)
+            snapshot = {key: info[key] for key in ("grad_norm/fm", "grad_norm/consistency", "alignment/lambda")
+                        if key in info}
+            stacked_infos = common_utils.stack_forest(
+                [{key: value for key, value in item.items() if key not in snapshot} for item in infos]
+            )
             reduced_info = jax.device_get(jax.tree.map(jnp.mean, stacked_infos))
+            reduced_info.update(jax.device_get(snapshot))
             info_str = ", ".join(f"{k}={v:.4f}" for k, v in reduced_info.items())
             pbar.write(f"Step {completed_step}: {info_str}")
             step_metrics.update({key: float(value) for key, value in reduced_info.items()})

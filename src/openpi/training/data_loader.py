@@ -1,4 +1,5 @@
 from collections.abc import Iterator, Sequence
+import hashlib
 import json
 import logging
 import multiprocessing
@@ -23,6 +24,9 @@ from openpi.training.droid_rlds_dataset import DroidRldsDataset
 import openpi.transforms as _transforms
 
 T_co = TypeVar("T_co", covariant=True)
+TrainingBatch = tuple[_model.Observation, _model.Actions] | tuple[
+    _model.Observation, _model.Actions, _model.Observation
+]
 
 
 class Dataset(Protocol[T_co]):
@@ -54,6 +58,93 @@ class DataLoader(Protocol[T_co]):
 
     def __iter__(self) -> Iterator[T_co]:
         raise NotImplementedError("Subclasses of DataLoader should implement __iter__.")
+
+
+def _flow_alignment_indices(root: pathlib.Path, dataset_length: int) -> tuple[np.ndarray, np.ndarray]:
+    meta = root / "meta"
+    index = json.loads((meta / "flow_alignment.json").read_text())
+    journal = (meta / "conversion_state.jsonl").read_bytes()
+    if (
+        index["version"] != 1
+        or index["status"] != "verified"
+        or index["journal_sha256"] != hashlib.sha256(journal).hexdigest()
+    ):
+        raise ValueError("Flow-alignment index does not match the conversion journal; rerun the dataset audit.")
+    episodes = [json.loads(line) for line in (meta / "episodes.jsonl").read_text().splitlines()]
+    lengths = [episode["length"] for episode in episodes]
+    starts = np.cumsum([0, *lengths], dtype=np.int64)
+    if starts[-1] != dataset_length:
+        raise ValueError("Flow-alignment episode lengths do not match the dataset.")
+    seen = set()
+    unpaired, paired = [], []
+    for row in index["rows"]:
+        variants = [row["nominal"]]
+        if "tolerance" in row:
+            variants.append(row["tolerance"])
+        ranges = []
+        for variant in variants:
+            episode = variant["episode"]
+            if (
+                not 0 <= episode < len(lengths)
+                or episode in seen
+                or starts[episode] != variant["start"]
+                or lengths[episode] != variant["frames"]
+            ):
+                raise ValueError("Invalid flow-alignment episode range.")
+            seen.add(episode)
+            ranges.append(np.arange(starts[episode], starts[episode + 1], dtype=np.int64))
+        if len(ranges) == 2:
+            paired.append(np.stack(ranges, axis=-1))
+        else:
+            unpaired.append(ranges[0])
+    if len(seen) != len(lengths) or not unpaired or not paired:
+        raise ValueError("Flow-alignment index must cover all episodes and include both strata.")
+    return np.concatenate(unpaired), np.concatenate(paired)
+
+
+class _FlowAlignmentDataset:
+    def __init__(self, dataset):
+        self.dataset = dataset
+
+    def __len__(self):
+        return len(self.dataset)
+
+    def __getitem__(self, indices):
+        nominal, tolerance = indices
+        return self.dataset[nominal], None if tolerance is None else self.dataset[tolerance]
+
+
+class _FlowAlignmentBatchSampler:
+    def __init__(self, unpaired, paired, batch_size, *, shuffle, seed):
+        self.unpaired = unpaired
+        self.paired = paired
+        self.pair_count = batch_size // 5
+        self.shuffle = shuffle
+        self.rng = np.random.default_rng(seed)
+        if batch_size < 5 or batch_size % 5 or not len(self):
+            raise ValueError("Flow alignment needs a full 4:1 stratified batch.")
+
+    def __len__(self):
+        return min(len(self.unpaired) // (self.pair_count * 4), len(self.paired) // self.pair_count)
+
+    def __iter__(self):
+        nominal = self.rng.permutation(self.unpaired) if self.shuffle else self.unpaired
+        pairs = self.rng.permutation(self.paired) if self.shuffle else self.paired
+        for batch in range(len(self)):
+            start = batch * self.pair_count
+            indices = []
+            for pair_index in range(start, start + self.pair_count):
+                indices.extend((int(row), None) for row in nominal[pair_index * 4 : (pair_index + 1) * 4])
+                paired_nominal, tolerance = pairs[pair_index]
+                indices.append((int(paired_nominal), int(tolerance)))
+            yield indices
+
+
+def _collate_flow_alignment(items):
+    nominal, tolerance = zip(*items, strict=True)
+    tolerance = _collate_fn([{key: value for key, value in item.items() if key != "actions"}
+                             for item in tolerance if item is not None])
+    return _collate_fn(nominal), tolerance
 
 
 def _find_arrow_cache_entry(cache_root: pathlib.Path, expected_num_rows: int) -> tuple[pathlib.Path, list[pathlib.Path]]:
@@ -385,7 +476,7 @@ def create_data_loader(
     num_batches: int | None = None,
     skip_norm_stats: bool = False,
     framework: Literal["jax", "pytorch"] = "jax",
-) -> DataLoader[tuple[_model.Observation, _model.Actions]]:
+) -> DataLoader[TrainingBatch]:
     """Create a data loader for training.
 
     Args:
@@ -398,6 +489,29 @@ def create_data_loader(
     """
     data_config = config.data.create(config.assets_dirs, config.model)
     logging.info(f"data_config: {data_config}")
+
+    if config.tolerance_flow_alignment:
+        if framework != "jax" or config.fsdp_devices != 1 or data_config.lerobot_dataset_root is None:
+            raise ValueError("Flow alignment requires local LeRobot data and JAX data parallelism (FSDP=1).")
+        if config.batch_size != 80 or 16 % jax.device_count():
+            raise ValueError("Flow alignment requires batch size 80 and a device count dividing 16.")
+        root = pathlib.Path(data_config.lerobot_dataset_root).expanduser()
+        dataset = create_torch_dataset(data_config, config.model.action_horizon, config.model)
+        unpaired, paired = _flow_alignment_indices(root, len(dataset))
+        dataset = transform_dataset(dataset, data_config, skip_norm_stats=skip_norm_stats)
+        loader = TorchDataLoader(
+            _FlowAlignmentDataset(dataset),
+            local_batch_size=config.batch_size,
+            sharding=sharding,
+            num_batches=num_batches,
+            num_workers=config.num_workers,
+            seed=config.seed,
+            batch_sampler=_FlowAlignmentBatchSampler(
+                unpaired, paired, config.batch_size, shuffle=shuffle, seed=config.seed,
+            ),
+            collate_fn=_collate_flow_alignment,
+        )
+        return DataLoaderImpl(data_config, loader, flow_alignment=True)
 
     if data_config.rlds_data_dir is not None:
         return create_rlds_data_loader(
@@ -554,6 +668,8 @@ class TorchDataLoader:
         num_workers: int = 0,
         seed: int = 0,
         framework: str = "jax",
+        batch_sampler=None,
+        collate_fn=None,
     ):
         """Create a PyTorch data loader.
 
@@ -591,18 +707,21 @@ class TorchDataLoader:
 
         generator = torch.Generator()
         generator.manual_seed(seed)
+        batch_options = {"batch_sampler": batch_sampler} if batch_sampler is not None else {
+            "batch_size": local_batch_size,
+            "shuffle": sampler is None and shuffle,
+            "sampler": sampler,
+            "drop_last": True,
+        }
         self._data_loader = torch.utils.data.DataLoader(
             typing.cast(torch.utils.data.Dataset, dataset),
-            batch_size=local_batch_size,
-            shuffle=(sampler is None and shuffle),  # Don't shuffle if using sampler
-            sampler=sampler,
             num_workers=num_workers,
             multiprocessing_context=mp_context,
             persistent_workers=num_workers > 0,
-            collate_fn=_collate_fn,
+            collate_fn=collate_fn if collate_fn is not None else _collate_fn,
             worker_init_fn=_worker_init_fn,
-            drop_last=True,
             generator=generator,
+            **batch_options,
         )
 
     @property
@@ -690,13 +809,20 @@ class RLDSDataLoader:
 
 
 class DataLoaderImpl(DataLoader):
-    def __init__(self, data_config: _config.DataConfig, data_loader: TorchDataLoader | RLDSDataLoader):
+    def __init__(
+        self, data_config: _config.DataConfig, data_loader: TorchDataLoader | RLDSDataLoader, *, flow_alignment=False,
+    ):
         self._data_config = data_config
         self._data_loader = data_loader
+        self._flow_alignment = flow_alignment
 
     def data_config(self) -> _config.DataConfig:
         return self._data_config
 
     def __iter__(self):
         for batch in self._data_loader:
-            yield _model.Observation.from_dict(batch), batch["actions"]
+            if self._flow_alignment:
+                nominal, tolerance = batch
+                yield _model.Observation.from_dict(nominal), nominal["actions"], _model.Observation.from_dict(tolerance)
+            else:
+                yield _model.Observation.from_dict(batch), batch["actions"]

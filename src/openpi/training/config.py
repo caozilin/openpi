@@ -647,6 +647,8 @@ class TrainConfig:
     # Number of train steps (batches) to run.
     num_train_steps: int = 30_000
 
+    tolerance_flow_alignment: bool = False
+
     # How often (in steps) to log training metrics.
     log_interval: int = 100
     # How often (in steps) to save checkpoints.
@@ -1557,6 +1559,31 @@ _CONFIGS.extend(
             **_DUAL40K_COMMON,
         ),
     ]
+)
+
+_PANDA_ALIGNMENT_REPO = "caozilin/panda_1204_tolerance_flow_alignment"
+_CONFIGS.append(
+    dataclasses.replace(
+        _TASKTOL_REAL_TTC_5K,
+        name="pi05_panda_1204_tolerance_flow_alignment",
+        exp_name="panda_1204_tolerance_flow_alignment",
+        data=LeRobotFrankaMujocoDataConfig(
+            repo_id=_PANDA_ALIGNMENT_REPO,
+            lerobot_dataset_root=f"data/lerobot/{_PANDA_ALIGNMENT_REPO}",
+            assets=AssetsConfig(assets_dir="data/panda_1204_tolerance_flow_alignment/normalization"),
+            base_config=DataConfig(prompt_from_task=True),
+            joint_task_tolerance=True,
+            tolerance_trajectory_action_loss_weight=1.0,
+        ),
+        tolerance_flow_alignment=True,
+        fsdp_devices=1,
+        expected_device_count=None,
+        batch_size=80,
+        num_train_steps=15_000,
+        lr_schedule=dataclasses.replace(_TASKTOL_REAL_TTC_5K.lr_schedule, decay_steps=15_000),
+        save_interval=3_000,
+        keep_period=3_000,
+    )
 )
 
 if len({config.name for config in _CONFIGS}) != len(_CONFIGS):
