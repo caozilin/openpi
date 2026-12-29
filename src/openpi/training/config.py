@@ -16,14 +16,17 @@ from typing_extensions import override
 import tyro
 
 import openpi.models.model as _model
+from openpi.models import beast
 import openpi.models.pi0_config as pi0_config
 import openpi.models.pi0_fast as pi0_fast
 import openpi.models.tokenizer as _tokenizer
 import openpi.policies.aloha_policy as aloha_policy
 import openpi.policies.droid_policy as droid_policy
 import openpi.policies.franka_mujoco_policy as franka_mujoco_policy
+import openpi.policies.libero_joint_policy as libero_joint_policy
 import openpi.policies.libero_policy as libero_policy
 from openpi.shared import franka_mujoco_dataset as _franka_dataset
+from openpi.shared import libero_joint_dataset as _libero_joint_dataset
 from openpi.shared import tasktol_real_dataset as _tasktol_real_dataset
 import openpi.shared.download as _download
 import openpi.shared.normalize as _normalize
@@ -312,6 +315,7 @@ class LeRobotLiberoDataConfig(DataConfigFactory):
     """
 
     extra_delta_transform: bool = False
+    main_view_only: bool = False
 
     @override
     def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
@@ -323,12 +327,15 @@ class LeRobotLiberoDataConfig(DataConfigFactory):
         # For your own dataset, first figure out what keys your environment passes to the policy server
         # and then modify the mappings below so your dataset's keys get matched to those target keys.
         # The repack transform simply remaps key names here.
+        beast_config = getattr(model_config, "beast", None)
+        anchored = bool(beast_config and beast_config.anchor)
         repack_transform = _transforms.Group(
             inputs=[
                 _transforms.RepackTransform(
                     {
+                        **({"actions_is_pad": "actions_is_pad"} if anchored else {}),
                         "observation/image": "image",
-                        "observation/wrist_image": "wrist_image",
+                        **({} if self.main_view_only else {"observation/wrist_image": "wrist_image"}),
                         "observation/state": "state",
                         "actions": "actions",
                         "prompt": "prompt",
@@ -344,7 +351,9 @@ class LeRobotLiberoDataConfig(DataConfigFactory):
         # how to modify the transforms to match your dataset. Once you created your own transforms, you can
         # replace the transforms below with your own.
         data_transforms = _transforms.Group(
-            inputs=[libero_policy.LiberoInputs(model_type=model_config.model_type)],
+            inputs=[libero_policy.LiberoInputs(
+                model_type=model_config.model_type, main_view_only=self.main_view_only, beast_anchor=anchored,
+            )],
             outputs=[libero_policy.LiberoOutputs()],
         )
 
@@ -370,6 +379,8 @@ class LeRobotLiberoDataConfig(DataConfigFactory):
         # Model transforms include things like tokenizing the prompt and action targets
         # You do not need to change anything here for your own dataset.
         model_transforms = ModelTransformFactory()(model_config)
+        if anchored:
+            model_transforms = model_transforms.push(inputs=[libero_policy.SplitBeastHistory(model_config.action_horizon)])
 
         # We return all data transforms for training and inference. No need to change anything here.
         return dataclasses.replace(
@@ -377,6 +388,49 @@ class LeRobotLiberoDataConfig(DataConfigFactory):
             repack_transforms=repack_transform,
             data_transforms=data_transforms,
             model_transforms=model_transforms,
+        )
+
+
+@dataclasses.dataclass(frozen=True)
+class LeRobotLiberoJointDataConfig(DataConfigFactory):
+    """Load the two supervised fields from the 20 Hz LIBERO state8 dataset."""
+
+    tolerance_trajectory_action_loss_weight: float = 1.0
+    main_view_only: bool = False
+
+    @override
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        if model_config.action_dim != 32:
+            raise ValueError("LIBERO joint13 requires the pretrained 32-D interface; normalize13 then pad32")
+        base = self.create_base_config(assets_dirs, model_config)
+        if base.norm_stats is not None:
+            for field in ("mean", "std", "q01", "q99"):
+                values = getattr(base.norm_stats["actions"], field)
+                if values is not None and values.shape != (13,):
+                    raise ValueError(f"Recompute joint13 normalization: actions.{field} must be shape13")
+
+        repack = _transforms.RepackTransform({
+            "observation/image": "image",
+            **({} if self.main_view_only else {"observation/wrist_image": "wrist_image"}),
+            "observation/state": "state",
+            "actions": "actions",
+            "prompt": "prompt",
+            "rotation_tolerance": "rotation_tolerance",
+            "trajectory_is_tolerance": "trajectory_is_tolerance",
+        })
+        return dataclasses.replace(
+            base,
+            repack_transforms=_transforms.Group(inputs=[repack]),
+            data_transforms=_transforms.Group(
+                inputs=[libero_joint_policy.LiberoJointInputs(
+                    model_config.model_type, self.tolerance_trajectory_action_loss_weight,
+                    main_view_only=self.main_view_only
+                )],
+                outputs=[libero_joint_policy.LiberoJointOutputs()],
+            ),
+            model_transforms=ModelTransformFactory()(model_config),
+            action_sequence_keys=("actions", "rotation_tolerance"),
+            source_schema=_libero_joint_dataset.SOURCE_SCHEMA,
         )
 
 
@@ -648,6 +702,12 @@ class TrainConfig:
     num_train_steps: int = 30_000
 
     tolerance_flow_alignment: bool = False
+    # Sample both trajectory classes with replacement at a fixed cumulative ratio.
+    tolerance_balanced_sampling: bool = False
+    tolerance_sample_percent: int = 50
+    # Sequential forward/backward passes per effective alignment batch.
+    alignment_microbatches: int = 1
+    gradient_accumulation_steps: int = 1
 
     # How often (in steps) to log training metrics.
     log_interval: int = 100
@@ -717,6 +777,36 @@ class TrainConfig:
     def __post_init__(self) -> None:
         if self.resume and self.overwrite:
             raise ValueError("Cannot resume and overwrite at the same time.")
+        if self.gradient_accumulation_steps < 1 or self.batch_size % self.gradient_accumulation_steps:
+            raise ValueError("Gradient accumulation must divide the global batch size.")
+        if self.tolerance_flow_alignment and self.gradient_accumulation_steps != 1:
+            raise ValueError("Flow alignment uses alignment_microbatches.")
+        if not self.tolerance_balanced_sampling and self.tolerance_sample_percent != 50:
+            raise ValueError("A custom tolerance percentage requires tolerance-balanced sampling.")
+        if self.tolerance_balanced_sampling:
+            if type(self.tolerance_sample_percent) is not int or not 0 < self.tolerance_sample_percent < 100:
+                raise ValueError("tolerance_sample_percent must be an integer from 1 to 99.")
+            if self.tolerance_flow_alignment:
+                raise ValueError("Tolerance-balanced sampling and flow alignment are mutually exclusive.")
+            groups = getattr(self.model, "action_loss_groups", None) or ()
+            joint13 = (
+                (
+                    isinstance(self.data, LeRobotLiberoJointDataConfig)
+                    or (isinstance(self.data, LeRobotFrankaMujocoDataConfig) and self.data.joint_task_tolerance)
+                )
+                and (
+                    tuple(group[:3] for group in groups) == (("action", 0, 7), ("rotation_tolerance", 7, 13))
+                    or (
+                        groups == (("joint13", 0, 13, 1.0),)
+                        and isinstance(self.data, LeRobotFrankaMujocoDataConfig)
+                        and self.data.tolerance_trajectory_action_loss_weight == 1.0
+                    )
+                )
+            )
+            if not (getattr(self.model, "tolerance_tokens", False) or joint13):
+                raise ValueError("Tolerance-balanced sampling requires tolerance tokens or Joint13 labels.")
+            if self.batch_size % 2:
+                raise ValueError("Tolerance-balanced sampling requires an even batch size.")
         if self.expected_device_count is not None and self.expected_device_count < 1:
             raise ValueError("expected_device_count must be positive")
         if self.validation_num_batches < 1:
@@ -1472,6 +1562,29 @@ _CONFIGS.extend(
         ),
     ]
 )
+
+_TASKTOL_REAL_16X20_REPO_ID = "caozilin/tasktol_16x20_nom"
+for _variant in ("tokens", "original"):
+    _previous = next(
+        config for config in _CONFIGS if config.name == f"pi05_tasktol_real_{_variant}_ttc_4gpu_bs96_5k"
+    )
+    _CONFIGS.append(
+        dataclasses.replace(
+            _previous,
+            name=f"pi05_tasktol_real_16x20_{_variant}_ttc_4gpu_bs96_15k",
+            exp_name=f"TaskTol_real_16x20_{_variant}_ttc_4x4090_bs96_15k",
+            data=dataclasses.replace(
+                _previous.data,
+                repo_id=_TASKTOL_REAL_16X20_REPO_ID,
+                lerobot_dataset_root=f"data/lerobot/{_TASKTOL_REAL_16X20_REPO_ID}",
+            ),
+            num_train_steps=15_000,
+            lr_schedule=dataclasses.replace(_previous.lr_schedule, decay_steps=15_000),
+            save_interval=3_000,
+            keep_period=3_000,
+        )
+    )
+
 _CONFIGS.append(
     dataclasses.replace(
         _TASKTOL_JOINT32_BASE,
@@ -1561,7 +1674,49 @@ _CONFIGS.extend(
     ]
 )
 
+# Use the audited per-task 20% LIBERO mix with separate action and tolerance tokens.
+_LIBERO_TASKMIX20_REPO_ID = "caozilin/libero_reconstructed_joint13_taskmix20_20261129"
+_LIBERO_TASKMIX20_BASE = next(
+    config for config in _CONFIGS if config.name == "pi05_libero_reconstructed_nostate_6gpu_bs72"
+)
+_LIBERO_TASKMIX20_TOKENS_MODEL = dataclasses.replace(
+    _LIBERO_TASKMIX20_BASE.model,
+    tolerance_tokens=True,
+    action_loss_groups=(("action", 0, 7, 1.0), ("rotation_tolerance", 7, 13, 0.5)),
+)
+_CONFIGS.append(
+    dataclasses.replace(
+        _LIBERO_TASKMIX20_BASE,
+        name="pi05_libero_taskmix20_tolerance_tokens",
+        model=_LIBERO_TASKMIX20_TOKENS_MODEL,
+        freeze_filter=_LIBERO_TASKMIX20_TOKENS_MODEL.get_freeze_filter(),
+        data=LeRobotLiberoJointDataConfig(
+            repo_id=_LIBERO_TASKMIX20_REPO_ID,
+            lerobot_dataset_root=f"data/lerobot/{_LIBERO_TASKMIX20_REPO_ID}",
+            base_config=DataConfig(prompt_from_task=True),
+            tolerance_trajectory_action_loss_weight=4.0,
+        ),
+        fsdp_devices=1,
+    )
+)
+
+_LIBERO_TASKMIX20_TOKEN_CONFIG = _CONFIGS[-1]
+_CONFIGS.append(
+    dataclasses.replace(
+        _LIBERO_TASKMIX20_TOKEN_CONFIG,
+        name="pi05_libero_taskmix20_tolerance_tokens_balanced",
+        exp_name="libero_taskmix20_tolerance_tokens_balanced",
+        data=dataclasses.replace(
+            _LIBERO_TASKMIX20_TOKEN_CONFIG.data,
+            tolerance_trajectory_action_loss_weight=1.0,
+        ),
+        tolerance_flow_alignment=False,
+        tolerance_balanced_sampling=True,
+    )
+)
+
 _PANDA_ALIGNMENT_REPO = "caozilin/panda_1204_tolerance_flow_alignment"
+FLOW_ALIGNMENT_WARMUP_STEPS = 1000
 _CONFIGS.append(
     dataclasses.replace(
         _TASKTOL_REAL_TTC_5K,
@@ -1577,14 +1732,123 @@ _CONFIGS.append(
         ),
         tolerance_flow_alignment=True,
         fsdp_devices=1,
-        expected_device_count=None,
-        batch_size=80,
+        expected_device_count=4,
+        batch_size=72,
         num_train_steps=15_000,
         lr_schedule=dataclasses.replace(_TASKTOL_REAL_TTC_5K.lr_schedule, decay_steps=15_000),
         save_interval=3_000,
         keep_period=3_000,
     )
 )
+
+_PANDA_ALIGNMENT_CONFIG = _CONFIGS[-1]
+_PANDA_PHASE_END_FPS_REPO = "caozilin/panda_16x50_mix20_phase_end_fps_20261211"
+_CONFIGS.append(
+    dataclasses.replace(
+        _PANDA_ALIGNMENT_CONFIG,
+        name="pi05_panda_phase_end_fps_balanced_dp4_bs80",
+        exp_name="panda_phase_end_fps_balanced_ttc_20261212",
+        data=dataclasses.replace(
+            _PANDA_ALIGNMENT_CONFIG.data,
+            repo_id=_PANDA_PHASE_END_FPS_REPO,
+            lerobot_dataset_root=f"data/lerobot/{_PANDA_PHASE_END_FPS_REPO}",
+            assets=AssetsConfig(assets_dir="data/panda_phase_end_fps_balanced_20261212/normalization"),
+        ),
+        tolerance_flow_alignment=False,
+        tolerance_balanced_sampling=True,
+        batch_size=80,
+    )
+)
+_CONFIGS.append(
+    dataclasses.replace(
+        _CONFIGS[-1],
+        name="pi05_panda_joint13_balanced_dp2_bs96",
+        exp_name="panda_joint13_balanced_20261215",
+        model=dataclasses.replace(_PANDA_ALIGNMENT_CONFIG.model, tolerance_tokens=False),
+        expected_device_count=2,
+        fsdp_devices=1,
+        batch_size=96,
+        gradient_accumulation_steps=2,
+    )
+)
+_CONFIGS.append(
+    dataclasses.replace(
+        _PANDA_ALIGNMENT_CONFIG,
+        name="pi05_panda_1204_tolerance_flow_alignment_1gpu",
+        exp_name="panda_1204_tolerance_flow_alignment_1gpu",
+        expected_device_count=1,
+        batch_size=18,
+    )
+)
+
+_LIBERO_ALIGNMENT_REPO = "caozilin/libero_tolerance_flow_alignment_20261209"
+_CONFIGS.append(
+    dataclasses.replace(
+        _PANDA_ALIGNMENT_CONFIG,
+        name="pi05_libero_tolerance_flow_alignment_7gpu",
+        exp_name="libero_tolerance_flow_alignment_7gpu",
+        data=LeRobotLiberoJointDataConfig(
+            repo_id=_LIBERO_ALIGNMENT_REPO,
+            lerobot_dataset_root=f"data/lerobot/{_LIBERO_ALIGNMENT_REPO}",
+            assets=AssetsConfig(assets_dir="data/libero_tolerance_flow_alignment_20261209/normalization"),
+            base_config=DataConfig(prompt_from_task=True),
+            tolerance_trajectory_action_loss_weight=1.0,
+        ),
+        expected_device_count=7,
+        batch_size=84,
+    )
+)
+
+# Original pi05 LoRA baseline: one real camera for both training and inference.
+_LIBERO_NOMINAL_MAIN_MODEL = dataclasses.replace(
+    _LIBERO_TASKMIX20_BASE.model,
+    action_horizon=16,
+    action_loss_groups=(("action", 0, 7, 1.0),),
+    training_image_keys=("base_0_rgb",),
+)
+_LIBERO_NOMINAL_SINGLEVIEW = dataclasses.replace(
+    _LIBERO_TASKMIX20_BASE,
+    name="pi05_libero_nominal_singleview_7gpu_bs84",
+    exp_name="libero_nominal_singleview_no_ttc_20261212",
+    model=_LIBERO_NOMINAL_MAIN_MODEL,
+    freeze_filter=_LIBERO_NOMINAL_MAIN_MODEL.get_freeze_filter(),
+    data=dataclasses.replace(_LIBERO_TASKMIX20_BASE.data, main_view_only=True),
+    fsdp_devices=1,
+    expected_device_count=7,
+    batch_size=84,
+    num_train_steps=15_000,
+    lr_schedule=dataclasses.replace(_LIBERO_TASKMIX20_BASE.lr_schedule, decay_steps=15_000),
+    save_interval=3_000,
+    keep_period=3_000,
+)
+_CONFIGS.append(_LIBERO_NOMINAL_SINGLEVIEW)
+_CONFIGS.append(dataclasses.replace(
+    _LIBERO_NOMINAL_SINGLEVIEW,
+    name="pi05_libero_beast_singleview_7gpu_bs84",
+    exp_name="libero_beast_singleview_h16_k8",
+    model=dataclasses.replace(_LIBERO_NOMINAL_MAIN_MODEL, beast=beast.BeastConfig()),
+))
+
+_LIBERO_MIX20_SINGLEVIEW_MODEL = dataclasses.replace(
+    _LIBERO_NOMINAL_MAIN_MODEL,
+    tolerance_tokens=True,
+    action_loss_groups=(("action", 0, 7, 1.0), ("rotation_tolerance", 7, 13, 0.5)),
+)
+_CONFIGS.append(dataclasses.replace(
+    _LIBERO_NOMINAL_SINGLEVIEW,
+    name="pi05_libero_mix20_balanced_singleview_7gpu_bs84",
+    exp_name="libero_mix20_balanced_singleview_no_ttc_20261213",
+    model=_LIBERO_MIX20_SINGLEVIEW_MODEL,
+    freeze_filter=_LIBERO_MIX20_SINGLEVIEW_MODEL.get_freeze_filter(),
+    data=LeRobotLiberoJointDataConfig(
+        repo_id="caozilin/libero_reconstructed_taskmix20_balanced_20261213",
+        base_config=DataConfig(prompt_from_task=True),
+        tolerance_trajectory_action_loss_weight=1.0,
+        main_view_only=True,
+    ),
+    tolerance_balanced_sampling=True,
+    tolerance_flow_alignment=False,
+))
 
 if len({config.name for config in _CONFIGS}) != len(_CONFIGS):
     raise ValueError("Config names must be unique.")

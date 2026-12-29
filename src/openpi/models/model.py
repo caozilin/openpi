@@ -35,12 +35,8 @@ class ModelType(enum.Enum):
     PI05 = "pi05"
 
 
-# The model always expects these images
-IMAGE_KEYS = (
-    "base_0_rgb",
-    "left_wrist_0_rgb",
-    "right_wrist_0_rgb",
-)
+# Supported Pi0 camera slots in model order.
+IMAGE_KEYS = image_tools.PI0_IMAGE_KEYS
 
 
 # This may need change if we release a small model.
@@ -103,12 +99,18 @@ class Observation(Generic[ArrayT]):
     # metadata and is not embedded as a model input.
     action_loss_weight: at.Float[ArrayT, "*b"] | None = None
 
+    # Labels may be unavailable for a whole nominal episode. Physical actions
+    # remain supervised, and this flag is only consumed by the tolerance loss.
+    rotation_tolerance_supervised: at.Bool[ArrayT, "*b"] | None = None
+
     # pi0-fast model specific fields.
 
     # Token auto-regressive mask (for FAST autoregressive model).
     token_ar_mask: at.Int[ArrayT, "*b l"] | None = None
     # Token loss mask (for FAST autoregressive model).
     token_loss_mask: at.Bool[ArrayT, "*b l"] | None = None
+
+    beast_previous: at.Float[ArrayT, "*b 6"] | None = None
 
     @classmethod
     def from_dict(cls, data: at.PyTree[ArrayT]) -> "Observation[ArrayT]":
@@ -123,12 +125,14 @@ class Observation(Generic[ArrayT]):
             elif hasattr(data["image"][key], "dtype") and data["image"][key].dtype == torch.uint8:
                 data["image"][key] = data["image"][key].to(torch.float32).permute(0, 3, 1, 2) / 255.0 * 2.0 - 1.0
         return cls(
+            beast_previous=data.get("beast_previous"),
             images=data["image"],
             image_masks=data["image_mask"],
             state=data["state"],
             tokenized_prompt=data.get("tokenized_prompt"),
             tokenized_prompt_mask=data.get("tokenized_prompt_mask"),
             action_loss_weight=data.get("action_loss_weight"),
+            rotation_tolerance_supervised=data.get("rotation_tolerance_supervised"),
             token_ar_mask=data.get("token_ar_mask"),
             token_loss_mask=data.get("token_loss_mask"),
         )
@@ -151,13 +155,15 @@ def preprocess_observation(
     observation: Observation,
     *,
     train: bool = False,
-    image_keys: Sequence[str] = IMAGE_KEYS,
+    image_keys: Sequence[str] | None = None,
     image_resolution: tuple[int, int] = IMAGE_RESOLUTION,
 ) -> Observation:
     """Preprocess the observations by performing image augmentations (if train=True), resizing (if necessary), and
     filling in a default image mask (if necessary).
     """
 
+    if image_keys is None:
+        image_keys = image_tools.pi0_image_keys(observation.images, observation.image_masks)
     if not set(image_keys).issubset(observation.images):
         raise ValueError(f"images dict missing keys: expected {image_keys}, got {list(observation.images)}")
 
@@ -209,6 +215,8 @@ def preprocess_observation(
         tokenized_prompt=observation.tokenized_prompt,
         tokenized_prompt_mask=observation.tokenized_prompt_mask,
         action_loss_weight=observation.action_loss_weight,
+        beast_previous=observation.beast_previous,
+        rotation_tolerance_supervised=observation.rotation_tolerance_supervised,
         token_ar_mask=observation.token_ar_mask,
         token_loss_mask=observation.token_loss_mask,
     )

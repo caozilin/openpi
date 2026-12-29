@@ -1,3 +1,4 @@
+from collections.abc import Collection
 import functools
 
 import jax
@@ -6,6 +7,15 @@ import torch
 import torch.nn.functional as F  # noqa: N812
 
 import openpi.shared.array_typing as at
+
+PI0_IMAGE_KEYS = ("base_0_rgb", "left_wrist_0_rgb", "right_wrist_0_rgb")
+
+
+def pi0_image_keys(images: Collection[str], image_masks: Collection[str]) -> tuple[str, ...]:
+    """Select supplied Pi0 camera slots in model order, including main-only inputs."""
+    return (PI0_IMAGE_KEYS[0],) + tuple(
+        key for key in PI0_IMAGE_KEYS[1:] if key in images or key in image_masks
+    )
 
 
 @functools.partial(jax.jit, static_argnums=(1, 2, 3))

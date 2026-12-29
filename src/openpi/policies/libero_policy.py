@@ -38,6 +38,8 @@ class LiberoInputs(transforms.DataTransformFn):
     # Determines which model will be used.
     # Do not change this for your own dataset.
     model_type: _model.ModelType
+    main_view_only: bool = False
+    beast_anchor: bool = False
 
     def __call__(self, data: dict) -> dict:
         # Possibly need to parse images to uint8 (H,W,C) since LeRobot automatically
@@ -45,34 +47,41 @@ class LiberoInputs(transforms.DataTransformFn):
         # Keep this for your own dataset, but if your dataset stores the images
         # in a different key than "observation/image" or "observation/wrist_image",
         # you should change it below.
-        # Pi0 models support three image inputs at the moment: one third-person view,
-        # and two wrist views (left and right). If your dataset does not have a particular type
-        # of image, e.g. wrist images, you can comment it out here and replace it with zeros like we do for the
-        # right wrist image below.
+        # LIBERO supplies the external view and one wrist view.
         base_image = _parse_image(data["observation/image"])
-        wrist_image = _parse_image(data["observation/wrist_image"])
+        wrist_image = None if self.main_view_only else _parse_image(data["observation/wrist_image"])
 
         # Create inputs dict. Do not change the keys in the dict below.
         inputs = {
             "state": data["observation/state"],
             "image": {
                 "base_0_rgb": base_image,
-                "left_wrist_0_rgb": wrist_image,
-                # Pad any non-existent images with zero-arrays of the appropriate shape.
-                "right_wrist_0_rgb": np.zeros_like(base_image),
             },
             "image_mask": {
                 "base_0_rgb": np.True_,
-                "left_wrist_0_rgb": np.True_,
-                # We only mask padding images for pi0 model, not pi0-FAST. Do not change this for your own dataset.
-                "right_wrist_0_rgb": np.True_ if self.model_type == _model.ModelType.PI0_FAST else np.False_,
             },
         }
+        if not self.main_view_only:
+            inputs["image"]["left_wrist_0_rgb"] = wrist_image
+            inputs["image_mask"]["left_wrist_0_rgb"] = np.True_
+        if self.model_type == _model.ModelType.PI0_FAST and not self.main_view_only:
+            # FAST checkpoints use an unmasked padding image as part of their prefix.
+            inputs["image"]["right_wrist_0_rgb"] = np.zeros_like(base_image)
+            inputs["image_mask"]["right_wrist_0_rgb"] = np.True_
 
         # Pad actions to the model action dimension. Keep this for your own dataset.
         # Actions are only available during training.
         if "actions" in data:
             inputs["actions"] = data["actions"]
+            if self.beast_anchor and data["actions_is_pad"][0]:
+                # LeRobot repeats the first future action at episode start. Avoid target leakage.
+                inputs["actions"] = np.array(data["actions"], copy=True)
+                inputs["actions"][0] = 0
+        elif self.beast_anchor:
+            previous = np.asarray(data["_beast_previous_action"], dtype=np.float32)
+            if previous.shape != (7,) or not np.isfinite(previous).all():
+                raise ValueError("Expected the last executed physical LIBERO action [7]")
+            inputs["actions"] = previous[None, :]
 
         # Pass the prompt (aka language instruction) to the model.
         # Keep this for your own dataset (but modify the key if the instruction is not
@@ -98,3 +107,19 @@ class LiberoOutputs(transforms.DataTransformFn):
         # For Libero, we only return the first 7 actions (since the rest is padding).
         # For your own dataset, replace `7` with the action dimension of your dataset.
         return {"actions": np.asarray(data["actions"][:, :7])}
+
+
+@dataclasses.dataclass(frozen=True)
+class SplitBeastHistory:
+    """Share the normal action transform for training history and the inference anchor."""
+
+    horizon: int
+
+    def __call__(self, data: dict) -> dict:
+        actions = data.pop("actions")
+        if len(actions) not in (1, self.horizon + 1):
+            raise ValueError("BEAST needs one previous action followed by the full horizon during training")
+        data["beast_previous"] = actions[0, :6]
+        if len(actions) > 1:
+            data["actions"] = actions[1:]
+        return data

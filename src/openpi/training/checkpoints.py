@@ -63,6 +63,21 @@ def initialize_checkpoint_dir(
     return mngr, resuming
 
 
+def beast_metadata(model_config) -> dict | None:
+    codec = getattr(model_config, "beast", None)
+    if codec is None:
+        return None
+    return {"version": 1, "horizon": model_config.action_horizon, "config": dataclasses.asdict(codec)}
+
+
+def check_beast_checkpoint(directory, model_config):
+    # Token and action checkpoints have identical parameter shapes.
+    path = directory / "assets" / "beast.json"
+    actual = json.loads(path.read_text()) if path.exists() else None
+    if actual != beast_metadata(model_config):
+        raise ValueError(f"BEAST configuration mismatch for {directory}. Check the training preset and assets/beast.json.")
+
+
 def save_state(
     checkpoint_manager: ocp.CheckpointManager,
     state: training_utils.TrainState,
@@ -70,6 +85,7 @@ def save_state(
     step: int,
     *,
     ttc_metadata: dict | None = None,
+    beast_metadata: dict | None = None,
 ):
     def save_assets(directory: epath.Path):
         # Save the normalization stats.
@@ -77,6 +93,8 @@ def save_state(
         norm_stats = data_config.norm_stats
         if norm_stats is not None and data_config.asset_id is not None:
             _normalize.save(directory / data_config.asset_id, norm_stats)
+        if beast_metadata is not None:
+            (directory / "beast.json").write_text(json.dumps(beast_metadata, indent=2))
         if ttc_metadata is not None:
             (directory / "ttc.json").write_text(json.dumps(ttc_metadata, indent=2))
 

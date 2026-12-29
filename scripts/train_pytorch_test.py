@@ -1,8 +1,10 @@
 import dataclasses
 
+import pytest
 import torch
 
 from openpi.models import model as _model
+from openpi.models_pytorch import preprocessing_pytorch
 from openpi.training import config as _config
 
 from . import train_pytorch as train
@@ -15,6 +17,21 @@ class MiniModel(torch.nn.Module):
 
     def forward(self, _observation, actions):
         return (actions - self.weight).square()
+
+
+@pytest.mark.parametrize("training", [False, True])
+@pytest.mark.parametrize("camera_count", [2, 3])
+def test_pytorch_preprocessing_uses_available_camera_slots(training, camera_count):
+    camera_keys = _model.IMAGE_KEYS[:camera_count]
+    observation = _model.Observation(
+        images={name: torch.zeros((1, 3, 16, 16)) for name in reversed(camera_keys)},
+        image_masks={name: torch.ones(1, dtype=torch.bool) for name in camera_keys},
+        state=torch.zeros((1, 32)),
+    )
+    processed = preprocessing_pytorch.preprocess_observation_pytorch(
+        observation, train=training, image_resolution=(16, 16),
+    )
+    assert tuple(processed.images) == tuple(processed.image_masks) == camera_keys
 
 
 def test_pytorch_swanlab_training_and_resume(tmp_path, monkeypatch):

@@ -19,11 +19,22 @@ def test_franka_mujoco_inputs() -> None:
 
     assert result["image"]["base_0_rgb"].shape == (20, 30, 3)
     assert result["image"]["left_wrist_0_rgb"].shape == (20, 30, 3)
-    assert not result["image_mask"]["right_wrist_0_rgb"]
+    assert set(result["image"]) == set(result["image_mask"]) == {"base_0_rgb", "left_wrist_0_rgb"}
     assert result["state"].shape == (7,)
     assert result["actions"].shape == (10, 7)
     assert result["prompt"] == "pick up the block"
     assert result["action_loss_weight"] == 1.0
+
+
+@pytest.mark.parametrize("model_type", [_model.ModelType.PI05, _model.ModelType.PI0_FAST])
+def test_franka_legacy_placeholder(model_type):
+    is_fast = model_type == _model.ModelType.PI0_FAST
+    transform = franka_mujoco_policy.FrankaMujocoInputs(
+        model_type=model_type, include_right_wrist_placeholder=not is_fast,
+    )
+    inputs = transform(franka_mujoco_policy.make_franka_mujoco_example())
+    np.testing.assert_array_equal(inputs["image"]["right_wrist_0_rgb"], 0)
+    assert bool(inputs["image_mask"]["right_wrist_0_rgb"]) == is_fast
 
 
 def test_tolerance_trajectory_gets_four_x_action_loss_weight() -> None:

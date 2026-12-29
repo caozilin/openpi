@@ -44,6 +44,7 @@ class FrankaMujocoInputs(transforms.DataTransformFn):
     model_type: _model.ModelType
     joint_task_tolerance: bool = False
     tolerance_trajectory_action_loss_weight: float = 1.0
+    include_right_wrist_placeholder: bool = False
 
     def __call__(self, data: dict) -> dict:
         if self.tolerance_trajectory_action_loss_weight < 0:
@@ -59,14 +60,15 @@ class FrankaMujocoInputs(transforms.DataTransformFn):
             "image": {
                 "base_0_rgb": base_image,
                 "left_wrist_0_rgb": wrist_image,
-                "right_wrist_0_rgb": np.zeros_like(wrist_image),
             },
             "image_mask": {
                 "base_0_rgb": np.True_,
                 "left_wrist_0_rgb": np.True_,
-                "right_wrist_0_rgb": np.True_ if self.model_type == _model.ModelType.PI0_FAST else np.False_,
             },
         }
+        if self.include_right_wrist_placeholder or self.model_type == _model.ModelType.PI0_FAST:
+            inputs["image"]["right_wrist_0_rgb"] = np.zeros_like(wrist_image)
+            inputs["image_mask"]["right_wrist_0_rgb"] = np.bool_(self.model_type == _model.ModelType.PI0_FAST)
         trajectory_label = np.asarray(data.get("trajectory_is_tolerance", [0]), dtype=np.int64).reshape(-1)
         if trajectory_label.shape != (1,) or trajectory_label[0] not in (0, 1):
             raise ValueError("trajectory_is_tolerance must contain exactly one binary value")

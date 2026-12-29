@@ -3,6 +3,7 @@ import json
 
 import datasets
 import jax
+import numpy as np
 import pyarrow as pa
 import pytest
 
@@ -65,6 +66,77 @@ def test_torch_data_loader():
     assert len(batches) == 2
     for batch in batches:
         assert all(x.shape[0] == 4 for x in jax.tree.leaves(batch))
+
+
+def test_tolerance_balanced_sampler_draws_equal_classes_per_batch():
+    sampler = _data_loader._ToleranceBalancedBatchSampler(  # noqa: SLF001
+        nominal=np.arange(10), tolerance=np.arange(10, 16), batch_size=4, shuffle=True, seed=7
+    )
+
+    batches = list(sampler)
+
+    assert len(batches) == 4
+    for batch in batches:
+        assert len(batch) == 4
+        assert sum(index < 10 for index in batch) == 2
+        assert sum(index >= 10 for index in batch) == 2
+
+
+def test_tolerance_sampler_67_33_preserves_fraction_across_epochs():
+    def make_sampler(start_step):
+        return _data_loader._ToleranceBalancedBatchSampler(  # noqa: SLF001
+            [0], [1], 96, shuffle=True, seed=42, tolerance_sample_percent=33, start_step=start_step
+        )
+
+    sampler = make_sampler(0)
+    counts = [sum(next(iter(sampler))) for _ in range(25)]
+    assert counts.count(32) == 17 and counts.count(31) == 8
+    assert sum(counts) == 792
+    assert sum(next(iter(make_sampler(1)))) == counts[1] == 31
+
+
+@pytest.mark.parametrize("percent", [0, 100, 33.5])
+def test_tolerance_sampler_invalid_ratio(percent):
+    config = _config.get_config("pi05_panda_joint13_balanced_dp2_bs96")
+    with pytest.raises(ValueError, match="tolerance_sample_percent"):
+        dataclasses.replace(config, tolerance_sample_percent=percent)
+
+
+def test_tolerance_trajectory_indices_reads_lerobot_labels():
+    class FakeHFDataset:
+        def with_format(self, _format, *, columns):
+            assert columns == ["trajectory_is_tolerance"]
+            return self
+
+        def __getitem__(self, key):
+            if key != "trajectory_is_tolerance":
+                raise KeyError(key)
+            return [0, 1, 0, 1, 1]
+
+    class FakeDataset:
+        hf_dataset = FakeHFDataset()
+
+        def __len__(self):
+            return 5
+
+    nominal, tolerance = _data_loader._tolerance_trajectory_indices(FakeDataset())  # noqa: SLF001
+
+    np.testing.assert_array_equal(nominal, [0, 2])
+    np.testing.assert_array_equal(tolerance, [1, 3, 4])
+
+
+def test_libero_balanced_tolerance_token_config_uses_single_batch_loss():
+    config = _config.get_config("pi05_libero_taskmix20_tolerance_tokens_balanced")
+    existing_config = _config.get_config("pi05_libero_taskmix20_tolerance_tokens")
+
+    assert config.model.tolerance_tokens
+    assert config.tolerance_balanced_sampling
+    assert not config.tolerance_flow_alignment
+    assert config.data.tolerance_trajectory_action_loss_weight == 1.0
+    assert config.fsdp_devices == 1
+    assert config.batch_size == 72
+    assert existing_config.data.tolerance_trajectory_action_loss_weight == 4.0
+    assert not existing_config.tolerance_balanced_sampling
 
 
 def test_torch_data_loader_infinite():

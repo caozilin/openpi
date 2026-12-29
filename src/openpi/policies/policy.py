@@ -54,6 +54,9 @@ class Policy(BasePolicy):
         self._metadata = dict(metadata or {})
         self._is_pytorch_model = is_pytorch
         self._pytorch_device = pytorch_device
+        beast = getattr(model, "beast", None)
+        if beast is not None:
+            self._metadata["beast"] = {"anchor": beast.anchor, "tokens": beast.tokens, "degree": beast.degree}
         self._ttc = getattr(model, "ttc", None)
         if self._ttc is not None and self._ttc.enabled:
             if is_pytorch:

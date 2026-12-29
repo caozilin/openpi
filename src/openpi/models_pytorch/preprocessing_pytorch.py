@@ -7,12 +7,7 @@ from openpi.shared import image_tools
 
 logger = logging.getLogger("openpi")
 
-# Constants moved from model.py
-IMAGE_KEYS = (
-    "base_0_rgb",
-    "left_wrist_0_rgb",
-    "right_wrist_0_rgb",
-)
+IMAGE_KEYS = image_tools.PI0_IMAGE_KEYS
 
 IMAGE_RESOLUTION = (224, 224)
 
@@ -21,13 +16,15 @@ def preprocess_observation_pytorch(
     observation,
     *,
     train: bool = False,
-    image_keys: Sequence[str] = IMAGE_KEYS,
+    image_keys: Sequence[str] | None = None,
     image_resolution: tuple[int, int] = IMAGE_RESOLUTION,
 ):
     """Torch.compile-compatible version of preprocess_observation_pytorch with simplified type annotations.
 
     This function avoids complex type annotations that can cause torch.compile issues.
     """
+    if image_keys is None:
+        image_keys = image_tools.pi0_image_keys(observation.images, observation.image_masks)
     if not set(image_keys).issubset(observation.images):
         raise ValueError(f"images dict missing keys: expected {image_keys}, got {list(observation.images)}")
 

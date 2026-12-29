@@ -61,11 +61,36 @@ def export_metadata() -> dict[str, Any]:
     }
 
 
+def paired_export_metadata(*, replay: bool) -> dict[str, Any]:
+    """Describe v2 supervision on action-merged demonstrations or their real replays."""
+    meta = export_metadata()
+    convention = franka_mujoco_dataset.PHASE_DEPENDENT_TOLERANCE_CONVENTION
+    meta["tolerance_labels"].update(
+        schema="tasktol_real_rotation_tolerance/2.0",
+        coordinate_convention=convention,
+        rotation_composition=franka_mujoco_dataset.TOLERANCE_COMPOSITIONS[convention],
+        reference="realtime_nominal",
+    )
+    meta["observation_source_schema"] = "franka.episode.v2" if replay else SOURCE_SCHEMA
+    meta["observation_variant"] = "processed" if replay else "action_merged"
+    meta["trajectory_is_tolerance"] = replay
+    return meta
+
+
 def validate_export_info(info: dict[str, Any]) -> None:
-    if info.get("fps") != FPS or any(info.get(key) != value for key, value in export_metadata().items()):
+    expected_meta = export_metadata()
+    expected_fields = features()
+    if "observation_source_schema" in info:
+        replay = info.get("trajectory_is_tolerance")
+        if not isinstance(replay, bool):
+            raise ValueError("Expected a boolean trajectory_is_tolerance for paired TaskTol data")
+        expected_meta = paired_export_metadata(replay=replay)
+        if replay:
+            expected_fields["recorded_rotation_tolerance"] = expected_fields["rotation_tolerance"]
+    if info.get("fps") != FPS or any(info.get(key) != value for key, value in expected_meta.items()):
         raise ValueError("Incompatible real TaskTol export metadata; reconvert the labeled demonstrations")
     fields = info.get("features", {})
-    for name, expected in features().items():
+    for name, expected in expected_fields.items():
         stored = fields.get(name, {})
         if (
             stored.get("dtype") != expected["dtype"]

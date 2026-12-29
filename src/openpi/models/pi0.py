@@ -7,6 +7,7 @@ import jax
 import jax.numpy as jnp
 from typing_extensions import override
 
+from openpi.models import beast
 from openpi.models import model as _model
 from openpi.models import pi0_config
 from openpi.models import rtc
@@ -33,6 +34,7 @@ def _grouped_action_loss_with_breakdown(
     squared_error: jax.Array,
     groups: tuple[tuple[str, int, int, float], ...] | None,
     action_loss_weight: jax.Array | None = None,
+    rotation_tolerance_supervised: jax.Array | None = None,
 ) -> tuple[jax.Array, dict[str, jax.Array]]:
     def broadcast_weight(loss: jax.Array) -> jax.Array:
         weight = jnp.asarray(action_loss_weight, dtype=loss.dtype)
@@ -49,6 +51,10 @@ def _grouped_action_loss_with_breakdown(
     raw_losses = {
         name: jnp.mean(squared_error[..., start:end], axis=-1) for name, start, end, _ in groups
     }
+    if rotation_tolerance_supervised is not None and "rotation_tolerance" in raw_losses:
+        raw_losses["rotation_tolerance"] = jnp.where(
+            rotation_tolerance_supervised[..., None], raw_losses["rotation_tolerance"], 0.0
+        )
     weighted_losses = {
         name: weight * raw_losses[name] for name, _, _, weight in groups
     }
@@ -76,6 +82,18 @@ def _grouped_action_loss_with_breakdown(
 def _paired_rows(values):
     groups = sharding.activation_sharding_constraint(values.reshape(-1, 5, *values.shape[1:]))
     return sharding.activation_sharding_constraint(groups[:, 4])
+
+
+def _pack_alignment_rows(nominal, tolerance):
+    groups = sharding.activation_sharding_constraint(nominal.reshape(-1, 5, *nominal.shape[1:]))
+    packed = jnp.concatenate([groups, tolerance[:, None]], axis=1)
+    return sharding.activation_sharding_constraint(packed.reshape(-1, *nominal.shape[1:]))
+
+
+def _unpack_alignment_rows(values):
+    groups = sharding.activation_sharding_constraint(values.reshape(-1, 6, *values.shape[1:]))
+    nominal = groups[:, :5].reshape(-1, *values.shape[1:])
+    return sharding.activation_sharding_constraint(nominal), sharding.activation_sharding_constraint(groups[:, 5])
 
 
 def _mean_valid_per_sample(loss, valid):
@@ -133,8 +151,11 @@ def posemb_sincos(
 class Pi0(_model.BaseModel):
     def __init__(self, config: pi0_config.Pi0Config, rngs: nnx.Rngs):
         super().__init__(config.action_dim, config.action_horizon, config.max_token_len)
+        self.beast = config.beast
+        self.action_tokens = config.beast.tokens if config.beast else config.action_horizon
         self.pi05 = config.pi05
         self.ttc = config.ttc
+        self.training_image_keys = config.training_image_keys
         self.action_loss_groups = config.action_loss_groups
         paligemma_config = _gemma.get_config(config.paligemma_variant)
         action_expert_config = _gemma.get_config(config.action_expert_variant)
@@ -251,14 +272,14 @@ class Pi0(_model.BaseModel):
         tokens.append(action_expert_tokens)
         input_mask.append(jnp.ones(action_expert_tokens.shape[:2], dtype=jnp.bool_))
         # image/language/state inputs do not attend to action tokens
-        ar_mask += [True] + ([False] * (self.action_horizon - 1))
+        ar_mask += [True] + ([False] * (self.action_tokens - 1))
         tokens = jnp.concatenate(tokens, axis=1)
         input_mask = jnp.concatenate(input_mask, axis=1)
         ar_mask = jnp.array(ar_mask)
         return tokens, input_mask, ar_mask, adarms_cond
 
     def project_suffix(self, suffix_out):
-        return self.action_out_proj(suffix_out[:, -self.action_horizon :])
+        return self.action_out_proj(suffix_out[:, -self.action_tokens :])
 
     def sample_noise(self, key, shape):
         return jax.random.normal(key, shape)
@@ -284,39 +305,52 @@ class Pi0(_model.BaseModel):
     def compute_tolerance_flow_alignment(
         self, rng, nominal, actions, tolerance, *, training_step, total_training_steps,
     ):
-        if not self.pi05 or not self.ttc.enabled or actions.shape[0] != 5 * tolerance.state.shape[0]:
+        if not self.pi05 or not self.ttc.enabled or (
+            tolerance is not None and actions.shape[0] != 5 * tolerance.state.shape[0]
+        ):
             raise ValueError("Flow alignment requires pi0.5 TTC and one pair per five nominal samples.")
         preprocess_rng, noise, time = self._sample_flow(rng, actions.shape)
-        nominal = _model.preprocess_observation(preprocess_rng, nominal, train=True)
-        tolerance = _model.preprocess_observation(jax.random.fold_in(rng, 732), tolerance, train=True)
+        nominal = _model.preprocess_observation(
+            preprocess_rng, nominal, train=True, image_keys=self.training_image_keys,
+        )
         alpha = rtc.curriculum_alpha(training_step, total_training_steps, self.ttc)
         probabilities = rtc.delay_probabilities(alpha, self.ttc)
         delays = rtc.sample_delays(jax.random.fold_in(rng, 731), actions.shape[:-2], probabilities)
         noisy_actions, target, token_time, valid = rtc.flow_inputs(actions, noise, time, delays)
 
-        nominal_velocity = self._flow_velocity(nominal, noisy_actions, token_time).astype(jnp.float32)
-        tolerance_velocity = self._flow_velocity(
-            tolerance, _paired_rows(noisy_actions), _paired_rows(token_time),
-        ).astype(jnp.float32)
-        anchor = _paired_rows(jax.lax.stop_gradient(nominal_velocity))
+        if tolerance is None:
+            nominal_velocity = self._flow_velocity(nominal, noisy_actions, token_time).astype(jnp.float32)
+        else:
+            tolerance = _model.preprocess_observation(
+                jax.random.fold_in(rng, 732), tolerance, train=True, image_keys=self.training_image_keys,
+            )
+            packed_velocity = self._flow_velocity(
+                jax.tree.map(_pack_alignment_rows, nominal, tolerance),
+                _pack_alignment_rows(noisy_actions, _paired_rows(noisy_actions)),
+                _pack_alignment_rows(token_time, _paired_rows(token_time)),
+            ).astype(jnp.float32)
+            nominal_velocity, tolerance_velocity = _unpack_alignment_rows(packed_velocity)
         fm, fm_groups = _grouped_action_loss_with_breakdown(
             jnp.square(nominal_velocity - target), self.action_loss_groups,
         )
-        consistency, cons_groups = _grouped_action_loss_with_breakdown(
-            jnp.square(tolerance_velocity - anchor), self.action_loss_groups,
-        )
-        paired_valid = _paired_rows(valid)
         fm_loss = _mean_valid_per_sample(fm, valid)
-        cons_loss = _mean_valid_per_sample(consistency, paired_valid)
-        return (fm_loss, cons_loss), {
+        info = {
             **{name: _mean_valid_per_sample(value, valid) for name, value in fm_groups.items()},
-            **{f"consistency/{name}": _mean_valid_per_sample(value, paired_valid)
-               for name, value in cons_groups.items()},
             "ttc/alpha": alpha,
             "ttc/delay_mean": jnp.mean(delays.astype(jnp.float32)),
             **{f"ttc/delay_{delay}_fraction": jnp.mean((delays == delay).astype(jnp.float32))
                for delay in range(len(self.ttc.target_delay_probabilities))},
         }
+        if tolerance is None:
+            return (fm_loss, None), info
+        anchor = _paired_rows(jax.lax.stop_gradient(nominal_velocity))
+        consistency, cons_groups = _grouped_action_loss_with_breakdown(
+            jnp.square(tolerance_velocity - anchor), self.action_loss_groups,
+        )
+        paired_valid = _paired_rows(valid)
+        info.update({f"consistency/{name}": _mean_valid_per_sample(value, paired_valid)
+                     for name, value in cons_groups.items()})
+        return (fm_loss, _mean_valid_per_sample(consistency, paired_valid)), info
 
     @override
     def compute_loss(
@@ -331,10 +365,18 @@ class Pi0(_model.BaseModel):
 
     def compute_loss_with_breakdown(
         self, rng: at.KeyArrayLike, observation: _model.Observation, actions: _model.Actions, *, train: bool = False,
-        training_step: at.Int[at.Array, ""] | int | None = None, total_training_steps: int | None = None
+        training_step: at.Int[at.Array, ""] | int | None = None, total_training_steps: int | None = None,
+        ttc_static_zero_delay: bool = False,
     ) -> tuple[at.Float[at.Array, "*b ah"], dict[str, at.Array]]:
+        if self.beast is not None:
+            if actions.shape[-2:] != (self.action_horizon, self.action_dim):
+                raise ValueError("BEAST expects the full padded action horizon")
+            actions = beast.encode(self.beast, actions, observation.beast_previous)
         preprocess_rng, noise, time = self._sample_flow(rng, actions.shape)
-        observation = _model.preprocess_observation(preprocess_rng, observation, train=train)
+        observation = _model.preprocess_observation(
+            preprocess_rng, observation, train=train,
+            image_keys=self.training_image_keys if train else None,
+        )
 
         batch_shape = actions.shape[:-2]
         time_expanded = time[..., None, None]
@@ -344,13 +386,27 @@ class Pi0(_model.BaseModel):
         def losses(noisy_actions, model_time):
             squared_error = jnp.square(self._flow_velocity(observation, noisy_actions, model_time) - u_t)
             return _grouped_action_loss_with_breakdown(
-                squared_error, self.action_loss_groups, observation.action_loss_weight
+                squared_error, self.action_loss_groups, observation.action_loss_weight,
+                observation.rotation_tolerance_supervised,
             )
 
         if not self.ttc.enabled:
             return losses(x_t, time)
         if train and (training_step is None or total_training_steps is None or total_training_steps <= 0):
             raise ValueError("TTC training requires training_step and positive total_training_steps")
+        if ttc_static_zero_delay:
+            if not train:
+                raise ValueError("Static zero-delay TTC is only valid in a training phase known to have zero delay.")
+            # A dynamic cond would still compile the full per-token TTC branch
+            # and reserve its buffers, even though this phase never executes it.
+            loss, breakdown = losses(x_t, time)
+            breakdown.update({
+                "ttc/alpha": jnp.asarray(0.0),
+                "ttc/delay_mean": jnp.asarray(0.0),
+                **{f"ttc/delay_{d}_fraction": jnp.asarray(float(d == 0))
+                   for d in range(len(self.ttc.target_delay_probabilities))},
+            })
+            return loss, breakdown
         # Validation uses the target distribution, independent of curriculum progress.
         alpha = rtc.curriculum_alpha(training_step, total_training_steps, self.ttc) if train else jnp.asarray(1.0)
         probabilities = rtc.delay_probabilities(alpha, self.ttc)
@@ -395,7 +451,12 @@ class Pi0(_model.BaseModel):
         dt = -1.0 / num_steps
         batch_size = observation.state.shape[0]
         if noise is None:
-            noise = self.sample_noise(rng, (batch_size, self.action_horizon, self.action_dim))
+            noise = self.sample_noise(rng, (batch_size, self.action_tokens, self.action_dim))
+        elif self.beast is not None:
+            if noise.shape == (batch_size, self.action_horizon, self.action_dim):
+                noise = noise[:, : self.action_tokens]
+            elif noise.shape != (batch_size, self.action_tokens, self.action_dim):
+                raise ValueError("BEAST noise must have K or H rows and action_dim columns")
 
         condition = None
         if action_prefix is not None:
@@ -457,4 +518,6 @@ class Pi0(_model.BaseModel):
             return time >= -dt / 2
 
         x_0, _ = jax.lax.while_loop(cond, step, (noise, 1.0))
+        if self.beast is not None:
+            return beast.decode(self.beast, x_0, self.action_horizon, observation.beast_previous)
         return x_0

@@ -8,6 +8,7 @@ import numpy as np
 import pytest
 
 from openpi.models import gemma
+from openpi.models import model as model_lib
 from openpi.models import pi0
 from openpi.models import pi0_config
 from openpi.models import rtc
@@ -125,6 +126,12 @@ def small_pi05(small_pi05_config):
 def test_pi05_warmup_is_ordinary_training_with_same_rng_and_parameters(small_pi05):
     model, obs, actions = small_pi05
     key = jax.random.key(42)
+    kept = model_lib.IMAGE_KEYS[:-1]
+    obs = dataclasses.replace(
+        obs,
+        images={name: obs.images[name] for name in kept},
+        image_masks={name: obs.image_masks[name] for name in kept},
+    )
 
     def run(act):
         return model.compute_loss(key, obs, act, train=True, training_step=10, total_training_steps=100).mean()
@@ -136,7 +143,109 @@ def test_pi05_warmup_is_ordinary_training_with_same_rng_and_parameters(small_pi0
     np.testing.assert_array_equal(warmup, baseline)
     # The conditional changes XLA fusion; FP32 backward may round differently.
     np.testing.assert_allclose(warmup_grad, baseline_grad, rtol=1e-6, atol=1e-8)
+    def static_warmup(act):
+        loss, info = model.compute_loss_with_breakdown(
+            key, obs, act, train=True, training_step=10, total_training_steps=100,
+            ttc_static_zero_delay=True,
+        )
+        return loss.mean(), info
+
+    (static_loss, static_info), static_grad = jax.jit(jax.value_and_grad(static_warmup, has_aux=True))(actions)
+    np.testing.assert_array_equal(static_loss, baseline)
+    np.testing.assert_allclose(static_grad, baseline_grad, rtol=1e-6, atol=1e-8)
+    assert float(static_info["ttc/alpha"]) == 0.0
+    assert float(static_info["ttc/delay_mean"]) == 0.0
+    assert float(static_info["ttc/delay_0_fraction"]) == 1.0
+    assert float(static_info["ttc/delay_1_fraction"]) == 0.0
     jax.tree.map(np.testing.assert_array_equal, params_before, nnx.state(model).to_pure_dict())
+
+
+def test_omitting_permanently_masked_camera_preserves_alignment(small_pi05_config):
+    cfg = dataclasses.replace(
+        small_pi05_config,
+        action_dim=32,
+        tolerance_tokens=True,
+        action_loss_groups=(("action", 0, 7, 1.0), ("rotation_tolerance", 7, 13, 0.5)),
+        ttc=rtc.TTCConfig(enabled=True),
+    )
+    key = jax.random.key(42)
+    excluded = "right_wrist_0_rgb"
+    graph, params = nnx.split(cfg.create(key))
+
+    def observations(n, seed):
+        obs = cfg.fake_obs(n)
+        masks = {**obs.image_masks, excluded: jnp.zeros(n, dtype=bool)}
+        images = {name: jax.random.uniform(jax.random.key(seed + i), image.shape, minval=-1., maxval=1.)
+                  for i, (name, image) in enumerate(obs.images.items())}
+        return dataclasses.replace(obs, image_masks=masks, images=images)
+
+    def compact(obs):
+        return dataclasses.replace(
+            obs,
+            images={name: image for name, image in obs.images.items() if name != excluded},
+            image_masks={name: mask for name, mask in obs.image_masks.items() if name != excluded},
+        )
+
+    nominal, paired = observations(5, 10), observations(1, 20)
+    actions = jax.random.normal(jax.random.key(43), (5, cfg.action_horizon, cfg.action_dim))
+
+    def objective(trainable, nominal, tolerance, step):
+        model = nnx.merge(graph, trainable)
+        (fm, consistency), _ = model.compute_tolerance_flow_alignment(
+            key, nominal, actions, tolerance, training_step=step, total_training_steps=100,
+        )
+        if consistency is None:
+            consistency = jnp.zeros_like(fm)
+        return fm + consistency, (fm, consistency)
+
+    evaluate = jax.jit(jax.value_and_grad(objective, has_aux=True))
+    for tolerance, compact_tolerance, step in ((None, None, 0), (paired, compact(paired), 70)):
+        (expected_loss, expected_parts), expected_grad = evaluate(params, nominal, tolerance, step)
+        (actual_loss, actual_parts), actual_grad = evaluate(params, compact(nominal), compact_tolerance, step)
+        np.testing.assert_allclose(actual_loss, expected_loss, rtol=2e-5, atol=1e-6)
+        np.testing.assert_allclose(actual_parts, expected_parts, rtol=2e-5, atol=1e-6)
+        jax.tree.map(
+            lambda actual, expected: np.testing.assert_allclose(actual, expected, rtol=2e-4, atol=2e-6),
+            actual_grad, expected_grad,
+        )
+
+
+@pytest.mark.parametrize("tolerance_tokens", [False, True])
+def test_sampling_can_omit_masked_right_wrist(small_pi05_config, tolerance_tokens, monkeypatch):
+    config = dataclasses.replace(
+        small_pi05_config,
+        ttc=rtc.TTCConfig(enabled=True),
+        tolerance_tokens=tolerance_tokens,
+        action_dim=32,
+        action_loss_groups=(("action", 0, 7, 1.0), ("rotation_tolerance", 7, 13, 1.0)),
+    )
+    key = jax.random.key(9)
+    model = config.create(key)
+    obs = config.fake_obs(1)
+    right = "right_wrist_0_rgb"
+    masked = dataclasses.replace(obs, image_masks={**obs.image_masks, right: jnp.zeros(1, dtype=bool)})
+    compact = dataclasses.replace(
+        masked,
+        images={name: image for name, image in obs.images.items() if name != right},
+        image_masks={name: mask for name, mask in obs.image_masks.items() if name != right},
+    )
+    noise = jax.random.normal(key, (1, config.action_horizon, config.action_dim))
+    prior = jnp.full_like(noise, 0.25)
+    seen = []
+    embed_prefix = pi0.Pi0.embed_prefix
+
+    def track_cameras(model, observation):
+        seen.append(tuple(observation.images))
+        return embed_prefix(model, observation)
+
+    monkeypatch.setattr(pi0.Pi0, "embed_prefix", track_cameras)
+    sample = nnx_utils.module_jit(model.sample_actions)
+    kwargs = {"num_steps": 3, "noise": noise, "action_prefix": prior, "prefix_lengths": jnp.asarray([2])}
+    expected = sample(key, masked, **kwargs)
+    actual = sample(key, compact, **kwargs)
+    np.testing.assert_allclose(actual, expected, rtol=2e-5, atol=2e-6)
+    np.testing.assert_array_equal(actual[:, :2], prior[:, :2])
+    assert seen == [model_lib.IMAGE_KEYS, ("base_0_rgb", "left_wrist_0_rgb")]
 
 
 def test_pi05_ttc_jit_loss_parameter_gradient_and_sampling(small_pi05):

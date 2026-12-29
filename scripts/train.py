@@ -9,7 +9,6 @@ from typing import Any
 
 import etils.epath as epath
 import flax.nnx as nnx
-from flax.training import common_utils
 import flax.traverse_util as traverse_util
 import jax
 import jax.experimental
@@ -114,7 +113,9 @@ def init_train_state(
     return train_state, state_sharding
 
 
-def flow_alignment_gradients(config, model_def, frozen, trainable, rng, step, batch):
+def flow_alignment_gradients(
+    config, model_def, frozen, trainable, rng, step, batch, *, log_gradients=False, return_components=False,
+):
     nominal, actions, tolerance = batch
 
     def losses(params):
@@ -124,42 +125,52 @@ def flow_alignment_gradients(config, model_def, frozen, trainable, rng, step, ba
             rng, nominal, actions, tolerance, training_step=step, total_training_steps=config.num_train_steps,
         )
 
-    (fm, consistency), pullback, info = jax.vjp(losses, trainable, has_aux=True)
-    completed_step = step + 1
-    weight = jnp.clip((completed_step - 2000) / 1000.0, 0.0, 1.0)
-    one, zero = jnp.ones_like(fm), jnp.zeros_like(fm)
-    log_step = (completed_step % config.log_interval == 0) | (completed_step == config.num_train_steps)
+    def total_loss(params):
+        (fm, consistency), info = losses(params)
+        if tolerance is None:
+            return fm, {**info, "loss/fm": fm, "alignment/lambda": jnp.asarray(0.0)}
+        return fm + consistency, {
+            **info, "loss/fm": fm, "loss/consistency": consistency, "alignment/lambda": jnp.asarray(1.0),
+        }
 
-    def gradients_with_norms():
+    if tolerance is not None and log_gradients:
+        (fm, consistency), pullback, info = jax.vjp(losses, trainable, has_aux=True)
+        one, zero = jnp.ones_like(fm), jnp.zeros_like(fm)
         fm_grads, = pullback((one, zero))
         cons_grads, = pullback((zero, one))
-        grads = jax.tree.map(lambda main, cons: main + weight * cons, fm_grads, cons_grads)
-        return grads, optax.global_norm(fm_grads), optax.global_norm(cons_grads)
+        metrics = {
+            **info,
+            "loss/fm": fm,
+            "loss/consistency": consistency,
+            "alignment/lambda": one,
+        }
+        if return_components:
+            return fm + consistency, metrics, (fm_grads, cons_grads)
+        grads = jax.tree.map(jnp.add, fm_grads, cons_grads)
+        return fm + consistency, {
+            **metrics,
+            "grad_norm/fm": optax.global_norm(fm_grads),
+            "grad_norm/consistency": optax.global_norm(cons_grads),
+        }, grads
 
-    def joint_gradients():
-        grads, = pullback((one, weight))
-        return grads, zero, zero
-
-    grads, fm_norm, cons_norm = jax.lax.cond(log_step, gradients_with_norms, joint_gradients)
-    return fm + weight * consistency, {
-        **info,
-        "loss/fm": fm,
-        "loss/consistency": consistency,
-        "alignment/lambda": weight,
-        "grad_norm/fm": fm_norm,
-        "grad_norm/consistency": cons_norm,
-    }, grads
+    (loss, info), grads = jax.value_and_grad(total_loss, has_aux=True)(trainable)
+    if log_gradients:
+        info["grad_norm/fm"] = optax.global_norm(grads)
+    return loss, info, grads
 
 
-@at.typecheck
-def train_step(
+def compute_step_gradients(
     config: _config.TrainConfig,
     rng: at.KeyArrayLike,
     state: training_utils.TrainState,
     batch: _data_loader.TrainingBatch,
-) -> tuple[training_utils.TrainState, dict[str, at.Array]]:
+    *,
+    log_alignment_gradients: bool = False,
+    return_components: bool = False,
+):
     model = nnx.merge(state.model_def, state.params)
     model.train()
+    nominal_alignment_warmup = config.tolerance_flow_alignment and batch[2] is None
 
     @at.typecheck
     def loss_fn(
@@ -168,6 +179,11 @@ def train_step(
         ttc_kwargs = {}
         if getattr(getattr(config.model, "ttc", None), "enabled", False):
             ttc_kwargs = {"training_step": state.step, "total_training_steps": config.num_train_steps}
+            if (
+                nominal_alignment_warmup
+                and _config.FLOW_ALIGNMENT_WARMUP_STEPS <= config.num_train_steps * config.model.ttc.warmup_fraction
+            ):
+                ttc_kwargs["ttc_static_zero_delay"] = True
         chunked_loss, chunked_loss_info = model.compute_loss_with_breakdown(
             rng, observation, actions, train=True, **ttc_kwargs
         )
@@ -175,18 +191,35 @@ def train_step(
         return jnp.mean(chunked_loss), loss_info
 
     train_rng = jax.random.fold_in(rng, state.step)
-    if config.tolerance_flow_alignment:
+    # A nominal-only alignment batch should use the same loss and NNX
+    # differentiation as ordinary TTC training. In particular, the zero-delay
+    # TTC branch uses a scalar timestep per sample, not an H-token condition.
+    alignment_active = config.tolerance_flow_alignment and batch[2] is not None
+    if alignment_active:
         params, frozen = state.params.split(config.trainable_filter, ...)
         loss, loss_info, grads = flow_alignment_gradients(
             config, state.model_def, frozen, params, train_rng, state.step, batch,
+            log_gradients=log_alignment_gradients,
+            return_components=return_components,
         )
     else:
-        observation, actions = batch
+        observation, actions = batch[:2]
         diff_state = nnx.DiffState(0, config.trainable_filter)
         (loss, loss_info), grads = nnx.value_and_grad(loss_fn, argnums=diff_state, has_aux=True)(
             model, train_rng, observation, actions
         )
-        params = state.params.filter(config.trainable_filter)
+        if config.tolerance_flow_alignment:
+            loss_info.update({"loss/fm": loss, "alignment/lambda": jnp.asarray(0.0)})
+            if log_alignment_gradients and not return_components:
+                loss_info["grad_norm/fm"] = optax.global_norm(grads)
+    if return_components and log_alignment_gradients and not alignment_active:
+        grads = (grads,)
+    return grads, {"loss": loss, **loss_info}
+
+
+def apply_step_gradients(config, state, grads, loss_info):
+    model = nnx.merge(state.model_def, state.params)
+    params = state.params.filter(config.trainable_filter)
     updates, new_opt_state = state.tx.update(grads, state.opt_state, params)
     new_params = optax.apply_updates(params, updates)
 
@@ -213,12 +246,49 @@ def train_step(
         ),
     )
     info = {
-        "loss": loss,
         **loss_info,
         "grad_norm": optax.global_norm(grads),
         "param_norm": optax.global_norm(kernel_params),
     }
     return new_state, info
+
+
+@at.typecheck
+def train_step(
+    config: _config.TrainConfig,
+    rng: at.KeyArrayLike,
+    state: training_utils.TrainState,
+    batch: _data_loader.TrainingBatch,
+    *,
+    log_alignment_gradients: bool = False,
+) -> tuple[training_utils.TrainState, dict[str, at.Array]]:
+    grads, metrics = compute_step_gradients(config, rng, state, batch, log_alignment_gradients=log_alignment_gradients)
+    return apply_step_gradients(config, state, grads, metrics)
+
+
+def alignment_microbatches(batch, device_count, count):
+    """Split each device's rows equally; keep every nominal/replay pair intact."""
+    def take(x, i):
+        if x.shape[0] % (device_count * count):
+            raise ValueError("Microbatch count must divide the per-device nominal and replay counts")
+        return x.reshape(device_count, count, -1, *x.shape[1:])[:, i].reshape(
+            x.shape[0] // count, *x.shape[1:]
+        )
+
+    return tuple(jax.tree.map(lambda x: take(x, i), batch) for i in range(count))
+
+
+def finish_alignment_accumulation(config, state, grad_sums, metric_sums, count, *, log_gradients):
+    grads = jax.tree.map(lambda g: g / count, grad_sums)
+    metrics = jax.tree.map(lambda x: x / count, metric_sums)
+    if log_gradients:
+        metrics["grad_norm/fm"] = optax.global_norm(grads[0])
+        if len(grads) == 2:
+            metrics["grad_norm/consistency"] = optax.global_norm(grads[1])
+            grads = jax.tree.map(jnp.add, *grads)
+        else:
+            grads = grads[0]
+    return apply_step_gradients(config, state, grads, metrics)
 
 
 def validation_step(
@@ -353,10 +423,13 @@ def main(config: _config.TrainConfig):
     )
     experiment_tracking.init_swanlab(config, resuming=resuming)
 
+    needs_step = config.tolerance_flow_alignment or config.tolerance_balanced_sampling
+    loader_start_step = checkpoint_manager.latest_step() if resuming and needs_step else 0
     data_loader = _data_loader.create_data_loader(
         config,
         sharding=data_sharding,
         shuffle=True,
+        start_step=loader_start_step,
     )
     validation_loaders, val_batch_size = create_validation_loaders(config, data_loader.data_config(), data_sharding)
 
@@ -379,14 +452,56 @@ def main(config: _config.TrainConfig):
     logging.info(f"Initialized train state:\n{training_utils.array_tree_to_info(train_state.params)}")
 
     if resuming:
+        _checkpoints.check_beast_checkpoint(config.checkpoint_dir / str(checkpoint_manager.latest_step()), config.model)
         train_state = _checkpoints.restore_state(checkpoint_manager, train_state, data_loader)
 
-    ptrain_step = jax.jit(
-        functools.partial(train_step, config),
-        in_shardings=(replicated_sharding, train_state_sharding, data_sharding),
-        out_shardings=(train_state_sharding, replicated_sharding),
-        donate_argnums=(1,),
-    )
+    def compile_train_step(*, log_alignment_gradients):
+        return jax.jit(
+            functools.partial(train_step, config, log_alignment_gradients=log_alignment_gradients),
+            in_shardings=(replicated_sharding, train_state_sharding, data_sharding),
+            out_shardings=(train_state_sharding, replicated_sharding),
+            donate_argnums=(1,),
+        )
+
+    ptrain_step = compile_train_step(log_alignment_gradients=False)
+    plog_step = compile_train_step(log_alignment_gradients=True) if config.tolerance_flow_alignment else ptrain_step
+
+    if not config.tolerance_flow_alignment and config.alignment_microbatches != 1:
+        raise ValueError("Use gradient_accumulation_steps for ordinary training.")
+    microbatches = config.alignment_microbatches if config.tolerance_flow_alignment else config.gradient_accumulation_steps
+    if microbatches != 1:
+        if microbatches < 1 or config.batch_size % (device_count * microbatches):
+            raise ValueError("Microbatches must split evenly across devices")
+        if config.tolerance_flow_alignment and config.batch_size % (device_count * 6 * microbatches):
+            raise ValueError("Alignment microbatches must keep equal, whole 5+1 groups on every device")
+        split_microbatches = jax.jit(
+            functools.partial(alignment_microbatches, device_count=device_count, count=microbatches),
+            in_shardings=(data_sharding,), out_shardings=(data_sharding,) * microbatches,
+        )
+
+        def compile_micro_step(log_gradients):
+            gradient_step = jax.jit(
+                functools.partial(compute_step_gradients, config, log_alignment_gradients=log_gradients,
+                                  return_components=log_gradients),
+                in_shardings=(replicated_sharding, train_state_sharding, data_sharding),
+            )
+            add = jax.jit(lambda a, b: jax.tree.map(jnp.add, a, b))
+            finish = jax.jit(
+                functools.partial(finish_alignment_accumulation, config, count=microbatches, log_gradients=log_gradients),
+                out_shardings=(train_state_sharding, replicated_sharding), donate_argnums=(0,),
+            )
+
+            def step(rng, state, batch):
+                sums = None
+                for i, microbatch in enumerate(split_microbatches(batch)):
+                    result = gradient_step(jax.random.fold_in(rng, i), state, microbatch)
+                    sums = result if sums is None else add(sums, result)
+                return finish(state, *sums)
+
+            return step
+
+        ptrain_step = compile_micro_step(False)
+        plog_step = compile_micro_step(True) if config.tolerance_flow_alignment else ptrain_step
 
     pvalidation_step = None
     if validation_loaders:
@@ -406,19 +521,24 @@ def main(config: _config.TrainConfig):
 
     infos = []
     for step in pbar:
-        with sharding.set_mesh(mesh):
-            train_state, info = ptrain_step(train_rng, train_state, batch)
         completed_step = step + 1
+        log_step = completed_step % config.log_interval == 0 or completed_step == config.num_train_steps
+        if config.tolerance_flow_alignment and (batch[2] is not None) != (
+            completed_step > _config.FLOW_ALIGNMENT_WARMUP_STEPS
+        ):
+            raise RuntimeError("Flow-alignment batch does not match the warmup phase.")
+        with sharding.set_mesh(mesh):
+            update_step = plog_step if log_step else ptrain_step
+            train_state, info = update_step(train_rng, train_state, batch)
         step_metrics = {}
         infos.append(info)
-        if completed_step % config.log_interval == 0 or completed_step == config.num_train_steps:
-            snapshot = {key: info[key] for key in ("grad_norm/fm", "grad_norm/consistency", "alignment/lambda")
-                        if key in info}
-            stacked_infos = common_utils.stack_forest(
-                [{key: value for key, value in item.items() if key not in snapshot} for item in infos]
-            )
-            reduced_info = jax.device_get(jax.tree.map(jnp.mean, stacked_infos))
-            reduced_info.update(jax.device_get(snapshot))
+        if log_step:
+            snapshot_keys = {"grad_norm/fm", "grad_norm/consistency", "alignment/lambda"}
+            reduced_info = jax.device_get({
+                key: info[key] if key in snapshot_keys else
+                jnp.mean(jnp.stack([item[key] for item in infos if key in item]))
+                for key in info
+            })
             info_str = ", ".join(f"{k}={v:.4f}" for k, v in reduced_info.items())
             pbar.write(f"Step {completed_step}: {info_str}")
             step_metrics.update({key: float(value) for key, value in reduced_info.items()})
@@ -442,15 +562,17 @@ def main(config: _config.TrainConfig):
             # Keep training and all validation metrics aligned to the same completed step.
             swanlab.log(step_metrics, step=completed_step)
         if save_checkpoint:
-            ttc_kwargs = {}
+            asset_kwargs = {}
+            if getattr(config.model, "beast", None) is not None:
+                asset_kwargs["beast_metadata"] = _checkpoints.beast_metadata(config.model)
             if getattr(getattr(config.model, "ttc", None), "enabled", False):
-                ttc_kwargs["ttc_metadata"] = {
+                asset_kwargs["ttc_metadata"] = {
                     "version": 1,
                     "config": dataclasses.asdict(config.model.ttc),
                     "total_training_steps": config.num_train_steps,
                     "completed_step": completed_step,
                 }
-            _checkpoints.save_state(checkpoint_manager, train_state, data_loader, completed_step, **ttc_kwargs)
+            _checkpoints.save_state(checkpoint_manager, train_state, data_loader, completed_step, **asset_kwargs)
         if completed_step < config.num_train_steps:
             batch = next(data_iter)
 

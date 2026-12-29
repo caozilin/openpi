@@ -27,17 +27,25 @@ ROTATION_TOLERANCE_ORDER = (
 )
 PHASES = ("pregrasp", "grasp", "postgrasp", "release")
 LABELED_PHASES = frozenset(("pregrasp", "postgrasp"))
+LEGACY_TOLERANCE_CONVENTION = "fixed_axis_xyz_rpy"
+PHASE_DEPENDENT_TOLERANCE_CONVENTION = "phase_dependent_app_zxy_exec_xyz"
+TOLERANCE_COMPOSITIONS = {
+    LEGACY_TOLERANCE_CONVENTION: "Rz(yaw) @ Ry(pitch) @ Rx(roll)",
+    PHASE_DEPENDENT_TOLERANCE_CONVENTION: (
+        "APP: Rz(xi_z) @ Rx(xi_x) @ Rref @ Ry_body(xi_y); EXEC: Rz(xi_z) @ Ry(xi_y) @ Rx(xi_x) @ Rref"
+    ),
+}
 
 
-def tolerance_label_metadata() -> dict[str, Any]:
+def tolerance_label_metadata(coordinate_convention: str = LEGACY_TOLERANCE_CONVENTION) -> dict[str, Any]:
     return {
         "file": TOLERANCE_LABEL_FILE,
         "schema_version": "1.0",
         "dimension": 6,
         "units": "rad",
         "order": list(ROTATION_TOLERANCE_ORDER),
-        "coordinate_convention": "fixed_axis_xyz_rpy",
-        "rotation_composition": "Rz(yaw) @ Ry(pitch) @ Rx(roll)",
+        "coordinate_convention": coordinate_convention,
+        "rotation_composition": TOLERANCE_COMPOSITIONS[coordinate_convention],
         "reference": "realtime_nominal",
         "assignment": "subtask_index_and_phase",
         "missing_labels": "unlabeled; never substitute zero for Pre/Post",
@@ -45,12 +53,14 @@ def tolerance_label_metadata() -> dict[str, Any]:
     }
 
 
-def export_metadata(*, joint_task_tolerance: bool) -> dict[str, Any]:
+def export_metadata(
+    *, joint_task_tolerance: bool, coordinate_convention: str = LEGACY_TOLERANCE_CONVENTION
+) -> dict[str, Any]:
     return {
         "source_schema": SOURCE_SCHEMA,
         "source_dataset_release_version": DATASET_RELEASE_VERSION,
         "joint_task_tolerance": joint_task_tolerance,
-        "tolerance_labels": tolerance_label_metadata() if joint_task_tolerance else None,
+        "tolerance_labels": tolerance_label_metadata(coordinate_convention) if joint_task_tolerance else None,
     }
 
 
@@ -59,7 +69,13 @@ def validate_export_info(info: dict[str, Any], *, joint_task_tolerance: bool | N
     mode = info.get("joint_task_tolerance")
     if type(mode) is not bool:
         raise ValueError("Missing current TaskTol export metadata; reconvert the schema 8.0 dataset")
-    expected = export_metadata(joint_task_tolerance=mode)
+    convention = LEGACY_TOLERANCE_CONVENTION
+    if mode:
+        labels = info.get("tolerance_labels")
+        convention = labels.get("coordinate_convention") if isinstance(labels, dict) else None
+        if not isinstance(convention, str) or convention not in TOLERANCE_COMPOSITIONS:
+            raise ValueError("Incompatible TaskTol tolerance coordinate convention")
+    expected = export_metadata(joint_task_tolerance=mode, coordinate_convention=convention)
     if any(info.get(key) != value for key, value in expected.items()):
         raise ValueError("Incompatible TaskTol source schema or label contract; reconvert the schema 8.0 dataset")
     if joint_task_tolerance and not mode:
@@ -107,14 +123,20 @@ def load_rotation_tolerance(
     episode_dir: Path,
     document: dict[str, Any],
     trajectory_sha256: str,
+    *,
+    coordinate_convention: str | None = None,
 ) -> np.ndarray:
     """Expand completed subtask/phase labels to row-aligned [N,6] targets."""
     path = episode_dir / TOLERANCE_LABEL_FILE
     if not path.is_file():
         raise FileNotFoundError(f"{path}: missing tolerance labels; use action-only conversion or complete labeling")
     labels = json.loads(path.read_text(encoding="utf-8"))
-    if not isinstance(labels, dict) or any(
-        labels.get(key) != value for key, value in tolerance_label_metadata().items()
+    actual_convention = labels.get("coordinate_convention") if isinstance(labels, dict) else None
+    if (
+        not isinstance(actual_convention, str)
+        or actual_convention not in TOLERANCE_COMPOSITIONS
+        or (coordinate_convention is not None and actual_convention != coordinate_convention)
+        or any(labels.get(key) != value for key, value in tolerance_label_metadata(actual_convention).items())
     ):
         raise ValueError(f"{path}: invalid tolerance label metadata")
     frames = document["trajectory"]

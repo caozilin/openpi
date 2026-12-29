@@ -25,7 +25,7 @@ import openpi.transforms as _transforms
 
 T_co = TypeVar("T_co", covariant=True)
 TrainingBatch = tuple[_model.Observation, _model.Actions] | tuple[
-    _model.Observation, _model.Actions, _model.Observation
+    _model.Observation, _model.Actions, _model.Observation | None
 ]
 
 
@@ -102,6 +102,66 @@ def _flow_alignment_indices(root: pathlib.Path, dataset_length: int) -> tuple[np
     return np.concatenate(unpaired), np.concatenate(paired)
 
 
+def _tolerance_trajectory_indices(dataset) -> tuple[np.ndarray, np.ndarray]:
+    while isinstance(dataset, TransformedDataset):
+        dataset = dataset._dataset  # noqa: SLF001
+    hf_dataset = getattr(dataset, "hf_dataset", None)
+    if hf_dataset is None:
+        raise ValueError("Tolerance-balanced sampling requires a LeRobot dataset with trajectory labels.")
+    try:
+        column = hf_dataset.with_format(None, columns=["trajectory_is_tolerance"])["trajectory_is_tolerance"]
+    except (AttributeError, KeyError) as exc:
+        raise ValueError("Tolerance-balanced sampling requires trajectory_is_tolerance in the dataset.") from exc
+    if torch.is_tensor(column):
+        column = column.detach().cpu().numpy()
+    labels = np.asarray(column)
+    if labels.ndim > 1:
+        labels = labels.reshape(len(dataset), -1)
+        if labels.shape[1] != 1:
+            raise ValueError("trajectory_is_tolerance must contain one label per dataset row.")
+        labels = labels[:, 0]
+    if labels.shape != (len(dataset),) or not np.isin(labels, (0, 1)).all():
+        raise ValueError("trajectory_is_tolerance must contain one binary label per dataset row.")
+    nominal = np.flatnonzero(labels == 0)
+    tolerance = np.flatnonzero(labels == 1)
+    if not len(nominal) or not len(tolerance):
+        raise ValueError("Tolerance-balanced sampling requires both nominal and tolerance rows.")
+    return nominal, tolerance
+
+
+class _ToleranceBalancedBatchSampler:
+    def __init__(self, nominal, tolerance, batch_size, *, shuffle, seed, tolerance_sample_percent=50, start_step=0):
+        if batch_size < 2 or batch_size % 2:
+            raise ValueError("Tolerance-balanced sampling requires an even batch size of at least two.")
+        if type(tolerance_sample_percent) is not int or not 0 < tolerance_sample_percent < 100:
+            raise ValueError("tolerance_sample_percent must be an integer from 1 to 99.")
+        if not len(nominal) or not len(tolerance):
+            raise ValueError("Tolerance-balanced sampling requires both trajectory classes.")
+        self.nominal = np.asarray(nominal, dtype=np.int64)
+        self.tolerance = np.asarray(tolerance, dtype=np.int64)
+        self.batch_size = batch_size
+        self.tolerance_units = batch_size * tolerance_sample_percent
+        # Round the cumulative number of tolerance rows, retaining carry across epochs.
+        self.remainder = (50 + start_step * self.tolerance_units) % 100
+        self.shuffle = shuffle
+        self.rng = np.random.default_rng(seed)
+        self.num_batches = max(1, (len(self.nominal) + len(self.tolerance)) // batch_size)
+
+    def __len__(self):
+        return self.num_batches
+
+    def __iter__(self):
+        for _ in range(self.num_batches):
+            tolerance_count, self.remainder = divmod(self.remainder + self.tolerance_units, 100)
+            indices = np.concatenate((
+                self.rng.choice(self.nominal, self.batch_size - tolerance_count, replace=True),
+                self.rng.choice(self.tolerance, tolerance_count, replace=True),
+            ))
+            if self.shuffle:
+                self.rng.shuffle(indices)
+            yield indices.tolist()
+
+
 class _FlowAlignmentDataset:
     def __init__(self, dataset):
         self.dataset = dataset
@@ -115,14 +175,15 @@ class _FlowAlignmentDataset:
 
 
 class _FlowAlignmentBatchSampler:
-    def __init__(self, unpaired, paired, batch_size, *, shuffle, seed):
+    def __init__(self, unpaired, paired, batch_size, *, shuffle, seed, start_step=0):
         self.unpaired = unpaired
         self.paired = paired
-        self.pair_count = batch_size // 5
+        self.pair_count = batch_size // 6
         self.shuffle = shuffle
         self.rng = np.random.default_rng(seed)
-        if batch_size < 5 or batch_size % 5 or not len(self):
-            raise ValueError("Flow alignment needs a full 4:1 stratified batch.")
+        self.step = start_step
+        if batch_size < 6 or batch_size % 6 or not len(self):
+            raise ValueError("Flow alignment needs complete groups of four unpaired and one paired nominal plus its replay.")
 
     def __len__(self):
         return min(len(self.unpaired) // (self.pair_count * 4), len(self.paired) // self.pair_count)
@@ -131,20 +192,22 @@ class _FlowAlignmentBatchSampler:
         nominal = self.rng.permutation(self.unpaired) if self.shuffle else self.unpaired
         pairs = self.rng.permutation(self.paired) if self.shuffle else self.paired
         for batch in range(len(self)):
+            alignment_active = self.step >= _config.FLOW_ALIGNMENT_WARMUP_STEPS
             start = batch * self.pair_count
             indices = []
             for pair_index in range(start, start + self.pair_count):
                 indices.extend((int(row), None) for row in nominal[pair_index * 4 : (pair_index + 1) * 4])
                 paired_nominal, tolerance = pairs[pair_index]
-                indices.append((int(paired_nominal), int(tolerance)))
+                indices.append((int(paired_nominal), int(tolerance) if alignment_active else None))
+            self.step += 1
             yield indices
 
 
 def _collate_flow_alignment(items):
     nominal, tolerance = zip(*items, strict=True)
-    tolerance = _collate_fn([{key: value for key, value in item.items() if key != "actions"}
-                             for item in tolerance if item is not None])
-    return _collate_fn(nominal), tolerance
+    replays = [{key: value for key, value in item.items() if key != "actions"}
+               for item in tolerance if item is not None]
+    return _collate_fn(nominal), _collate_fn(replays) if replays else None
 
 
 def _find_arrow_cache_entry(cache_root: pathlib.Path, expected_num_rows: int) -> tuple[pathlib.Path, list[pathlib.Path]]:
@@ -374,8 +437,10 @@ def create_torch_dataset(
             )
         elif data_config.source_schema == _tasktol_real_dataset.SOURCE_SCHEMA:
             _tasktol_real_dataset.validate_export_info(dataset_meta.info)
+    beast_config = getattr(model_config, "beast", None)
+    start = -1 if beast_config and beast_config.anchor else 0
     delta_timestamps = {
-        key: [t / dataset_meta.fps for t in range(action_horizon)] for key in data_config.action_sequence_keys
+        key: [t / dataset_meta.fps for t in range(start, action_horizon)] for key in data_config.action_sequence_keys
     }
     if data_config.lerobot_arrow_cache_dir is not None:
         if dataset_root is None:
@@ -476,6 +541,7 @@ def create_data_loader(
     num_batches: int | None = None,
     skip_norm_stats: bool = False,
     framework: Literal["jax", "pytorch"] = "jax",
+    start_step: int = 0,
 ) -> DataLoader[TrainingBatch]:
     """Create a data loader for training.
 
@@ -486,6 +552,7 @@ def create_data_loader(
         num_batches: Determines the number of batches to return.
         skip_norm_stats: Whether to skip data normalization.
         framework: The framework to use ("jax" or "pytorch").
+        start_step: Number of completed steps, used to skip replay decoding during flow-alignment warmup.
     """
     data_config = config.data.create(config.assets_dirs, config.model)
     logging.info(f"data_config: {data_config}")
@@ -493,27 +560,30 @@ def create_data_loader(
     if config.tolerance_flow_alignment:
         if framework != "jax" or config.fsdp_devices != 1 or data_config.lerobot_dataset_root is None:
             raise ValueError("Flow alignment requires local LeRobot data and JAX data parallelism (FSDP=1).")
-        if config.batch_size != 80 or 16 % jax.device_count():
-            raise ValueError("Flow alignment requires batch size 80 and a device count dividing 16.")
+        devices = jax.device_count()
+        if config.batch_size < 6 * devices or config.batch_size % (6 * devices):
+            raise ValueError("Flow alignment requires whole groups of five nominal samples and one replay per device.")
         root = pathlib.Path(data_config.lerobot_dataset_root).expanduser()
         dataset = create_torch_dataset(data_config, config.model.action_horizon, config.model)
         unpaired, paired = _flow_alignment_indices(root, len(dataset))
         dataset = transform_dataset(dataset, data_config, skip_norm_stats=skip_norm_stats)
         loader = TorchDataLoader(
             _FlowAlignmentDataset(dataset),
-            local_batch_size=config.batch_size,
+            local_batch_size=config.batch_size * 5 // 6,
             sharding=sharding,
             num_batches=num_batches,
             num_workers=config.num_workers,
             seed=config.seed,
             batch_sampler=_FlowAlignmentBatchSampler(
-                unpaired, paired, config.batch_size, shuffle=shuffle, seed=config.seed,
+                unpaired, paired, config.batch_size, shuffle=shuffle, seed=config.seed, start_step=start_step,
             ),
             collate_fn=_collate_flow_alignment,
         )
         return DataLoaderImpl(data_config, loader, flow_alignment=True)
 
     if data_config.rlds_data_dir is not None:
+        if config.tolerance_balanced_sampling:
+            raise ValueError("Tolerance-balanced sampling is supported only for labeled LeRobot datasets.")
         return create_rlds_data_loader(
             data_config,
             action_horizon=config.model.action_horizon,
@@ -536,6 +606,9 @@ def create_data_loader(
         seed=config.seed,
         skip_norm_stats=skip_norm_stats,
         framework=framework,
+        tolerance_balanced_sampling=config.tolerance_balanced_sampling,
+        tolerance_sample_percent=config.tolerance_sample_percent,
+        start_step=start_step,
     )
 
 
@@ -553,6 +626,9 @@ def create_torch_data_loader(
     num_workers: int = 0,
     seed: int = 0,
     framework: str = "jax",
+    tolerance_balanced_sampling: bool = False,
+    tolerance_sample_percent: int = 50,
+    start_step: int = 0,
 ) -> DataLoader[tuple[_model.Observation, _model.Actions]]:
     """Create a data loader for training.
 
@@ -572,7 +648,10 @@ def create_torch_data_loader(
             execute in the main process.
         seed: The seed to use for shuffling the data.
     """
+    if tolerance_balanced_sampling and framework != "jax":
+        raise ValueError("Tolerance-balanced sampling currently requires the JAX training loader.")
     dataset = create_torch_dataset(data_config, action_horizon, model_config)
+    tolerance_indices = _tolerance_trajectory_indices(dataset) if tolerance_balanced_sampling else None
     dataset = transform_dataset(dataset, data_config, skip_norm_stats=skip_norm_stats)
 
     # Use TorchDataLoader for both frameworks
@@ -594,6 +673,21 @@ def create_torch_data_loader(
     else:
         local_batch_size = batch_size // jax.process_count()
 
+    batch_sampler = None
+    if tolerance_indices is not None:
+        if batch_size % jax.process_count():
+            raise ValueError("Tolerance-balanced sampling requires batch size divisible by JAX process count.")
+        nominal, tolerance = tolerance_indices
+        batch_sampler = _ToleranceBalancedBatchSampler(
+            nominal,
+            tolerance,
+            local_batch_size,
+            shuffle=shuffle,
+            seed=seed,
+            tolerance_sample_percent=tolerance_sample_percent,
+            start_step=start_step,
+        )
+
     logging.info(f"local_batch_size: {local_batch_size}")
     data_loader = TorchDataLoader(
         dataset,
@@ -606,6 +700,7 @@ def create_torch_data_loader(
         num_workers=num_workers,
         seed=seed,
         framework=framework,
+        batch_sampler=batch_sampler,
     )
 
     return DataLoaderImpl(data_config, data_loader)
@@ -823,6 +918,10 @@ class DataLoaderImpl(DataLoader):
         for batch in self._data_loader:
             if self._flow_alignment:
                 nominal, tolerance = batch
-                yield _model.Observation.from_dict(nominal), nominal["actions"], _model.Observation.from_dict(tolerance)
+                yield (
+                    _model.Observation.from_dict(nominal),
+                    nominal["actions"],
+                    _model.Observation.from_dict(tolerance) if tolerance is not None else None,
+                )
             else:
                 yield _model.Observation.from_dict(batch), batch["actions"]

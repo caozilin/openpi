@@ -10,6 +10,7 @@ from openpi.shared.libero_joint_dataset import validate_tolerance
 class LiberoJointInputs(transforms.DataTransformFn):
     model_type: _model.ModelType
     tolerance_trajectory_action_loss_weight: float = 1.0
+    main_view_only: bool = False
 
     def __call__(self, data: dict) -> dict:
         if not np.isfinite(self.tolerance_trajectory_action_loss_weight) or self.tolerance_trajectory_action_loss_weight < 0:
@@ -17,7 +18,7 @@ class LiberoJointInputs(transforms.DataTransformFn):
         state = np.asarray(data['observation/state'], dtype=np.float32)
         if state.shape != (8,) or not np.isfinite(state).all():
             raise ValueError(f'LIBERO requires finite preaction state8, got {state.shape}')
-        result = LiberoInputs(self.model_type)(data)
+        result = LiberoInputs(self.model_type, main_view_only=self.main_view_only)(data)
         result['state'] = state
         if 'actions' in data:
             actions = np.asarray(data['actions'], dtype=np.float32)

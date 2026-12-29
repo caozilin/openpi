@@ -5,6 +5,33 @@ data/
 wandb/
 swanlog/
 
+# Local rollout data and model artifacts. Keep analysis code, configs and
+# experiment_records visible to Git and tools that snapshot untracked files.
+/analysis/**/jobs/
+/analysis/**/cases/
+/analysis/**/full/ep[0-9]*/
+/analysis/**/raw-mixed/
+/analysis/**/replay/media/
+/analysis/**/trajectories/
+/analysis/**/jax-cache/
+/analysis/**/weights/
+/analysis/**/checkpoint_backup/
+/analysis/**/*.mp4
+/analysis/**/*.webm
+/analysis/**/*.gz
+/analysis/**/*.zst
+/analysis/**/*.npz
+/analysis/**/*.npy
+/analysis/**/*.pt
+/analysis/**/*.safetensors
+/analysis/**/trial.json
+/analysis/**/trajectory.json
+/analysis/**/rollout.json
+/analysis/**/all_turns.jsonl
+/analysis/**/*_pixels.jsonl
+/analysis/**/turns.csv
+/analysis/**/timing.csv
+
 # Local experiment dependencies and downloaded demonstration samples.
 /experiments/libero_tasktol_compat/locked_wheels/
 /experiments/libero_tasktol_compat/replay_provenance_audit/official_rlds_samples/**/*.tfrecord

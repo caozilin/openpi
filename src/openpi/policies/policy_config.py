@@ -48,6 +48,7 @@ def create_trained_policy(
     """
     repack_transforms = repack_transforms or transforms.Group()
     checkpoint_dir = download.maybe_download(str(checkpoint_dir))
+    _checkpoints.check_beast_checkpoint(checkpoint_dir, train_config.model)
     ttc_path = checkpoint_dir / "assets" / "ttc.json"
     if ttc_path.exists():
         ttc_metadata = json.loads(ttc_path.read_text())

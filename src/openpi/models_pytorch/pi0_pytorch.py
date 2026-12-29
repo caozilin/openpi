@@ -84,6 +84,8 @@ def make_att_2d_masks(pad_masks, att_masks):
 class PI0Pytorch(nn.Module):
     def __init__(self, config):
         super().__init__()
+        if getattr(config, "beast", None) is not None:
+            raise ValueError("BEAST requires the JAX implementation")
         if getattr(config, "tolerance_tokens", False):
             raise ValueError("TaskTol tolerance tokens require the JAX implementation")
         self.config = config
@@ -162,7 +164,8 @@ class PI0Pytorch(nn.Module):
 
     def _preprocess_observation(self, observation, *, train=True):
         """Helper method to preprocess observation."""
-        observation = _preprocessing.preprocess_observation_pytorch(observation, train=train)
+        image_keys = getattr(self.config, "training_image_keys", None) if train else None
+        observation = _preprocessing.preprocess_observation_pytorch(observation, train=train, image_keys=image_keys)
         return (
             list(observation.images.values()),
             list(observation.image_masks.values()),

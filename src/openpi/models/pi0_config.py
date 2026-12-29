@@ -6,6 +6,7 @@ import jax
 import jax.numpy as jnp
 from typing_extensions import override
 
+from openpi.models import beast as _beast
 from openpi.models import model as _model
 from openpi.models import rtc
 import openpi.models.gemma as _gemma
@@ -40,8 +41,25 @@ class Pi0Config(_model.BaseModelConfig):
     # Use two H-token blocks for joint13 actions and six directional rotation tolerances (JAX pi05).
     tolerance_tokens: bool = False
     ttc: rtc.TTCConfig = dataclasses.field(default_factory=rtc.TTCConfig)
+    # By default, use the camera slots supplied by the input adapter. Override
+    # this only if the dataset guarantees that excluded slots are always masked.
+    training_image_keys: tuple[str, ...] | None = None
+
+    beast: _beast.BeastConfig | None = None
 
     def __post_init__(self):
+        if self.beast is not None:
+            self.beast.validate(self.action_horizon)
+            if (not self.pi05 or self.ttc.enabled or self.tolerance_tokens or self.action_dim != 32
+                    or self.action_loss_groups != (("action", 0, 7, 1.0),)):
+                raise ValueError("BEAST requires JAX pi05 with LIBERO action7 supervision and no TTC")
+
+        if self.training_image_keys is not None and (
+            not self.training_image_keys
+            or len(set(self.training_image_keys)) != len(self.training_image_keys)
+            or any(key not in _model.IMAGE_KEYS for key in self.training_image_keys)
+        ):
+            raise ValueError("training_image_keys must select distinct, known camera slots")
         if self.tolerance_tokens:
             layout = {(name, start, end) for name, start, end, _ in self.action_loss_groups or ()}
             if not self.pi05 or self.action_dim != 32 or layout != {("action", 0, 7), ("rotation_tolerance", 7, 13)}:
@@ -104,6 +122,8 @@ class Pi0Config(_model.BaseModelConfig):
                     "left_wrist_0_rgb": image_mask_spec,
                     "right_wrist_0_rgb": image_mask_spec,
                 },
+                beast_previous=jax.ShapeDtypeStruct([batch_size, 6], jnp.float32)
+                if self.beast and self.beast.anchor else None,
                 state=jax.ShapeDtypeStruct([batch_size, self.action_dim], jnp.float32),
                 tokenized_prompt=jax.ShapeDtypeStruct([batch_size, self.max_token_len], jnp.int32),
                 tokenized_prompt_mask=jax.ShapeDtypeStruct([batch_size, self.max_token_len], bool),

@@ -1,0 +1,22 @@
+{
+  "dataset_root": "/root/czl/datasets/lerobot/caozilin",
+  "details": {
+    "tasktol_real_1228_19x20_nom": {
+      "files": 386,
+      "bytes": 6757449399,
+      "episodes": 380,
+      "frames": 67689,
+      "sha256_ok": 386
+    },
+    "tasktol_real_1228_19x4_tol": {
+      "files": 82,
+      "bytes": 1376470284,
+      "episodes": 76,
+      "frames": 14075,
+      "sha256_ok": 82
+    }
+  },
+  "source_id": "9f9a547030941b30e55b4822f6632b9e9ad77b0f46537cbcb4107fbc9070326d",
+  "free": 53879992320,
+  "epoch": 1798456412.7947645
+}
