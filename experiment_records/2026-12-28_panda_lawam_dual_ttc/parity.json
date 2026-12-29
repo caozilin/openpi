@@ -1,0 +1,18 @@
+{
+  "seed": 222,
+  "schedule_max_abs": 8.344650259672903e-08,
+  "delay_fractions_100k": [
+    0.09926000237464905,
+    0.04992999881505966,
+    0.7998800277709961,
+    0.050930000841617584
+  ],
+  "action": {
+    "input_max_abs": 0.0,
+    "loss_abs": 2.384185791015625e-07
+  },
+  "rotation_tolerance": {
+    "input_max_abs": 0.0,
+    "loss_abs": 0.0
+  }
+}

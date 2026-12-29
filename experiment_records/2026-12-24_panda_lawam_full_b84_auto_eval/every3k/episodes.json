@@ -1,0 +1,4802 @@
+[
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0000_seed_0",
+    "source": 0,
+    "frames": 192,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0002_seed_2",
+    "source": 0,
+    "frames": 193,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0003_seed_3",
+    "source": 0,
+    "frames": 172,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0005_seed_5",
+    "source": 0,
+    "frames": 218,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0008_seed_8",
+    "source": 0,
+    "frames": 211,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0009_seed_9",
+    "source": 0,
+    "frames": 183,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0010_seed_10",
+    "source": 0,
+    "frames": 182,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0011_seed_11",
+    "source": 0,
+    "frames": 186,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0012_seed_12",
+    "source": 0,
+    "frames": 209,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0013_seed_13",
+    "source": 0,
+    "frames": 175,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0015_seed_15",
+    "source": 0,
+    "frames": 188,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0016_seed_16",
+    "source": 0,
+    "frames": 187,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0017_seed_17",
+    "source": 0,
+    "frames": 178,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0018_seed_18",
+    "source": 0,
+    "frames": 192,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0019_seed_19",
+    "source": 0,
+    "frames": 168,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0020_seed_20",
+    "source": 0,
+    "frames": 171,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0021_seed_21",
+    "source": 0,
+    "frames": 202,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0022_seed_22",
+    "source": 0,
+    "frames": 194,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0023_seed_23",
+    "source": 0,
+    "frames": 204,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0024_seed_24",
+    "source": 0,
+    "frames": 203,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0026_seed_26",
+    "source": 0,
+    "frames": 189,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0027_seed_27",
+    "source": 0,
+    "frames": 178,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0028_seed_28",
+    "source": 0,
+    "frames": 188,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0029_seed_29",
+    "source": 0,
+    "frames": 163,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0031_seed_31",
+    "source": 0,
+    "frames": 210,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0032_seed_32",
+    "source": 0,
+    "frames": 187,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0033_seed_33",
+    "source": 0,
+    "frames": 198,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0034_seed_34",
+    "source": 0,
+    "frames": 240,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0035_seed_35",
+    "source": 0,
+    "frames": 192,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0036_seed_36",
+    "source": 0,
+    "frames": 208,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0037_seed_37",
+    "source": 0,
+    "frames": 225,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0038_seed_38",
+    "source": 0,
+    "frames": 183,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0040_seed_40",
+    "source": 0,
+    "frames": 207,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0042_seed_42",
+    "source": 0,
+    "frames": 169,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0043_seed_43",
+    "source": 0,
+    "frames": 214,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0045_seed_45",
+    "source": 0,
+    "frames": 226,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0046_seed_46",
+    "source": 0,
+    "frames": 178,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0047_seed_47",
+    "source": 0,
+    "frames": 175,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0048_seed_48",
+    "source": 0,
+    "frames": 174,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0049_seed_49",
+    "source": 0,
+    "frames": 203,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0000_seed_0",
+    "source": 0,
+    "frames": 189,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0001_seed_1",
+    "source": 0,
+    "frames": 172,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0002_seed_2",
+    "source": 0,
+    "frames": 160,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0003_seed_3",
+    "source": 0,
+    "frames": 198,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0004_seed_4",
+    "source": 0,
+    "frames": 184,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0005_seed_5",
+    "source": 0,
+    "frames": 182,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0006_seed_6",
+    "source": 0,
+    "frames": 167,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0007_seed_7",
+    "source": 0,
+    "frames": 249,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0008_seed_8",
+    "source": 0,
+    "frames": 190,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0009_seed_9",
+    "source": 0,
+    "frames": 172,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0010_seed_10",
+    "source": 0,
+    "frames": 185,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0011_seed_11",
+    "source": 0,
+    "frames": 178,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0012_seed_12",
+    "source": 0,
+    "frames": 235,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0013_seed_13",
+    "source": 0,
+    "frames": 194,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0015_seed_15",
+    "source": 0,
+    "frames": 203,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0016_seed_16",
+    "source": 0,
+    "frames": 186,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0018_seed_18",
+    "source": 0,
+    "frames": 200,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0020_seed_20",
+    "source": 0,
+    "frames": 215,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0021_seed_21",
+    "source": 0,
+    "frames": 213,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0022_seed_22",
+    "source": 0,
+    "frames": 195,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0023_seed_23",
+    "source": 0,
+    "frames": 195,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0025_seed_25",
+    "source": 0,
+    "frames": 204,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0026_seed_26",
+    "source": 0,
+    "frames": 174,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0027_seed_27",
+    "source": 0,
+    "frames": 164,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0028_seed_28",
+    "source": 0,
+    "frames": 190,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0029_seed_29",
+    "source": 0,
+    "frames": 183,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0030_seed_30",
+    "source": 0,
+    "frames": 169,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0031_seed_31",
+    "source": 0,
+    "frames": 198,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0032_seed_32",
+    "source": 0,
+    "frames": 188,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0033_seed_33",
+    "source": 0,
+    "frames": 178,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0034_seed_34",
+    "source": 0,
+    "frames": 225,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0035_seed_35",
+    "source": 0,
+    "frames": 162,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0037_seed_37",
+    "source": 0,
+    "frames": 182,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0040_seed_40",
+    "source": 0,
+    "frames": 168,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0041_seed_41",
+    "source": 0,
+    "frames": 193,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0042_seed_42",
+    "source": 0,
+    "frames": 195,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0043_seed_43",
+    "source": 0,
+    "frames": 198,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0045_seed_45",
+    "source": 0,
+    "frames": 187,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0047_seed_47",
+    "source": 0,
+    "frames": 192,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0049_seed_49",
+    "source": 0,
+    "frames": 189,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0000_seed_0",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0001_seed_1",
+    "source": 0,
+    "frames": 162,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0002_seed_2",
+    "source": 0,
+    "frames": 189,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0004_seed_4",
+    "source": 0,
+    "frames": 166,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0005_seed_5",
+    "source": 0,
+    "frames": 161,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0006_seed_6",
+    "source": 0,
+    "frames": 159,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0007_seed_7",
+    "source": 0,
+    "frames": 238,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0009_seed_9",
+    "source": 0,
+    "frames": 217,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0010_seed_10",
+    "source": 0,
+    "frames": 173,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0011_seed_11",
+    "source": 0,
+    "frames": 191,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0012_seed_12",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0013_seed_13",
+    "source": 0,
+    "frames": 210,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0014_seed_14",
+    "source": 0,
+    "frames": 203,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0015_seed_15",
+    "source": 0,
+    "frames": 164,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0016_seed_16",
+    "source": 0,
+    "frames": 166,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0017_seed_17",
+    "source": 0,
+    "frames": 193,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0019_seed_19",
+    "source": 0,
+    "frames": 175,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0020_seed_20",
+    "source": 0,
+    "frames": 162,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0021_seed_21",
+    "source": 0,
+    "frames": 168,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0023_seed_23",
+    "source": 0,
+    "frames": 190,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0024_seed_24",
+    "source": 0,
+    "frames": 182,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0025_seed_25",
+    "source": 0,
+    "frames": 262,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0027_seed_27",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0028_seed_28",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0029_seed_29",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0030_seed_30",
+    "source": 0,
+    "frames": 153,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0031_seed_31",
+    "source": 0,
+    "frames": 219,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0033_seed_33",
+    "source": 0,
+    "frames": 187,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0034_seed_34",
+    "source": 0,
+    "frames": 249,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0035_seed_35",
+    "source": 0,
+    "frames": 181,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0036_seed_36",
+    "source": 0,
+    "frames": 208,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0037_seed_37",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0039_seed_39",
+    "source": 0,
+    "frames": 187,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0040_seed_40",
+    "source": 0,
+    "frames": 210,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0041_seed_41",
+    "source": 0,
+    "frames": 170,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0043_seed_43",
+    "source": 0,
+    "frames": 170,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0045_seed_45",
+    "source": 0,
+    "frames": 233,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0047_seed_47",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0048_seed_48",
+    "source": 0,
+    "frames": 212,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0049_seed_49",
+    "source": 0,
+    "frames": 188,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0000_seed_0",
+    "source": 0,
+    "frames": 99,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0001_seed_1",
+    "source": 0,
+    "frames": 70,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0004_seed_4",
+    "source": 0,
+    "frames": 90,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0005_seed_5",
+    "source": 0,
+    "frames": 95,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0006_seed_6",
+    "source": 0,
+    "frames": 95,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0009_seed_9",
+    "source": 0,
+    "frames": 74,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0010_seed_10",
+    "source": 0,
+    "frames": 94,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0011_seed_11",
+    "source": 0,
+    "frames": 60,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0012_seed_12",
+    "source": 0,
+    "frames": 90,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0013_seed_13",
+    "source": 0,
+    "frames": 69,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0014_seed_14",
+    "source": 0,
+    "frames": 89,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0017_seed_17",
+    "source": 0,
+    "frames": 59,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0018_seed_18",
+    "source": 0,
+    "frames": 67,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0019_seed_19",
+    "source": 0,
+    "frames": 113,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0021_seed_21",
+    "source": 0,
+    "frames": 106,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0022_seed_22",
+    "source": 0,
+    "frames": 85,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0023_seed_23",
+    "source": 0,
+    "frames": 81,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0024_seed_24",
+    "source": 0,
+    "frames": 77,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0025_seed_25",
+    "source": 0,
+    "frames": 92,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0026_seed_26",
+    "source": 0,
+    "frames": 95,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0027_seed_27",
+    "source": 0,
+    "frames": 76,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0028_seed_28",
+    "source": 0,
+    "frames": 76,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0029_seed_29",
+    "source": 0,
+    "frames": 84,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0030_seed_30",
+    "source": 0,
+    "frames": 62,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0031_seed_31",
+    "source": 0,
+    "frames": 79,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0032_seed_32",
+    "source": 0,
+    "frames": 67,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0033_seed_33",
+    "source": 0,
+    "frames": 98,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0034_seed_34",
+    "source": 0,
+    "frames": 74,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0035_seed_35",
+    "source": 0,
+    "frames": 86,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0037_seed_37",
+    "source": 0,
+    "frames": 104,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0039_seed_39",
+    "source": 0,
+    "frames": 81,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0040_seed_40",
+    "source": 0,
+    "frames": 81,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0041_seed_41",
+    "source": 0,
+    "frames": 84,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0042_seed_42",
+    "source": 0,
+    "frames": 62,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0043_seed_43",
+    "source": 0,
+    "frames": 70,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0045_seed_45",
+    "source": 0,
+    "frames": 80,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0046_seed_46",
+    "source": 0,
+    "frames": 76,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0047_seed_47",
+    "source": 0,
+    "frames": 88,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0048_seed_48",
+    "source": 0,
+    "frames": 71,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/button/press_button/episode_0049_seed_49",
+    "source": 0,
+    "frames": 92,
+    "lang": "Press the button"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0000_seed_0",
+    "source": 0,
+    "frames": 197,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0001_seed_1",
+    "source": 0,
+    "frames": 194,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0002_seed_2",
+    "source": 0,
+    "frames": 170,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0003_seed_3",
+    "source": 0,
+    "frames": 200,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0004_seed_4",
+    "source": 0,
+    "frames": 182,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0005_seed_5",
+    "source": 0,
+    "frames": 181,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0007_seed_7",
+    "source": 0,
+    "frames": 199,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0008_seed_8",
+    "source": 0,
+    "frames": 235,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0009_seed_9",
+    "source": 0,
+    "frames": 170,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0010_seed_10",
+    "source": 0,
+    "frames": 178,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0011_seed_11",
+    "source": 0,
+    "frames": 183,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0012_seed_12",
+    "source": 0,
+    "frames": 176,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0014_seed_14",
+    "source": 0,
+    "frames": 187,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0018_seed_18",
+    "source": 0,
+    "frames": 180,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0019_seed_19",
+    "source": 0,
+    "frames": 179,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0022_seed_22",
+    "source": 0,
+    "frames": 189,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0023_seed_23",
+    "source": 0,
+    "frames": 176,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0024_seed_24",
+    "source": 0,
+    "frames": 173,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0025_seed_25",
+    "source": 0,
+    "frames": 185,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0026_seed_26",
+    "source": 0,
+    "frames": 222,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0027_seed_27",
+    "source": 0,
+    "frames": 155,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0028_seed_28",
+    "source": 0,
+    "frames": 170,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0029_seed_29",
+    "source": 0,
+    "frames": 185,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0030_seed_30",
+    "source": 0,
+    "frames": 166,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0031_seed_31",
+    "source": 0,
+    "frames": 217,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0032_seed_32",
+    "source": 0,
+    "frames": 204,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0033_seed_33",
+    "source": 0,
+    "frames": 180,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0034_seed_34",
+    "source": 0,
+    "frames": 173,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0035_seed_35",
+    "source": 0,
+    "frames": 194,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0036_seed_36",
+    "source": 0,
+    "frames": 183,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0037_seed_37",
+    "source": 0,
+    "frames": 191,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0038_seed_38",
+    "source": 0,
+    "frames": 205,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0039_seed_39",
+    "source": 0,
+    "frames": 174,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0041_seed_41",
+    "source": 0,
+    "frames": 225,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0042_seed_42",
+    "source": 0,
+    "frames": 179,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0044_seed_44",
+    "source": 0,
+    "frames": 196,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0045_seed_45",
+    "source": 0,
+    "frames": 183,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0046_seed_46",
+    "source": 0,
+    "frames": 234,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0047_seed_47",
+    "source": 0,
+    "frames": 210,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0049_seed_49",
+    "source": 0,
+    "frames": 190,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0000_seed_0",
+    "source": 0,
+    "frames": 218,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0001_seed_1",
+    "source": 0,
+    "frames": 191,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0003_seed_3",
+    "source": 0,
+    "frames": 168,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0005_seed_5",
+    "source": 0,
+    "frames": 183,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0006_seed_6",
+    "source": 0,
+    "frames": 211,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0007_seed_7",
+    "source": 0,
+    "frames": 216,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0008_seed_8",
+    "source": 0,
+    "frames": 176,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0009_seed_9",
+    "source": 0,
+    "frames": 165,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0012_seed_12",
+    "source": 0,
+    "frames": 197,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0014_seed_14",
+    "source": 0,
+    "frames": 168,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0016_seed_16",
+    "source": 0,
+    "frames": 189,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0018_seed_18",
+    "source": 0,
+    "frames": 198,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0019_seed_19",
+    "source": 0,
+    "frames": 233,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0020_seed_20",
+    "source": 0,
+    "frames": 170,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0021_seed_21",
+    "source": 0,
+    "frames": 238,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0022_seed_22",
+    "source": 0,
+    "frames": 173,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0023_seed_23",
+    "source": 0,
+    "frames": 200,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0024_seed_24",
+    "source": 0,
+    "frames": 190,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0025_seed_25",
+    "source": 0,
+    "frames": 183,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0026_seed_26",
+    "source": 0,
+    "frames": 208,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0027_seed_27",
+    "source": 0,
+    "frames": 201,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0028_seed_28",
+    "source": 0,
+    "frames": 187,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0029_seed_29",
+    "source": 0,
+    "frames": 196,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0030_seed_30",
+    "source": 0,
+    "frames": 206,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0031_seed_31",
+    "source": 0,
+    "frames": 185,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0032_seed_32",
+    "source": 0,
+    "frames": 244,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0033_seed_33",
+    "source": 0,
+    "frames": 192,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0034_seed_34",
+    "source": 0,
+    "frames": 195,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0035_seed_35",
+    "source": 0,
+    "frames": 163,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0036_seed_36",
+    "source": 0,
+    "frames": 212,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0037_seed_37",
+    "source": 0,
+    "frames": 196,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0038_seed_38",
+    "source": 0,
+    "frames": 196,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0041_seed_41",
+    "source": 0,
+    "frames": 175,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0042_seed_42",
+    "source": 0,
+    "frames": 167,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0043_seed_43",
+    "source": 0,
+    "frames": 218,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0044_seed_44",
+    "source": 0,
+    "frames": 190,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0045_seed_45",
+    "source": 0,
+    "frames": 202,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0046_seed_46",
+    "source": 0,
+    "frames": 166,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0048_seed_48",
+    "source": 0,
+    "frames": 180,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0049_seed_49",
+    "source": 0,
+    "frames": 187,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0000_seed_0",
+    "source": 0,
+    "frames": 209,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0002_seed_2",
+    "source": 0,
+    "frames": 216,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0003_seed_3",
+    "source": 0,
+    "frames": 188,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0004_seed_4",
+    "source": 0,
+    "frames": 194,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0007_seed_7",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0008_seed_8",
+    "source": 0,
+    "frames": 173,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0009_seed_9",
+    "source": 0,
+    "frames": 247,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0010_seed_10",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0011_seed_11",
+    "source": 0,
+    "frames": 184,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0012_seed_12",
+    "source": 0,
+    "frames": 185,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0014_seed_14",
+    "source": 0,
+    "frames": 186,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0015_seed_15",
+    "source": 0,
+    "frames": 203,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0016_seed_16",
+    "source": 0,
+    "frames": 175,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0017_seed_17",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0018_seed_18",
+    "source": 0,
+    "frames": 235,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0020_seed_20",
+    "source": 0,
+    "frames": 259,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0021_seed_21",
+    "source": 0,
+    "frames": 212,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0024_seed_24",
+    "source": 0,
+    "frames": 207,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0025_seed_25",
+    "source": 0,
+    "frames": 200,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0026_seed_26",
+    "source": 0,
+    "frames": 212,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0027_seed_27",
+    "source": 0,
+    "frames": 269,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0028_seed_28",
+    "source": 0,
+    "frames": 191,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0029_seed_29",
+    "source": 0,
+    "frames": 250,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0030_seed_30",
+    "source": 0,
+    "frames": 207,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0031_seed_31",
+    "source": 0,
+    "frames": 202,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0032_seed_32",
+    "source": 0,
+    "frames": 186,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0033_seed_33",
+    "source": 0,
+    "frames": 208,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0034_seed_34",
+    "source": 0,
+    "frames": 250,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0036_seed_36",
+    "source": 0,
+    "frames": 167,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0037_seed_37",
+    "source": 0,
+    "frames": 183,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0038_seed_38",
+    "source": 0,
+    "frames": 210,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0039_seed_39",
+    "source": 0,
+    "frames": 224,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0040_seed_40",
+    "source": 0,
+    "frames": 185,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0041_seed_41",
+    "source": 0,
+    "frames": 164,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0042_seed_42",
+    "source": 0,
+    "frames": 263,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0043_seed_43",
+    "source": 0,
+    "frames": 192,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0044_seed_44",
+    "source": 0,
+    "frames": 188,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0047_seed_47",
+    "source": 0,
+    "frames": 207,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0048_seed_48",
+    "source": 0,
+    "frames": 231,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0049_seed_49",
+    "source": 0,
+    "frames": 190,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0000_seed_0",
+    "source": 0,
+    "frames": 181,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0001_seed_1",
+    "source": 0,
+    "frames": 198,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0003_seed_3",
+    "source": 0,
+    "frames": 210,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0004_seed_4",
+    "source": 0,
+    "frames": 174,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0005_seed_5",
+    "source": 0,
+    "frames": 195,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0006_seed_6",
+    "source": 0,
+    "frames": 218,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0007_seed_7",
+    "source": 0,
+    "frames": 174,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0008_seed_8",
+    "source": 0,
+    "frames": 161,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0010_seed_10",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0011_seed_11",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0013_seed_13",
+    "source": 0,
+    "frames": 193,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0015_seed_15",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0016_seed_16",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0017_seed_17",
+    "source": 0,
+    "frames": 171,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0019_seed_19",
+    "source": 0,
+    "frames": 210,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0021_seed_21",
+    "source": 0,
+    "frames": 189,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0022_seed_22",
+    "source": 0,
+    "frames": 158,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0023_seed_23",
+    "source": 0,
+    "frames": 198,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0024_seed_24",
+    "source": 0,
+    "frames": 154,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0025_seed_25",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0026_seed_26",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0027_seed_27",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0029_seed_29",
+    "source": 0,
+    "frames": 197,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0031_seed_31",
+    "source": 0,
+    "frames": 214,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0033_seed_33",
+    "source": 0,
+    "frames": 172,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0034_seed_34",
+    "source": 0,
+    "frames": 155,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0036_seed_36",
+    "source": 0,
+    "frames": 220,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0037_seed_37",
+    "source": 0,
+    "frames": 160,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0038_seed_38",
+    "source": 0,
+    "frames": 177,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0039_seed_39",
+    "source": 0,
+    "frames": 181,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0040_seed_40",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0041_seed_41",
+    "source": 0,
+    "frames": 224,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0042_seed_42",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0043_seed_43",
+    "source": 0,
+    "frames": 174,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0044_seed_44",
+    "source": 0,
+    "frames": 182,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0045_seed_45",
+    "source": 0,
+    "frames": 220,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0046_seed_46",
+    "source": 0,
+    "frames": 182,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0047_seed_47",
+    "source": 0,
+    "frames": 217,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0048_seed_48",
+    "source": 0,
+    "frames": 174,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0049_seed_49",
+    "source": 0,
+    "frames": 179,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0002_seed_2",
+    "source": 0,
+    "frames": 170,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0003_seed_3",
+    "source": 0,
+    "frames": 198,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0004_seed_4",
+    "source": 0,
+    "frames": 148,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0005_seed_5",
+    "source": 0,
+    "frames": 152,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0006_seed_6",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0008_seed_8",
+    "source": 0,
+    "frames": 143,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0009_seed_9",
+    "source": 0,
+    "frames": 170,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0011_seed_11",
+    "source": 0,
+    "frames": 181,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0012_seed_12",
+    "source": 0,
+    "frames": 179,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0013_seed_13",
+    "source": 0,
+    "frames": 159,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0014_seed_14",
+    "source": 0,
+    "frames": 175,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0015_seed_15",
+    "source": 0,
+    "frames": 171,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0016_seed_16",
+    "source": 0,
+    "frames": 190,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0017_seed_17",
+    "source": 0,
+    "frames": 179,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0019_seed_19",
+    "source": 0,
+    "frames": 195,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0020_seed_20",
+    "source": 0,
+    "frames": 207,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0021_seed_21",
+    "source": 0,
+    "frames": 198,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0022_seed_22",
+    "source": 0,
+    "frames": 155,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0023_seed_23",
+    "source": 0,
+    "frames": 156,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0025_seed_25",
+    "source": 0,
+    "frames": 155,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0026_seed_26",
+    "source": 0,
+    "frames": 174,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0027_seed_27",
+    "source": 0,
+    "frames": 141,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0028_seed_28",
+    "source": 0,
+    "frames": 140,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0029_seed_29",
+    "source": 0,
+    "frames": 161,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0030_seed_30",
+    "source": 0,
+    "frames": 221,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0031_seed_31",
+    "source": 0,
+    "frames": 151,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0032_seed_32",
+    "source": 0,
+    "frames": 188,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0033_seed_33",
+    "source": 0,
+    "frames": 230,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0034_seed_34",
+    "source": 0,
+    "frames": 164,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0035_seed_35",
+    "source": 0,
+    "frames": 211,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0036_seed_36",
+    "source": 0,
+    "frames": 151,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0037_seed_37",
+    "source": 0,
+    "frames": 156,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0038_seed_38",
+    "source": 0,
+    "frames": 169,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0041_seed_41",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0042_seed_42",
+    "source": 0,
+    "frames": 138,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0043_seed_43",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0046_seed_46",
+    "source": 0,
+    "frames": 144,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0047_seed_47",
+    "source": 0,
+    "frames": 203,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0048_seed_48",
+    "source": 0,
+    "frames": 179,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0049_seed_49",
+    "source": 0,
+    "frames": 150,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0000_seed_0",
+    "source": 0,
+    "frames": 196,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0002_seed_2",
+    "source": 0,
+    "frames": 188,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0005_seed_5",
+    "source": 0,
+    "frames": 157,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0006_seed_6",
+    "source": 0,
+    "frames": 203,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0007_seed_7",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0008_seed_8",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0009_seed_9",
+    "source": 0,
+    "frames": 192,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0011_seed_11",
+    "source": 0,
+    "frames": 187,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0012_seed_12",
+    "source": 0,
+    "frames": 179,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0013_seed_13",
+    "source": 0,
+    "frames": 238,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0014_seed_14",
+    "source": 0,
+    "frames": 197,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0015_seed_15",
+    "source": 0,
+    "frames": 190,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0016_seed_16",
+    "source": 0,
+    "frames": 159,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0017_seed_17",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0018_seed_18",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0019_seed_19",
+    "source": 0,
+    "frames": 161,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0020_seed_20",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0021_seed_21",
+    "source": 0,
+    "frames": 192,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0022_seed_22",
+    "source": 0,
+    "frames": 190,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0024_seed_24",
+    "source": 0,
+    "frames": 184,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0025_seed_25",
+    "source": 0,
+    "frames": 191,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0027_seed_27",
+    "source": 0,
+    "frames": 224,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0028_seed_28",
+    "source": 0,
+    "frames": 193,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0029_seed_29",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0030_seed_30",
+    "source": 0,
+    "frames": 160,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0031_seed_31",
+    "source": 0,
+    "frames": 161,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0032_seed_32",
+    "source": 0,
+    "frames": 174,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0034_seed_34",
+    "source": 0,
+    "frames": 204,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0035_seed_35",
+    "source": 0,
+    "frames": 193,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0037_seed_37",
+    "source": 0,
+    "frames": 152,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0038_seed_38",
+    "source": 0,
+    "frames": 208,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0039_seed_39",
+    "source": 0,
+    "frames": 218,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0041_seed_41",
+    "source": 0,
+    "frames": 171,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0042_seed_42",
+    "source": 0,
+    "frames": 201,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0043_seed_43",
+    "source": 0,
+    "frames": 210,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0044_seed_44",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0045_seed_45",
+    "source": 0,
+    "frames": 198,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0046_seed_46",
+    "source": 0,
+    "frames": 213,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0048_seed_48",
+    "source": 0,
+    "frames": 214,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0049_seed_49",
+    "source": 0,
+    "frames": 149,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0003_seed_3",
+    "source": 0,
+    "frames": 137,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0004_seed_4",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0006_seed_6",
+    "source": 0,
+    "frames": 134,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0008_seed_8",
+    "source": 0,
+    "frames": 149,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0010_seed_10",
+    "source": 0,
+    "frames": 154,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0012_seed_12",
+    "source": 0,
+    "frames": 147,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0013_seed_13",
+    "source": 0,
+    "frames": 150,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0014_seed_14",
+    "source": 0,
+    "frames": 172,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0015_seed_15",
+    "source": 0,
+    "frames": 230,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0016_seed_16",
+    "source": 0,
+    "frames": 185,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0017_seed_17",
+    "source": 0,
+    "frames": 134,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0018_seed_18",
+    "source": 0,
+    "frames": 168,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0019_seed_19",
+    "source": 0,
+    "frames": 157,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0021_seed_21",
+    "source": 0,
+    "frames": 170,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0023_seed_23",
+    "source": 0,
+    "frames": 138,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0024_seed_24",
+    "source": 0,
+    "frames": 146,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0025_seed_25",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0027_seed_27",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0028_seed_28",
+    "source": 0,
+    "frames": 188,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0029_seed_29",
+    "source": 0,
+    "frames": 167,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0030_seed_30",
+    "source": 0,
+    "frames": 225,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0031_seed_31",
+    "source": 0,
+    "frames": 175,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0032_seed_32",
+    "source": 0,
+    "frames": 151,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0033_seed_33",
+    "source": 0,
+    "frames": 134,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0034_seed_34",
+    "source": 0,
+    "frames": 155,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0035_seed_35",
+    "source": 0,
+    "frames": 179,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0036_seed_36",
+    "source": 0,
+    "frames": 129,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0037_seed_37",
+    "source": 0,
+    "frames": 207,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0038_seed_38",
+    "source": 0,
+    "frames": 187,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0039_seed_39",
+    "source": 0,
+    "frames": 143,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0040_seed_40",
+    "source": 0,
+    "frames": 144,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0041_seed_41",
+    "source": 0,
+    "frames": 206,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0042_seed_42",
+    "source": 0,
+    "frames": 188,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0043_seed_43",
+    "source": 0,
+    "frames": 164,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0044_seed_44",
+    "source": 0,
+    "frames": 139,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0045_seed_45",
+    "source": 0,
+    "frames": 141,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0046_seed_46",
+    "source": 0,
+    "frames": 191,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0047_seed_47",
+    "source": 0,
+    "frames": 187,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0048_seed_48",
+    "source": 0,
+    "frames": 141,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0049_seed_49",
+    "source": 0,
+    "frames": 204,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0000_seed_0",
+    "source": 0,
+    "frames": 191,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0003_seed_3",
+    "source": 0,
+    "frames": 137,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0004_seed_4",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0010_seed_10",
+    "source": 0,
+    "frames": 155,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0011_seed_11",
+    "source": 0,
+    "frames": 186,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0012_seed_12",
+    "source": 0,
+    "frames": 148,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0013_seed_13",
+    "source": 0,
+    "frames": 151,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0014_seed_14",
+    "source": 0,
+    "frames": 171,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0015_seed_15",
+    "source": 0,
+    "frames": 230,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0016_seed_16",
+    "source": 0,
+    "frames": 185,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0017_seed_17",
+    "source": 0,
+    "frames": 134,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0018_seed_18",
+    "source": 0,
+    "frames": 168,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0020_seed_20",
+    "source": 0,
+    "frames": 180,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0021_seed_21",
+    "source": 0,
+    "frames": 167,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0022_seed_22",
+    "source": 0,
+    "frames": 136,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0023_seed_23",
+    "source": 0,
+    "frames": 138,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0024_seed_24",
+    "source": 0,
+    "frames": 146,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0025_seed_25",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0027_seed_27",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0028_seed_28",
+    "source": 0,
+    "frames": 184,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0029_seed_29",
+    "source": 0,
+    "frames": 164,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0030_seed_30",
+    "source": 0,
+    "frames": 221,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0031_seed_31",
+    "source": 0,
+    "frames": 175,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0032_seed_32",
+    "source": 0,
+    "frames": 151,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0033_seed_33",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0035_seed_35",
+    "source": 0,
+    "frames": 180,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0036_seed_36",
+    "source": 0,
+    "frames": 129,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0037_seed_37",
+    "source": 0,
+    "frames": 206,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0038_seed_38",
+    "source": 0,
+    "frames": 187,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0039_seed_39",
+    "source": 0,
+    "frames": 157,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0040_seed_40",
+    "source": 0,
+    "frames": 145,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0041_seed_41",
+    "source": 0,
+    "frames": 206,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0042_seed_42",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0043_seed_43",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0044_seed_44",
+    "source": 0,
+    "frames": 139,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0045_seed_45",
+    "source": 0,
+    "frames": 141,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0046_seed_46",
+    "source": 0,
+    "frames": 192,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0047_seed_47",
+    "source": 0,
+    "frames": 187,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0048_seed_48",
+    "source": 0,
+    "frames": 141,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0049_seed_49",
+    "source": 0,
+    "frames": 206,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0001_seed_1",
+    "source": 0,
+    "frames": 161,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0002_seed_2",
+    "source": 0,
+    "frames": 173,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0003_seed_3",
+    "source": 0,
+    "frames": 228,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0006_seed_6",
+    "source": 0,
+    "frames": 162,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0007_seed_7",
+    "source": 0,
+    "frames": 186,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0009_seed_9",
+    "source": 0,
+    "frames": 252,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0010_seed_10",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0011_seed_11",
+    "source": 0,
+    "frames": 149,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0012_seed_12",
+    "source": 0,
+    "frames": 168,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0013_seed_13",
+    "source": 0,
+    "frames": 180,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0014_seed_14",
+    "source": 0,
+    "frames": 168,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0015_seed_15",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0016_seed_16",
+    "source": 0,
+    "frames": 234,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0018_seed_18",
+    "source": 0,
+    "frames": 140,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0019_seed_19",
+    "source": 0,
+    "frames": 172,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0020_seed_20",
+    "source": 0,
+    "frames": 145,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0021_seed_21",
+    "source": 0,
+    "frames": 177,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0022_seed_22",
+    "source": 0,
+    "frames": 217,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0023_seed_23",
+    "source": 0,
+    "frames": 209,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0024_seed_24",
+    "source": 0,
+    "frames": 182,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0025_seed_25",
+    "source": 0,
+    "frames": 147,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0026_seed_26",
+    "source": 0,
+    "frames": 158,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0027_seed_27",
+    "source": 0,
+    "frames": 201,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0028_seed_28",
+    "source": 0,
+    "frames": 247,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0029_seed_29",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0030_seed_30",
+    "source": 0,
+    "frames": 156,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0031_seed_31",
+    "source": 0,
+    "frames": 193,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0032_seed_32",
+    "source": 0,
+    "frames": 180,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0034_seed_34",
+    "source": 0,
+    "frames": 260,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0035_seed_35",
+    "source": 0,
+    "frames": 149,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0037_seed_37",
+    "source": 0,
+    "frames": 199,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0038_seed_38",
+    "source": 0,
+    "frames": 178,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0039_seed_39",
+    "source": 0,
+    "frames": 182,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0042_seed_42",
+    "source": 0,
+    "frames": 164,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0044_seed_44",
+    "source": 0,
+    "frames": 195,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0045_seed_45",
+    "source": 0,
+    "frames": 212,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0046_seed_46",
+    "source": 0,
+    "frames": 156,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0047_seed_47",
+    "source": 0,
+    "frames": 234,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0048_seed_48",
+    "source": 0,
+    "frames": 180,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0049_seed_49",
+    "source": 0,
+    "frames": 168,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0000_seed_0",
+    "source": 0,
+    "frames": 229,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0002_seed_2",
+    "source": 0,
+    "frames": 203,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0003_seed_3",
+    "source": 0,
+    "frames": 228,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0004_seed_4",
+    "source": 0,
+    "frames": 245,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0006_seed_6",
+    "source": 0,
+    "frames": 166,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0007_seed_7",
+    "source": 0,
+    "frames": 202,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0008_seed_8",
+    "source": 0,
+    "frames": 230,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0009_seed_9",
+    "source": 0,
+    "frames": 263,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0011_seed_11",
+    "source": 0,
+    "frames": 213,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0013_seed_13",
+    "source": 0,
+    "frames": 186,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0014_seed_14",
+    "source": 0,
+    "frames": 171,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0015_seed_15",
+    "source": 0,
+    "frames": 190,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0016_seed_16",
+    "source": 0,
+    "frames": 242,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0017_seed_17",
+    "source": 0,
+    "frames": 209,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0018_seed_18",
+    "source": 0,
+    "frames": 155,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0019_seed_19",
+    "source": 0,
+    "frames": 196,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0020_seed_20",
+    "source": 0,
+    "frames": 169,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0021_seed_21",
+    "source": 0,
+    "frames": 185,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0022_seed_22",
+    "source": 0,
+    "frames": 230,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0023_seed_23",
+    "source": 0,
+    "frames": 232,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0025_seed_25",
+    "source": 0,
+    "frames": 160,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0026_seed_26",
+    "source": 0,
+    "frames": 175,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0027_seed_27",
+    "source": 0,
+    "frames": 201,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0028_seed_28",
+    "source": 0,
+    "frames": 254,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0032_seed_32",
+    "source": 0,
+    "frames": 179,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0033_seed_33",
+    "source": 0,
+    "frames": 167,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0034_seed_34",
+    "source": 0,
+    "frames": 257,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0035_seed_35",
+    "source": 0,
+    "frames": 163,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0036_seed_36",
+    "source": 0,
+    "frames": 165,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0037_seed_37",
+    "source": 0,
+    "frames": 216,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0038_seed_38",
+    "source": 0,
+    "frames": 204,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0040_seed_40",
+    "source": 0,
+    "frames": 182,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0041_seed_41",
+    "source": 0,
+    "frames": 186,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0042_seed_42",
+    "source": 0,
+    "frames": 176,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0043_seed_43",
+    "source": 0,
+    "frames": 196,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0044_seed_44",
+    "source": 0,
+    "frames": 219,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0045_seed_45",
+    "source": 0,
+    "frames": 217,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0047_seed_47",
+    "source": 0,
+    "frames": 233,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0048_seed_48",
+    "source": 0,
+    "frames": 204,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0049_seed_49",
+    "source": 0,
+    "frames": 181,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0001_seed_1",
+    "source": 0,
+    "frames": 140,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0003_seed_3",
+    "source": 0,
+    "frames": 151,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0004_seed_4",
+    "source": 0,
+    "frames": 158,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0007_seed_7",
+    "source": 0,
+    "frames": 148,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0008_seed_8",
+    "source": 0,
+    "frames": 157,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0009_seed_9",
+    "source": 0,
+    "frames": 144,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0010_seed_10",
+    "source": 0,
+    "frames": 140,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0011_seed_11",
+    "source": 0,
+    "frames": 143,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0012_seed_12",
+    "source": 0,
+    "frames": 168,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0013_seed_13",
+    "source": 0,
+    "frames": 162,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0014_seed_14",
+    "source": 0,
+    "frames": 162,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0015_seed_15",
+    "source": 0,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0016_seed_16",
+    "source": 0,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0017_seed_17",
+    "source": 0,
+    "frames": 145,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0018_seed_18",
+    "source": 0,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0020_seed_20",
+    "source": 0,
+    "frames": 149,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0021_seed_21",
+    "source": 0,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0022_seed_22",
+    "source": 0,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0023_seed_23",
+    "source": 0,
+    "frames": 154,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0024_seed_24",
+    "source": 0,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0025_seed_25",
+    "source": 0,
+    "frames": 143,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0028_seed_28",
+    "source": 0,
+    "frames": 156,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0029_seed_29",
+    "source": 0,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0030_seed_30",
+    "source": 0,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0032_seed_32",
+    "source": 0,
+    "frames": 147,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0034_seed_34",
+    "source": 0,
+    "frames": 154,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0036_seed_36",
+    "source": 0,
+    "frames": 168,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0037_seed_37",
+    "source": 0,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0038_seed_38",
+    "source": 0,
+    "frames": 148,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0039_seed_39",
+    "source": 0,
+    "frames": 137,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0040_seed_40",
+    "source": 0,
+    "frames": 137,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0041_seed_41",
+    "source": 0,
+    "frames": 145,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0042_seed_42",
+    "source": 0,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0043_seed_43",
+    "source": 0,
+    "frames": 154,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0044_seed_44",
+    "source": 0,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0045_seed_45",
+    "source": 0,
+    "frames": 140,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0046_seed_46",
+    "source": 0,
+    "frames": 163,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0047_seed_47",
+    "source": 0,
+    "frames": 140,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0048_seed_48",
+    "source": 0,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0049_seed_49",
+    "source": 0,
+    "frames": 142,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0000_seed_0",
+    "source": 0,
+    "frames": 188,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0001_seed_1",
+    "source": 0,
+    "frames": 196,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0002_seed_2",
+    "source": 0,
+    "frames": 212,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0004_seed_4",
+    "source": 0,
+    "frames": 191,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0005_seed_5",
+    "source": 0,
+    "frames": 194,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0006_seed_6",
+    "source": 0,
+    "frames": 207,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0007_seed_7",
+    "source": 0,
+    "frames": 221,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0008_seed_8",
+    "source": 0,
+    "frames": 198,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0009_seed_9",
+    "source": 0,
+    "frames": 188,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0010_seed_10",
+    "source": 0,
+    "frames": 189,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0011_seed_11",
+    "source": 0,
+    "frames": 232,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0012_seed_12",
+    "source": 0,
+    "frames": 197,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0013_seed_13",
+    "source": 0,
+    "frames": 216,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0014_seed_14",
+    "source": 0,
+    "frames": 204,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0015_seed_15",
+    "source": 0,
+    "frames": 221,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0016_seed_16",
+    "source": 0,
+    "frames": 232,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0017_seed_17",
+    "source": 0,
+    "frames": 199,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0018_seed_18",
+    "source": 0,
+    "frames": 205,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0020_seed_20",
+    "source": 0,
+    "frames": 198,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0021_seed_21",
+    "source": 0,
+    "frames": 197,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0022_seed_22",
+    "source": 0,
+    "frames": 192,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0023_seed_23",
+    "source": 0,
+    "frames": 214,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0024_seed_24",
+    "source": 0,
+    "frames": 206,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0025_seed_25",
+    "source": 0,
+    "frames": 191,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0026_seed_26",
+    "source": 0,
+    "frames": 192,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0027_seed_27",
+    "source": 0,
+    "frames": 184,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0028_seed_28",
+    "source": 0,
+    "frames": 231,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0029_seed_29",
+    "source": 0,
+    "frames": 214,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0030_seed_30",
+    "source": 0,
+    "frames": 199,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0032_seed_32",
+    "source": 0,
+    "frames": 198,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0033_seed_33",
+    "source": 0,
+    "frames": 183,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0035_seed_35",
+    "source": 0,
+    "frames": 200,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0036_seed_36",
+    "source": 0,
+    "frames": 205,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0037_seed_37",
+    "source": 0,
+    "frames": 219,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0040_seed_40",
+    "source": 0,
+    "frames": 205,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0041_seed_41",
+    "source": 0,
+    "frames": 176,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0043_seed_43",
+    "source": 0,
+    "frames": 202,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0047_seed_47",
+    "source": 0,
+    "frames": 227,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0048_seed_48",
+    "source": 0,
+    "frames": 195,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0049_seed_49",
+    "source": 0,
+    "frames": 212,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0001_seed_1",
+    "source": 1,
+    "frames": 199,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0004_seed_4",
+    "source": 1,
+    "frames": 194,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0006_seed_6",
+    "source": 1,
+    "frames": 177,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0007_seed_7",
+    "source": 1,
+    "frames": 173,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0014_seed_14",
+    "source": 1,
+    "frames": 228,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0025_seed_25",
+    "source": 1,
+    "frames": 191,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0030_seed_30",
+    "source": 1,
+    "frames": 165,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0039_seed_39",
+    "source": 1,
+    "frames": 187,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0041_seed_41",
+    "source": 1,
+    "frames": 183,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0044_seed_44",
+    "source": 1,
+    "frames": 163,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0014_seed_14",
+    "source": 1,
+    "frames": 220,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0017_seed_17",
+    "source": 1,
+    "frames": 183,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0019_seed_19",
+    "source": 1,
+    "frames": 246,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0024_seed_24",
+    "source": 1,
+    "frames": 205,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0036_seed_36",
+    "source": 1,
+    "frames": 206,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0038_seed_38",
+    "source": 1,
+    "frames": 194,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0039_seed_39",
+    "source": 1,
+    "frames": 168,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0044_seed_44",
+    "source": 1,
+    "frames": 171,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0046_seed_46",
+    "source": 1,
+    "frames": 170,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0048_seed_48",
+    "source": 1,
+    "frames": 191,
+    "lang": "Stand the bottle upright"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0003_seed_3",
+    "source": 1,
+    "frames": 186,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0008_seed_8",
+    "source": 1,
+    "frames": 180,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0018_seed_18",
+    "source": 1,
+    "frames": 168,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0022_seed_22",
+    "source": 1,
+    "frames": 170,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0026_seed_26",
+    "source": 1,
+    "frames": 150,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0032_seed_32",
+    "source": 1,
+    "frames": 154,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0038_seed_38",
+    "source": 1,
+    "frames": 192,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0042_seed_42",
+    "source": 1,
+    "frames": 183,
+    "lang": "Place the rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0044_seed_44",
+    "source": 1,
+    "frames": 164,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0046_seed_46",
+    "source": 1,
+    "frames": 175,
+    "lang": "Place the red rectangular block in the box"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0002_seed_2",
+    "source": 1,
+    "frames": 72,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0003_seed_3",
+    "source": 1,
+    "frames": 102,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0007_seed_7",
+    "source": 1,
+    "frames": 87,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0008_seed_8",
+    "source": 1,
+    "frames": 91,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0015_seed_15",
+    "source": 1,
+    "frames": 67,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0016_seed_16",
+    "source": 1,
+    "frames": 95,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0020_seed_20",
+    "source": 1,
+    "frames": 59,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0036_seed_36",
+    "source": 1,
+    "frames": 76,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0038_seed_38",
+    "source": 1,
+    "frames": 102,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/button/press_button/episode_0044_seed_44",
+    "source": 1,
+    "frames": 82,
+    "lang": "Press the button"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0006_seed_6",
+    "source": 1,
+    "frames": 209,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0013_seed_13",
+    "source": 1,
+    "frames": 173,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0015_seed_15",
+    "source": 1,
+    "frames": 175,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0016_seed_16",
+    "source": 1,
+    "frames": 175,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0017_seed_17",
+    "source": 1,
+    "frames": 190,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0020_seed_20",
+    "source": 1,
+    "frames": 160,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0021_seed_21",
+    "source": 1,
+    "frames": 189,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0040_seed_40",
+    "source": 1,
+    "frames": 166,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0043_seed_43",
+    "source": 1,
+    "frames": 169,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0048_seed_48",
+    "source": 1,
+    "frames": 162,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0002_seed_2",
+    "source": 1,
+    "frames": 190,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0004_seed_4",
+    "source": 1,
+    "frames": 169,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0010_seed_10",
+    "source": 1,
+    "frames": 159,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0011_seed_11",
+    "source": 1,
+    "frames": 174,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0013_seed_13",
+    "source": 1,
+    "frames": 182,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0015_seed_15",
+    "source": 1,
+    "frames": 187,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0017_seed_17",
+    "source": 1,
+    "frames": 202,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0039_seed_39",
+    "source": 1,
+    "frames": 170,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0040_seed_40",
+    "source": 1,
+    "frames": 196,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0047_seed_47",
+    "source": 1,
+    "frames": 177,
+    "lang": "Replace the lid on the pot"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0001_seed_1",
+    "source": 1,
+    "frames": 199,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0005_seed_5",
+    "source": 1,
+    "frames": 199,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0006_seed_6",
+    "source": 1,
+    "frames": 228,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0013_seed_13",
+    "source": 1,
+    "frames": 247,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0019_seed_19",
+    "source": 1,
+    "frames": 175,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0022_seed_22",
+    "source": 1,
+    "frames": 235,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0023_seed_23",
+    "source": 1,
+    "frames": 190,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0035_seed_35",
+    "source": 1,
+    "frames": 210,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0045_seed_45",
+    "source": 1,
+    "frames": 214,
+    "lang": "Place the red cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0046_seed_46",
+    "source": 1,
+    "frames": 196,
+    "lang": "Place the cylinder in the box"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0002_seed_2",
+    "source": 1,
+    "frames": 169,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0009_seed_9",
+    "source": 1,
+    "frames": 185,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0012_seed_12",
+    "source": 1,
+    "frames": 200,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0014_seed_14",
+    "source": 1,
+    "frames": 203,
+    "lang": "Place the ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0018_seed_18",
+    "source": 1,
+    "frames": 178,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0020_seed_20",
+    "source": 1,
+    "frames": 143,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0028_seed_28",
+    "source": 1,
+    "frames": 164,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0030_seed_30",
+    "source": 1,
+    "frames": 167,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0032_seed_32",
+    "source": 1,
+    "frames": 152,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0035_seed_35",
+    "source": 1,
+    "frames": 239,
+    "lang": "Place the red ball on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0000_seed_0",
+    "source": 1,
+    "frames": 196,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0001_seed_1",
+    "source": 1,
+    "frames": 156,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0007_seed_7",
+    "source": 1,
+    "frames": 198,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0010_seed_10",
+    "source": 1,
+    "frames": 179,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0018_seed_18",
+    "source": 1,
+    "frames": 180,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0024_seed_24",
+    "source": 1,
+    "frames": 137,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0039_seed_39",
+    "source": 1,
+    "frames": 158,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0040_seed_40",
+    "source": 1,
+    "frames": 177,
+    "lang": "Place the red rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0044_seed_44",
+    "source": 1,
+    "frames": 152,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0045_seed_45",
+    "source": 1,
+    "frames": 161,
+    "lang": "Place the rectangular block on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0001_seed_1",
+    "source": 1,
+    "frames": 248,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0003_seed_3",
+    "source": 1,
+    "frames": 183,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0004_seed_4",
+    "source": 1,
+    "frames": 209,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0010_seed_10",
+    "source": 1,
+    "frames": 165,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0023_seed_23",
+    "source": 1,
+    "frames": 177,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0026_seed_26",
+    "source": 1,
+    "frames": 200,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0033_seed_33",
+    "source": 1,
+    "frames": 226,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0036_seed_36",
+    "source": 1,
+    "frames": 157,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0040_seed_40",
+    "source": 1,
+    "frames": 213,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0047_seed_47",
+    "source": 1,
+    "frames": 174,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0000_seed_0",
+    "source": 1,
+    "frames": 194,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0001_seed_1",
+    "source": 1,
+    "frames": 151,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0002_seed_2",
+    "source": 1,
+    "frames": 156,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0005_seed_5",
+    "source": 1,
+    "frames": 136,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0007_seed_7",
+    "source": 1,
+    "frames": 167,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0009_seed_9",
+    "source": 1,
+    "frames": 146,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0011_seed_11",
+    "source": 1,
+    "frames": 186,
+    "lang": "Place the cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0020_seed_20",
+    "source": 1,
+    "frames": 179,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0022_seed_22",
+    "source": 1,
+    "frames": 136,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0026_seed_26",
+    "source": 1,
+    "frames": 157,
+    "lang": "Place the red cylinder on the tray"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0001_seed_1",
+    "source": 1,
+    "frames": 151,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0002_seed_2",
+    "source": 1,
+    "frames": 156,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0005_seed_5",
+    "source": 1,
+    "frames": 137,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0006_seed_6",
+    "source": 1,
+    "frames": 134,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0007_seed_7",
+    "source": 1,
+    "frames": 166,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0008_seed_8",
+    "source": 1,
+    "frames": 149,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0009_seed_9",
+    "source": 1,
+    "frames": 147,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0019_seed_19",
+    "source": 1,
+    "frames": 157,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0026_seed_26",
+    "source": 1,
+    "frames": 178,
+    "lang": "Place the cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0034_seed_34",
+    "source": 1,
+    "frames": 155,
+    "lang": "Place the red cylinder on the tray without tilting it"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0000_seed_0",
+    "source": 1,
+    "frames": 223,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0004_seed_4",
+    "source": 1,
+    "frames": 229,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0005_seed_5",
+    "source": 1,
+    "frames": 175,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0008_seed_8",
+    "source": 1,
+    "frames": 217,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0017_seed_17",
+    "source": 1,
+    "frames": 185,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0033_seed_33",
+    "source": 1,
+    "frames": 163,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0036_seed_36",
+    "source": 1,
+    "frames": 156,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0040_seed_40",
+    "source": 1,
+    "frames": 192,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0041_seed_41",
+    "source": 1,
+    "frames": 176,
+    "lang": "Place the red rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0043_seed_43",
+    "source": 1,
+    "frames": 190,
+    "lang": "Place the rectangular block in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0001_seed_1",
+    "source": 1,
+    "frames": 166,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0005_seed_5",
+    "source": 1,
+    "frames": 192,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0010_seed_10",
+    "source": 1,
+    "frames": 190,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0012_seed_12",
+    "source": 1,
+    "frames": 175,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0024_seed_24",
+    "source": 1,
+    "frames": 208,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0029_seed_29",
+    "source": 1,
+    "frames": 226,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0030_seed_30",
+    "source": 1,
+    "frames": 170,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0031_seed_31",
+    "source": 1,
+    "frames": 218,
+    "lang": "Place the cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0039_seed_39",
+    "source": 1,
+    "frames": 194,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0046_seed_46",
+    "source": 1,
+    "frames": 167,
+    "lang": "Place the red cylinder in the white target area"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0000_seed_0",
+    "source": 1,
+    "frames": 151,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0002_seed_2",
+    "source": 1,
+    "frames": 137,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0005_seed_5",
+    "source": 1,
+    "frames": 148,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0006_seed_6",
+    "source": 1,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0019_seed_19",
+    "source": 1,
+    "frames": 141,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0026_seed_26",
+    "source": 1,
+    "frames": 138,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0027_seed_27",
+    "source": 1,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0031_seed_31",
+    "source": 1,
+    "frames": 168,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0033_seed_33",
+    "source": 1,
+    "frames": 139,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0035_seed_35",
+    "source": 1,
+    "frames": 163,
+    "lang": "Rotate the knob 90 degrees clockwise"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0003_seed_3",
+    "source": 1,
+    "frames": 202,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0019_seed_19",
+    "source": 1,
+    "frames": 195,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0031_seed_31",
+    "source": 1,
+    "frames": 195,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0034_seed_34",
+    "source": 1,
+    "frames": 198,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0038_seed_38",
+    "source": 1,
+    "frames": 206,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0039_seed_39",
+    "source": 1,
+    "frames": 218,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0042_seed_42",
+    "source": 1,
+    "frames": 220,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0044_seed_44",
+    "source": 1,
+    "frames": 202,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0045_seed_45",
+    "source": 1,
+    "frames": 222,
+    "lang": "Wipe the whiteboard"
+  },
+  {
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0046_seed_46",
+    "source": 1,
+    "frames": 192,
+    "lang": "Wipe the whiteboard"
+  }
+]

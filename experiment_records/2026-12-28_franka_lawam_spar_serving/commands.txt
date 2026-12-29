@@ -1,0 +1,15 @@
+# Executed against an isolated franka_control copy with the 11 changed files byte-identical to the final client.
+# Python 3.11.14, cyipopt 1.7.0, numpy 2.3.5, websockets 15.0.1, fastapi 0.119.1
+cd /tmp/franka-serving-O1W4Cm/work
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m pytest -q -ra tests/test_policy_inference.py tests/test_teleop_dashboard.py tests/test_waypoint_executor.py tests/test_mujoco_tolerance_sync.py tests/test_action_planner.py tests/test_ipopt.py tests/test_rollout_episode.py tests/test_phase_dependent_tolerance.py tests/test_task_tolerance.py tests/test_teleop_long_task.py tests/test_control_contracts.py tests/test_camera_fps.py
+
+cd /media/czl/sata/franka_my_code/openpi
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 DATA="$(realpath ../franka_mujoco/datasets/panda_16x50_mix20_phase_end_fps_20261221)" PYTHONPATH="$(realpath ../franka_mujoco)" PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -B -m pytest -q --tb=short examples/lawam_tasktol packages/openpi-client/src/openpi_client/ttc_action_chunk_broker_test.py
+
+# Use a fresh unused directory to preserve previous evidence. The original run used wire_full_2.
+OUT="$(mktemp -d)/test-output"
+FRANKA_CONTROL_ROOT=/media/czl/sata/franka_my_code/franka_control OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /tmp/franka-serving-O1W4Cm/work/.venv/bin/python -B -c 'import site; site.addsitedir(".venv/lib/python3.11/site-packages"); import pytest; raise SystemExit(pytest.main())' --basetemp="$OUT" -p no:cacheprovider -o addopts= -v --tb=short examples/franka/test_real_serving.py
+
+.venv/bin/ruff check examples/franka/{real_server,release_hashes,test_real_serving}.py examples/lawam_tasktol/{serve_real,test_serve_real}.py examples/spar_tasktol && .venv/bin/ruff format --check examples/franka/{real_server,release_hashes,test_real_serving}.py examples/lawam_tasktol/{serve_real,test_serve_real}.py examples/spar_tasktol && node --check ../franka_control/src/static/teleop/app.js && git -C ../franka_control diff --check && git -C ../franka_control status -sb
+sha256sum -c experiment_records/2026-12-28_franka_lawam_spar_serving/code.sha256
+python -B experiment_records/2026-12-28_franka_lawam_spar_serving/audit.py | cmp - experiment_records/2026-12-28_franka_lawam_spar_serving/sources.json

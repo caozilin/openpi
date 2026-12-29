@@ -1,0 +1,5602 @@
+[
+  {
+    "step": 1,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228368,
+    "global_supervised_tokens": 42082
+  },
+  {
+    "step": 2,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 200860,
+    "global_supervised_tokens": 37292
+  },
+  {
+    "step": 3,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196654,
+    "global_supervised_tokens": 36460
+  },
+  {
+    "step": 4,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226692,
+    "global_supervised_tokens": 41871
+  },
+  {
+    "step": 5,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219737,
+    "global_supervised_tokens": 40555
+  },
+  {
+    "step": 6,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 187245,
+    "global_supervised_tokens": 34386
+  },
+  {
+    "step": 7,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 182639,
+    "global_supervised_tokens": 33381
+  },
+  {
+    "step": 8,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200597,
+    "global_supervised_tokens": 36916
+  },
+  {
+    "step": 9,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 213467,
+    "global_supervised_tokens": 39462
+  },
+  {
+    "step": 10,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197367,
+    "global_supervised_tokens": 36588
+  },
+  {
+    "step": 11,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209925,
+    "global_supervised_tokens": 38363
+  },
+  {
+    "step": 12,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224366,
+    "global_supervised_tokens": 41252
+  },
+  {
+    "step": 13,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 216117,
+    "global_supervised_tokens": 39699
+  },
+  {
+    "step": 14,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 199404,
+    "global_supervised_tokens": 36585
+  },
+  {
+    "step": 15,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 195200,
+    "global_supervised_tokens": 35738
+  },
+  {
+    "step": 16,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198309,
+    "global_supervised_tokens": 36611
+  },
+  {
+    "step": 17,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 221710,
+    "global_supervised_tokens": 40691
+  },
+  {
+    "step": 18,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217898,
+    "global_supervised_tokens": 40187
+  },
+  {
+    "step": 19,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228562,
+    "global_supervised_tokens": 41865
+  },
+  {
+    "step": 20,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 224523,
+    "global_supervised_tokens": 41555
+  },
+  {
+    "step": 21,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211180,
+    "global_supervised_tokens": 39013
+  },
+  {
+    "step": 22,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 189722,
+    "global_supervised_tokens": 35161
+  },
+  {
+    "step": 23,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214875,
+    "global_supervised_tokens": 39381
+  },
+  {
+    "step": 24,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 196876,
+    "global_supervised_tokens": 36008
+  },
+  {
+    "step": 25,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223344,
+    "global_supervised_tokens": 41541
+  },
+  {
+    "step": 26,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221402,
+    "global_supervised_tokens": 40520
+  },
+  {
+    "step": 27,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 232943,
+    "global_supervised_tokens": 42542
+  },
+  {
+    "step": 28,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205611,
+    "global_supervised_tokens": 37954
+  },
+  {
+    "step": 29,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223883,
+    "global_supervised_tokens": 41103
+  },
+  {
+    "step": 30,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212415,
+    "global_supervised_tokens": 39126
+  },
+  {
+    "step": 31,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 207681,
+    "global_supervised_tokens": 38340
+  },
+  {
+    "step": 32,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205123,
+    "global_supervised_tokens": 37752
+  },
+  {
+    "step": 33,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205466,
+    "global_supervised_tokens": 38180
+  },
+  {
+    "step": 34,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 234938,
+    "global_supervised_tokens": 42910
+  },
+  {
+    "step": 35,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222916,
+    "global_supervised_tokens": 40856
+  },
+  {
+    "step": 36,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 165870,
+    "global_supervised_tokens": 30310
+  },
+  {
+    "step": 37,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 230703,
+    "global_supervised_tokens": 42408
+  },
+  {
+    "step": 38,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210849,
+    "global_supervised_tokens": 38783
+  },
+  {
+    "step": 39,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210324,
+    "global_supervised_tokens": 38499
+  },
+  {
+    "step": 40,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221504,
+    "global_supervised_tokens": 40759
+  },
+  {
+    "step": 41,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203403,
+    "global_supervised_tokens": 37477
+  },
+  {
+    "step": 42,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 195559,
+    "global_supervised_tokens": 36272
+  },
+  {
+    "step": 43,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204518,
+    "global_supervised_tokens": 37860
+  },
+  {
+    "step": 44,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207310,
+    "global_supervised_tokens": 38233
+  },
+  {
+    "step": 45,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 214824,
+    "global_supervised_tokens": 39527
+  },
+  {
+    "step": 46,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207837,
+    "global_supervised_tokens": 37698
+  },
+  {
+    "step": 47,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191029,
+    "global_supervised_tokens": 35047
+  },
+  {
+    "step": 48,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 230517,
+    "global_supervised_tokens": 42585
+  },
+  {
+    "step": 49,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 196525,
+    "global_supervised_tokens": 35917
+  },
+  {
+    "step": 50,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222215,
+    "global_supervised_tokens": 41208
+  },
+  {
+    "step": 51,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192811,
+    "global_supervised_tokens": 35420
+  },
+  {
+    "step": 52,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 205612,
+    "global_supervised_tokens": 37638
+  },
+  {
+    "step": 53,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 229511,
+    "global_supervised_tokens": 42540
+  },
+  {
+    "step": 54,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218404,
+    "global_supervised_tokens": 40383
+  },
+  {
+    "step": 55,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197587,
+    "global_supervised_tokens": 36057
+  },
+  {
+    "step": 56,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 225157,
+    "global_supervised_tokens": 41395
+  },
+  {
+    "step": 57,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227135,
+    "global_supervised_tokens": 41866
+  },
+  {
+    "step": 58,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197682,
+    "global_supervised_tokens": 36123
+  },
+  {
+    "step": 59,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 221439,
+    "global_supervised_tokens": 40724
+  },
+  {
+    "step": 60,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196760,
+    "global_supervised_tokens": 36555
+  },
+  {
+    "step": 61,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211728,
+    "global_supervised_tokens": 39023
+  },
+  {
+    "step": 62,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207822,
+    "global_supervised_tokens": 38159
+  },
+  {
+    "step": 63,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210592,
+    "global_supervised_tokens": 38475
+  },
+  {
+    "step": 64,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207760,
+    "global_supervised_tokens": 38377
+  },
+  {
+    "step": 65,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215583,
+    "global_supervised_tokens": 39653
+  },
+  {
+    "step": 66,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191489,
+    "global_supervised_tokens": 35220
+  },
+  {
+    "step": 67,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 222780,
+    "global_supervised_tokens": 40736
+  },
+  {
+    "step": 68,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216623,
+    "global_supervised_tokens": 39591
+  },
+  {
+    "step": 69,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 225438,
+    "global_supervised_tokens": 41108
+  },
+  {
+    "step": 70,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 220563,
+    "global_supervised_tokens": 40461
+  },
+  {
+    "step": 71,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201047,
+    "global_supervised_tokens": 36720
+  },
+  {
+    "step": 72,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192243,
+    "global_supervised_tokens": 35504
+  },
+  {
+    "step": 73,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190238,
+    "global_supervised_tokens": 35352
+  },
+  {
+    "step": 74,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 203974,
+    "global_supervised_tokens": 37673
+  },
+  {
+    "step": 75,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221028,
+    "global_supervised_tokens": 40433
+  },
+  {
+    "step": 76,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206366,
+    "global_supervised_tokens": 37374
+  },
+  {
+    "step": 77,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 215525,
+    "global_supervised_tokens": 39868
+  },
+  {
+    "step": 78,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223001,
+    "global_supervised_tokens": 40866
+  },
+  {
+    "step": 79,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210963,
+    "global_supervised_tokens": 39245
+  },
+  {
+    "step": 80,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201920,
+    "global_supervised_tokens": 37258
+  },
+  {
+    "step": 81,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217589,
+    "global_supervised_tokens": 40035
+  },
+  {
+    "step": 82,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213005,
+    "global_supervised_tokens": 39237
+  },
+  {
+    "step": 83,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217915,
+    "global_supervised_tokens": 40230
+  },
+  {
+    "step": 84,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 193643,
+    "global_supervised_tokens": 35298
+  },
+  {
+    "step": 85,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219741,
+    "global_supervised_tokens": 40884
+  },
+  {
+    "step": 86,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203014,
+    "global_supervised_tokens": 37569
+  },
+  {
+    "step": 87,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208970,
+    "global_supervised_tokens": 37993
+  },
+  {
+    "step": 88,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 208435,
+    "global_supervised_tokens": 38114
+  },
+  {
+    "step": 89,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207177,
+    "global_supervised_tokens": 37797
+  },
+  {
+    "step": 90,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228136,
+    "global_supervised_tokens": 42197
+  },
+  {
+    "step": 91,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228625,
+    "global_supervised_tokens": 41808
+  },
+  {
+    "step": 92,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 220322,
+    "global_supervised_tokens": 39989
+  },
+  {
+    "step": 93,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209640,
+    "global_supervised_tokens": 38888
+  },
+  {
+    "step": 94,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200136,
+    "global_supervised_tokens": 36860
+  },
+  {
+    "step": 95,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 199440,
+    "global_supervised_tokens": 36574
+  },
+  {
+    "step": 96,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 225712,
+    "global_supervised_tokens": 41846
+  },
+  {
+    "step": 97,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202556,
+    "global_supervised_tokens": 37191
+  },
+  {
+    "step": 98,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191083,
+    "global_supervised_tokens": 35257
+  },
+  {
+    "step": 99,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 216207,
+    "global_supervised_tokens": 39503
+  },
+  {
+    "step": 100,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 240328,
+    "global_supervised_tokens": 44356
+  },
+  {
+    "step": 101,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216574,
+    "global_supervised_tokens": 40258
+  },
+  {
+    "step": 102,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 199180,
+    "global_supervised_tokens": 36117
+  },
+  {
+    "step": 103,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205093,
+    "global_supervised_tokens": 37668
+  },
+  {
+    "step": 104,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211779,
+    "global_supervised_tokens": 38957
+  },
+  {
+    "step": 105,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222280,
+    "global_supervised_tokens": 41452
+  },
+  {
+    "step": 106,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 221622,
+    "global_supervised_tokens": 40699
+  },
+  {
+    "step": 107,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 185176,
+    "global_supervised_tokens": 34640
+  },
+  {
+    "step": 108,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215507,
+    "global_supervised_tokens": 39548
+  },
+  {
+    "step": 109,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 216946,
+    "global_supervised_tokens": 39713
+  },
+  {
+    "step": 110,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 195018,
+    "global_supervised_tokens": 36016
+  },
+  {
+    "step": 111,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221168,
+    "global_supervised_tokens": 40527
+  },
+  {
+    "step": 112,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200658,
+    "global_supervised_tokens": 37050
+  },
+  {
+    "step": 113,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 219764,
+    "global_supervised_tokens": 40315
+  },
+  {
+    "step": 114,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213550,
+    "global_supervised_tokens": 39577
+  },
+  {
+    "step": 115,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196900,
+    "global_supervised_tokens": 36518
+  },
+  {
+    "step": 116,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222284,
+    "global_supervised_tokens": 41636
+  },
+  {
+    "step": 117,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 203028,
+    "global_supervised_tokens": 37044
+  },
+  {
+    "step": 118,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202582,
+    "global_supervised_tokens": 37489
+  },
+  {
+    "step": 119,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198120,
+    "global_supervised_tokens": 36894
+  },
+  {
+    "step": 120,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212427,
+    "global_supervised_tokens": 39031
+  },
+  {
+    "step": 121,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201563,
+    "global_supervised_tokens": 37347
+  },
+  {
+    "step": 122,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216573,
+    "global_supervised_tokens": 39721
+  },
+  {
+    "step": 123,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202032,
+    "global_supervised_tokens": 37359
+  },
+  {
+    "step": 124,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 190217,
+    "global_supervised_tokens": 35183
+  },
+  {
+    "step": 125,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 230100,
+    "global_supervised_tokens": 42651
+  },
+  {
+    "step": 126,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219740,
+    "global_supervised_tokens": 40324
+  },
+  {
+    "step": 127,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 228970,
+    "global_supervised_tokens": 42126
+  },
+  {
+    "step": 128,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207101,
+    "global_supervised_tokens": 38261
+  },
+  {
+    "step": 129,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202839,
+    "global_supervised_tokens": 37332
+  },
+  {
+    "step": 130,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221088,
+    "global_supervised_tokens": 40013
+  },
+  {
+    "step": 131,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 220479,
+    "global_supervised_tokens": 40748
+  },
+  {
+    "step": 132,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223613,
+    "global_supervised_tokens": 41282
+  },
+  {
+    "step": 133,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 187585,
+    "global_supervised_tokens": 34756
+  },
+  {
+    "step": 134,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210663,
+    "global_supervised_tokens": 38633
+  },
+  {
+    "step": 135,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216164,
+    "global_supervised_tokens": 39449
+  },
+  {
+    "step": 136,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222305,
+    "global_supervised_tokens": 41081
+  },
+  {
+    "step": 137,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206556,
+    "global_supervised_tokens": 37609
+  },
+  {
+    "step": 138,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 208300,
+    "global_supervised_tokens": 38164
+  },
+  {
+    "step": 139,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200609,
+    "global_supervised_tokens": 37335
+  },
+  {
+    "step": 140,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205217,
+    "global_supervised_tokens": 37892
+  },
+  {
+    "step": 141,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 181260,
+    "global_supervised_tokens": 33471
+  },
+  {
+    "step": 142,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211667,
+    "global_supervised_tokens": 39176
+  },
+  {
+    "step": 143,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 225427,
+    "global_supervised_tokens": 41803
+  },
+  {
+    "step": 144,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218167,
+    "global_supervised_tokens": 39989
+  },
+  {
+    "step": 145,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 225271,
+    "global_supervised_tokens": 41460
+  },
+  {
+    "step": 146,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190789,
+    "global_supervised_tokens": 35388
+  },
+  {
+    "step": 147,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 231953,
+    "global_supervised_tokens": 42383
+  },
+  {
+    "step": 148,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209918,
+    "global_supervised_tokens": 38185
+  },
+  {
+    "step": 149,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 222375,
+    "global_supervised_tokens": 41188
+  },
+  {
+    "step": 150,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 164737,
+    "global_supervised_tokens": 30038
+  },
+  {
+    "step": 151,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209423,
+    "global_supervised_tokens": 38588
+  },
+  {
+    "step": 152,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 204662,
+    "global_supervised_tokens": 37752
+  },
+  {
+    "step": 153,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219000,
+    "global_supervised_tokens": 40277
+  },
+  {
+    "step": 154,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190685,
+    "global_supervised_tokens": 35211
+  },
+  {
+    "step": 155,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222604,
+    "global_supervised_tokens": 40418
+  },
+  {
+    "step": 156,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 222224,
+    "global_supervised_tokens": 40848
+  },
+  {
+    "step": 157,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200073,
+    "global_supervised_tokens": 37044
+  },
+  {
+    "step": 158,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205044,
+    "global_supervised_tokens": 37582
+  },
+  {
+    "step": 159,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 206451,
+    "global_supervised_tokens": 38231
+  },
+  {
+    "step": 160,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202057,
+    "global_supervised_tokens": 36851
+  },
+  {
+    "step": 161,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197409,
+    "global_supervised_tokens": 36268
+  },
+  {
+    "step": 162,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222239,
+    "global_supervised_tokens": 40751
+  },
+  {
+    "step": 163,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 222588,
+    "global_supervised_tokens": 41226
+  },
+  {
+    "step": 164,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226084,
+    "global_supervised_tokens": 41804
+  },
+  {
+    "step": 165,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226589,
+    "global_supervised_tokens": 41492
+  },
+  {
+    "step": 166,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 188667,
+    "global_supervised_tokens": 34867
+  },
+  {
+    "step": 167,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 195165,
+    "global_supervised_tokens": 35765
+  },
+  {
+    "step": 168,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 193978,
+    "global_supervised_tokens": 35697
+  },
+  {
+    "step": 169,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205583,
+    "global_supervised_tokens": 37887
+  },
+  {
+    "step": 170,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 215055,
+    "global_supervised_tokens": 39445
+  },
+  {
+    "step": 171,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222784,
+    "global_supervised_tokens": 41159
+  },
+  {
+    "step": 172,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206578,
+    "global_supervised_tokens": 38119
+  },
+  {
+    "step": 173,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222123,
+    "global_supervised_tokens": 40890
+  },
+  {
+    "step": 174,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 219952,
+    "global_supervised_tokens": 40437
+  },
+  {
+    "step": 175,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206664,
+    "global_supervised_tokens": 38157
+  },
+  {
+    "step": 176,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221934,
+    "global_supervised_tokens": 40580
+  },
+  {
+    "step": 177,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 204868,
+    "global_supervised_tokens": 37997
+  },
+  {
+    "step": 178,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228645,
+    "global_supervised_tokens": 41984
+  },
+  {
+    "step": 179,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204963,
+    "global_supervised_tokens": 37877
+  },
+  {
+    "step": 180,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205247,
+    "global_supervised_tokens": 37648
+  },
+  {
+    "step": 181,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 213976,
+    "global_supervised_tokens": 39009
+  },
+  {
+    "step": 182,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 193964,
+    "global_supervised_tokens": 35457
+  },
+  {
+    "step": 183,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223231,
+    "global_supervised_tokens": 41082
+  },
+  {
+    "step": 184,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217154,
+    "global_supervised_tokens": 40040
+  },
+  {
+    "step": 185,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209574,
+    "global_supervised_tokens": 38477
+  },
+  {
+    "step": 186,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190610,
+    "global_supervised_tokens": 35166
+  },
+  {
+    "step": 187,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211405,
+    "global_supervised_tokens": 38907
+  },
+  {
+    "step": 188,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 201190,
+    "global_supervised_tokens": 36913
+  },
+  {
+    "step": 189,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205846,
+    "global_supervised_tokens": 38063
+  },
+  {
+    "step": 190,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217597,
+    "global_supervised_tokens": 40005
+  },
+  {
+    "step": 191,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219463,
+    "global_supervised_tokens": 40488
+  },
+  {
+    "step": 192,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 213193,
+    "global_supervised_tokens": 39464
+  },
+  {
+    "step": 193,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210809,
+    "global_supervised_tokens": 38513
+  },
+  {
+    "step": 194,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220288,
+    "global_supervised_tokens": 40435
+  },
+  {
+    "step": 195,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 215651,
+    "global_supervised_tokens": 39486
+  },
+  {
+    "step": 196,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191754,
+    "global_supervised_tokens": 35293
+  },
+  {
+    "step": 197,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205155,
+    "global_supervised_tokens": 37797
+  },
+  {
+    "step": 198,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209194,
+    "global_supervised_tokens": 38469
+  },
+  {
+    "step": 199,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 232094,
+    "global_supervised_tokens": 43044
+  },
+  {
+    "step": 200,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211860,
+    "global_supervised_tokens": 38635
+  },
+  {
+    "step": 201,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213579,
+    "global_supervised_tokens": 39118
+  },
+  {
+    "step": 202,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 197041,
+    "global_supervised_tokens": 36466
+  },
+  {
+    "step": 203,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190607,
+    "global_supervised_tokens": 35175
+  },
+  {
+    "step": 204,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208556,
+    "global_supervised_tokens": 37910
+  },
+  {
+    "step": 205,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203278,
+    "global_supervised_tokens": 37365
+  },
+  {
+    "step": 206,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 198691,
+    "global_supervised_tokens": 36513
+  },
+  {
+    "step": 207,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208123,
+    "global_supervised_tokens": 38791
+  },
+  {
+    "step": 208,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214480,
+    "global_supervised_tokens": 39535
+  },
+  {
+    "step": 209,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 189713,
+    "global_supervised_tokens": 34750
+  },
+  {
+    "step": 210,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 230776,
+    "global_supervised_tokens": 42493
+  },
+  {
+    "step": 211,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218027,
+    "global_supervised_tokens": 40091
+  },
+  {
+    "step": 212,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 232039,
+    "global_supervised_tokens": 42486
+  },
+  {
+    "step": 213,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211190,
+    "global_supervised_tokens": 39495
+  },
+  {
+    "step": 214,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206697,
+    "global_supervised_tokens": 38001
+  },
+  {
+    "step": 215,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223576,
+    "global_supervised_tokens": 41219
+  },
+  {
+    "step": 216,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205589,
+    "global_supervised_tokens": 37950
+  },
+  {
+    "step": 217,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 201390,
+    "global_supervised_tokens": 36843
+  },
+  {
+    "step": 218,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206095,
+    "global_supervised_tokens": 37604
+  },
+  {
+    "step": 219,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200745,
+    "global_supervised_tokens": 37132
+  },
+  {
+    "step": 220,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 209629,
+    "global_supervised_tokens": 38541
+  },
+  {
+    "step": 221,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 233430,
+    "global_supervised_tokens": 43536
+  },
+  {
+    "step": 222,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214162,
+    "global_supervised_tokens": 39419
+  },
+  {
+    "step": 223,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211232,
+    "global_supervised_tokens": 38994
+  },
+  {
+    "step": 224,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 225680,
+    "global_supervised_tokens": 41301
+  },
+  {
+    "step": 225,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 199988,
+    "global_supervised_tokens": 36790
+  },
+  {
+    "step": 226,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191654,
+    "global_supervised_tokens": 35199
+  },
+  {
+    "step": 227,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217916,
+    "global_supervised_tokens": 40191
+  },
+  {
+    "step": 228,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203625,
+    "global_supervised_tokens": 37456
+  },
+  {
+    "step": 229,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209434,
+    "global_supervised_tokens": 38693
+  },
+  {
+    "step": 230,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215084,
+    "global_supervised_tokens": 40110
+  },
+  {
+    "step": 231,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212616,
+    "global_supervised_tokens": 39012
+  },
+  {
+    "step": 232,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206845,
+    "global_supervised_tokens": 37581
+  },
+  {
+    "step": 233,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 183818,
+    "global_supervised_tokens": 33486
+  },
+  {
+    "step": 234,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217052,
+    "global_supervised_tokens": 40102
+  },
+  {
+    "step": 235,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208333,
+    "global_supervised_tokens": 38414
+  },
+  {
+    "step": 236,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227379,
+    "global_supervised_tokens": 41733
+  },
+  {
+    "step": 237,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210539,
+    "global_supervised_tokens": 38580
+  },
+  {
+    "step": 238,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 223502,
+    "global_supervised_tokens": 41624
+  },
+  {
+    "step": 239,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210257,
+    "global_supervised_tokens": 39120
+  },
+  {
+    "step": 240,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227811,
+    "global_supervised_tokens": 41599
+  },
+  {
+    "step": 241,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 182805,
+    "global_supervised_tokens": 34081
+  },
+  {
+    "step": 242,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 221074,
+    "global_supervised_tokens": 40428
+  },
+  {
+    "step": 243,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215057,
+    "global_supervised_tokens": 39210
+  },
+  {
+    "step": 244,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 184301,
+    "global_supervised_tokens": 34127
+  },
+  {
+    "step": 245,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 207813,
+    "global_supervised_tokens": 38541
+  },
+  {
+    "step": 246,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217024,
+    "global_supervised_tokens": 40025
+  },
+  {
+    "step": 247,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 180438,
+    "global_supervised_tokens": 33391
+  },
+  {
+    "step": 248,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208136,
+    "global_supervised_tokens": 37597
+  },
+  {
+    "step": 249,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 187479,
+    "global_supervised_tokens": 34413
+  },
+  {
+    "step": 250,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222708,
+    "global_supervised_tokens": 41456
+  },
+  {
+    "step": 251,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222075,
+    "global_supervised_tokens": 40481
+  },
+  {
+    "step": 252,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212709,
+    "global_supervised_tokens": 39197
+  },
+  {
+    "step": 253,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216305,
+    "global_supervised_tokens": 39955
+  },
+  {
+    "step": 254,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224123,
+    "global_supervised_tokens": 41445
+  },
+  {
+    "step": 255,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202045,
+    "global_supervised_tokens": 37283
+  },
+  {
+    "step": 256,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 228077,
+    "global_supervised_tokens": 42199
+  },
+  {
+    "step": 257,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 194135,
+    "global_supervised_tokens": 35849
+  },
+  {
+    "step": 258,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221495,
+    "global_supervised_tokens": 40616
+  },
+  {
+    "step": 259,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 202372,
+    "global_supervised_tokens": 37185
+  },
+  {
+    "step": 260,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223017,
+    "global_supervised_tokens": 41084
+  },
+  {
+    "step": 261,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224908,
+    "global_supervised_tokens": 41210
+  },
+  {
+    "step": 262,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216683,
+    "global_supervised_tokens": 39696
+  },
+  {
+    "step": 263,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 195853,
+    "global_supervised_tokens": 35874
+  },
+  {
+    "step": 264,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 189701,
+    "global_supervised_tokens": 34728
+  },
+  {
+    "step": 265,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204777,
+    "global_supervised_tokens": 37685
+  },
+  {
+    "step": 266,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 232737,
+    "global_supervised_tokens": 42638
+  },
+  {
+    "step": 267,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217386,
+    "global_supervised_tokens": 39346
+  },
+  {
+    "step": 268,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216174,
+    "global_supervised_tokens": 39775
+  },
+  {
+    "step": 269,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213249,
+    "global_supervised_tokens": 39703
+  },
+  {
+    "step": 270,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 225536,
+    "global_supervised_tokens": 41655
+  },
+  {
+    "step": 271,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215896,
+    "global_supervised_tokens": 39976
+  },
+  {
+    "step": 272,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196727,
+    "global_supervised_tokens": 36692
+  },
+  {
+    "step": 273,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 233466,
+    "global_supervised_tokens": 42666
+  },
+  {
+    "step": 274,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 215588,
+    "global_supervised_tokens": 39724
+  },
+  {
+    "step": 275,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 193778,
+    "global_supervised_tokens": 35604
+  },
+  {
+    "step": 276,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227680,
+    "global_supervised_tokens": 41930
+  },
+  {
+    "step": 277,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 182376,
+    "global_supervised_tokens": 33603
+  },
+  {
+    "step": 278,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227007,
+    "global_supervised_tokens": 41715
+  },
+  {
+    "step": 279,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200378,
+    "global_supervised_tokens": 36611
+  },
+  {
+    "step": 280,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191769,
+    "global_supervised_tokens": 35382
+  },
+  {
+    "step": 281,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 191209,
+    "global_supervised_tokens": 35209
+  },
+  {
+    "step": 282,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226217,
+    "global_supervised_tokens": 41725
+  },
+  {
+    "step": 283,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191882,
+    "global_supervised_tokens": 35358
+  },
+  {
+    "step": 284,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 214732,
+    "global_supervised_tokens": 39667
+  },
+  {
+    "step": 285,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 236406,
+    "global_supervised_tokens": 43651
+  },
+  {
+    "step": 286,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219251,
+    "global_supervised_tokens": 40429
+  },
+  {
+    "step": 287,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205868,
+    "global_supervised_tokens": 38137
+  },
+  {
+    "step": 288,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 228111,
+    "global_supervised_tokens": 42205
+  },
+  {
+    "step": 289,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201109,
+    "global_supervised_tokens": 36970
+  },
+  {
+    "step": 290,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221737,
+    "global_supervised_tokens": 40678
+  },
+  {
+    "step": 291,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210033,
+    "global_supervised_tokens": 38732
+  },
+  {
+    "step": 292,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 220350,
+    "global_supervised_tokens": 40367
+  },
+  {
+    "step": 293,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218118,
+    "global_supervised_tokens": 40154
+  },
+  {
+    "step": 294,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217102,
+    "global_supervised_tokens": 39921
+  },
+  {
+    "step": 295,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 199226,
+    "global_supervised_tokens": 36589
+  },
+  {
+    "step": 296,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197509,
+    "global_supervised_tokens": 36161
+  },
+  {
+    "step": 297,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198811,
+    "global_supervised_tokens": 36772
+  },
+  {
+    "step": 298,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215967,
+    "global_supervised_tokens": 39488
+  },
+  {
+    "step": 299,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 196209,
+    "global_supervised_tokens": 35920
+  },
+  {
+    "step": 300,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207050,
+    "global_supervised_tokens": 37976
+  },
+  {
+    "step": 301,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200049,
+    "global_supervised_tokens": 36645
+  },
+  {
+    "step": 302,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 198507,
+    "global_supervised_tokens": 36714
+  },
+  {
+    "step": 303,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197745,
+    "global_supervised_tokens": 36856
+  },
+  {
+    "step": 304,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222490,
+    "global_supervised_tokens": 41152
+  },
+  {
+    "step": 305,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220227,
+    "global_supervised_tokens": 40234
+  },
+  {
+    "step": 306,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 214053,
+    "global_supervised_tokens": 39650
+  },
+  {
+    "step": 307,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206514,
+    "global_supervised_tokens": 37748
+  },
+  {
+    "step": 308,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201966,
+    "global_supervised_tokens": 36773
+  },
+  {
+    "step": 309,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 207400,
+    "global_supervised_tokens": 38108
+  },
+  {
+    "step": 310,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224577,
+    "global_supervised_tokens": 41684
+  },
+  {
+    "step": 311,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207479,
+    "global_supervised_tokens": 38047
+  },
+  {
+    "step": 312,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200262,
+    "global_supervised_tokens": 37007
+  },
+  {
+    "step": 313,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 206801,
+    "global_supervised_tokens": 38286
+  },
+  {
+    "step": 314,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191766,
+    "global_supervised_tokens": 35543
+  },
+  {
+    "step": 315,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210368,
+    "global_supervised_tokens": 39255
+  },
+  {
+    "step": 316,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207378,
+    "global_supervised_tokens": 38007
+  },
+  {
+    "step": 317,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 221748,
+    "global_supervised_tokens": 41125
+  },
+  {
+    "step": 318,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191096,
+    "global_supervised_tokens": 35258
+  },
+  {
+    "step": 319,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 237021,
+    "global_supervised_tokens": 43386
+  },
+  {
+    "step": 320,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 218877,
+    "global_supervised_tokens": 40257
+  },
+  {
+    "step": 321,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220665,
+    "global_supervised_tokens": 40108
+  },
+  {
+    "step": 322,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215197,
+    "global_supervised_tokens": 39431
+  },
+  {
+    "step": 323,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211721,
+    "global_supervised_tokens": 39049
+  },
+  {
+    "step": 324,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 206660,
+    "global_supervised_tokens": 37842
+  },
+  {
+    "step": 325,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212432,
+    "global_supervised_tokens": 38737
+  },
+  {
+    "step": 326,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220957,
+    "global_supervised_tokens": 40868
+  },
+  {
+    "step": 327,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 218613,
+    "global_supervised_tokens": 40294
+  },
+  {
+    "step": 328,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213924,
+    "global_supervised_tokens": 39605
+  },
+  {
+    "step": 329,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228587,
+    "global_supervised_tokens": 41856
+  },
+  {
+    "step": 330,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220329,
+    "global_supervised_tokens": 41051
+  },
+  {
+    "step": 331,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 208160,
+    "global_supervised_tokens": 38494
+  },
+  {
+    "step": 332,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 229171,
+    "global_supervised_tokens": 42238
+  },
+  {
+    "step": 333,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198544,
+    "global_supervised_tokens": 36623
+  },
+  {
+    "step": 334,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 193432,
+    "global_supervised_tokens": 35754
+  },
+  {
+    "step": 335,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203020,
+    "global_supervised_tokens": 37629
+  },
+  {
+    "step": 336,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 236556,
+    "global_supervised_tokens": 43706
+  },
+  {
+    "step": 337,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209543,
+    "global_supervised_tokens": 38383
+  },
+  {
+    "step": 338,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212179,
+    "global_supervised_tokens": 39114
+  },
+  {
+    "step": 339,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202368,
+    "global_supervised_tokens": 37403
+  },
+  {
+    "step": 340,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205500,
+    "global_supervised_tokens": 38016
+  },
+  {
+    "step": 341,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 178052,
+    "global_supervised_tokens": 32954
+  },
+  {
+    "step": 342,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 191074,
+    "global_supervised_tokens": 35067
+  },
+  {
+    "step": 343,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202225,
+    "global_supervised_tokens": 37221
+  },
+  {
+    "step": 344,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 187383,
+    "global_supervised_tokens": 34325
+  },
+  {
+    "step": 345,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 207785,
+    "global_supervised_tokens": 38096
+  },
+  {
+    "step": 346,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200635,
+    "global_supervised_tokens": 36909
+  },
+  {
+    "step": 347,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204543,
+    "global_supervised_tokens": 37667
+  },
+  {
+    "step": 348,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208412,
+    "global_supervised_tokens": 38331
+  },
+  {
+    "step": 349,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 246055,
+    "global_supervised_tokens": 45013
+  },
+  {
+    "step": 350,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201044,
+    "global_supervised_tokens": 36745
+  },
+  {
+    "step": 351,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198288,
+    "global_supervised_tokens": 36212
+  },
+  {
+    "step": 352,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 214650,
+    "global_supervised_tokens": 39450
+  },
+  {
+    "step": 353,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 183171,
+    "global_supervised_tokens": 33744
+  },
+  {
+    "step": 354,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209848,
+    "global_supervised_tokens": 38286
+  },
+  {
+    "step": 355,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227771,
+    "global_supervised_tokens": 41866
+  },
+  {
+    "step": 356,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 204852,
+    "global_supervised_tokens": 37524
+  },
+  {
+    "step": 357,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213855,
+    "global_supervised_tokens": 39309
+  },
+  {
+    "step": 358,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 235631,
+    "global_supervised_tokens": 43311
+  },
+  {
+    "step": 359,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 226786,
+    "global_supervised_tokens": 41414
+  },
+  {
+    "step": 360,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220509,
+    "global_supervised_tokens": 40684
+  },
+  {
+    "step": 361,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 193879,
+    "global_supervised_tokens": 35926
+  },
+  {
+    "step": 362,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202751,
+    "global_supervised_tokens": 37562
+  },
+  {
+    "step": 363,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 222907,
+    "global_supervised_tokens": 41004
+  },
+  {
+    "step": 364,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203596,
+    "global_supervised_tokens": 37884
+  },
+  {
+    "step": 365,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213074,
+    "global_supervised_tokens": 38924
+  },
+  {
+    "step": 366,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 195173,
+    "global_supervised_tokens": 35925
+  },
+  {
+    "step": 367,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 214762,
+    "global_supervised_tokens": 39828
+  },
+  {
+    "step": 368,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226098,
+    "global_supervised_tokens": 41557
+  },
+  {
+    "step": 369,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201068,
+    "global_supervised_tokens": 36488
+  },
+  {
+    "step": 370,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 226022,
+    "global_supervised_tokens": 41551
+  },
+  {
+    "step": 371,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216064,
+    "global_supervised_tokens": 39872
+  },
+  {
+    "step": 372,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211470,
+    "global_supervised_tokens": 38516
+  },
+  {
+    "step": 373,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222948,
+    "global_supervised_tokens": 41296
+  },
+  {
+    "step": 374,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210436,
+    "global_supervised_tokens": 38850
+  },
+  {
+    "step": 375,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211514,
+    "global_supervised_tokens": 38839
+  },
+  {
+    "step": 376,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 239534,
+    "global_supervised_tokens": 44199
+  },
+  {
+    "step": 377,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210056,
+    "global_supervised_tokens": 38469
+  },
+  {
+    "step": 378,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223331,
+    "global_supervised_tokens": 41272
+  },
+  {
+    "step": 379,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218235,
+    "global_supervised_tokens": 40241
+  },
+  {
+    "step": 380,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205531,
+    "global_supervised_tokens": 37346
+  },
+  {
+    "step": 381,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 176107,
+    "global_supervised_tokens": 32289
+  },
+  {
+    "step": 382,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204587,
+    "global_supervised_tokens": 37618
+  },
+  {
+    "step": 383,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209032,
+    "global_supervised_tokens": 38409
+  },
+  {
+    "step": 384,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210868,
+    "global_supervised_tokens": 38609
+  },
+  {
+    "step": 385,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220788,
+    "global_supervised_tokens": 40838
+  },
+  {
+    "step": 386,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208898,
+    "global_supervised_tokens": 38640
+  },
+  {
+    "step": 387,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224532,
+    "global_supervised_tokens": 41661
+  },
+  {
+    "step": 388,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 222447,
+    "global_supervised_tokens": 40716
+  },
+  {
+    "step": 389,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203950,
+    "global_supervised_tokens": 37684
+  },
+  {
+    "step": 390,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196759,
+    "global_supervised_tokens": 36493
+  },
+  {
+    "step": 391,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207583,
+    "global_supervised_tokens": 38132
+  },
+  {
+    "step": 392,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212125,
+    "global_supervised_tokens": 38855
+  },
+  {
+    "step": 393,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224527,
+    "global_supervised_tokens": 41239
+  },
+  {
+    "step": 394,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206703,
+    "global_supervised_tokens": 37790
+  },
+  {
+    "step": 395,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 207019,
+    "global_supervised_tokens": 38214
+  },
+  {
+    "step": 396,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221589,
+    "global_supervised_tokens": 41083
+  },
+  {
+    "step": 397,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200146,
+    "global_supervised_tokens": 36953
+  },
+  {
+    "step": 398,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 241521,
+    "global_supervised_tokens": 44307
+  },
+  {
+    "step": 399,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 192136,
+    "global_supervised_tokens": 35093
+  },
+  {
+    "step": 400,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228785,
+    "global_supervised_tokens": 41829
+  },
+  {
+    "step": 401,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202398,
+    "global_supervised_tokens": 37551
+  },
+  {
+    "step": 402,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 200169,
+    "global_supervised_tokens": 36714
+  },
+  {
+    "step": 403,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191665,
+    "global_supervised_tokens": 34957
+  },
+  {
+    "step": 404,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227088,
+    "global_supervised_tokens": 41757
+  },
+  {
+    "step": 405,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 182289,
+    "global_supervised_tokens": 32976
+  },
+  {
+    "step": 406,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 206831,
+    "global_supervised_tokens": 38167
+  },
+  {
+    "step": 407,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209390,
+    "global_supervised_tokens": 38815
+  },
+  {
+    "step": 408,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 199631,
+    "global_supervised_tokens": 36652
+  },
+  {
+    "step": 409,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 189839,
+    "global_supervised_tokens": 35181
+  },
+  {
+    "step": 410,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 199494,
+    "global_supervised_tokens": 37021
+  },
+  {
+    "step": 411,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208734,
+    "global_supervised_tokens": 39064
+  },
+  {
+    "step": 412,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198063,
+    "global_supervised_tokens": 36776
+  },
+  {
+    "step": 413,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 209664,
+    "global_supervised_tokens": 38599
+  },
+  {
+    "step": 414,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 225604,
+    "global_supervised_tokens": 41487
+  },
+  {
+    "step": 415,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217399,
+    "global_supervised_tokens": 39828
+  },
+  {
+    "step": 416,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209846,
+    "global_supervised_tokens": 38420
+  },
+  {
+    "step": 417,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 224157,
+    "global_supervised_tokens": 41189
+  },
+  {
+    "step": 418,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204924,
+    "global_supervised_tokens": 37435
+  },
+  {
+    "step": 419,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 237948,
+    "global_supervised_tokens": 43892
+  },
+  {
+    "step": 420,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 195133,
+    "global_supervised_tokens": 36276
+  },
+  {
+    "step": 421,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197424,
+    "global_supervised_tokens": 36539
+  },
+  {
+    "step": 422,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202679,
+    "global_supervised_tokens": 36911
+  },
+  {
+    "step": 423,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 195012,
+    "global_supervised_tokens": 36061
+  },
+  {
+    "step": 424,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 197468,
+    "global_supervised_tokens": 36286
+  },
+  {
+    "step": 425,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204562,
+    "global_supervised_tokens": 37575
+  },
+  {
+    "step": 426,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223234,
+    "global_supervised_tokens": 41019
+  },
+  {
+    "step": 427,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 215044,
+    "global_supervised_tokens": 39979
+  },
+  {
+    "step": 428,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191975,
+    "global_supervised_tokens": 35593
+  },
+  {
+    "step": 429,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214664,
+    "global_supervised_tokens": 39236
+  },
+  {
+    "step": 430,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209852,
+    "global_supervised_tokens": 38572
+  },
+  {
+    "step": 431,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 196567,
+    "global_supervised_tokens": 36103
+  },
+  {
+    "step": 432,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212282,
+    "global_supervised_tokens": 39018
+  },
+  {
+    "step": 433,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223350,
+    "global_supervised_tokens": 41255
+  },
+  {
+    "step": 434,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 225302,
+    "global_supervised_tokens": 41195
+  },
+  {
+    "step": 435,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210986,
+    "global_supervised_tokens": 39250
+  },
+  {
+    "step": 436,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226128,
+    "global_supervised_tokens": 41326
+  },
+  {
+    "step": 437,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224023,
+    "global_supervised_tokens": 41465
+  },
+  {
+    "step": 438,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 201794,
+    "global_supervised_tokens": 37136
+  },
+  {
+    "step": 439,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222050,
+    "global_supervised_tokens": 41292
+  },
+  {
+    "step": 440,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220128,
+    "global_supervised_tokens": 40468
+  },
+  {
+    "step": 441,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198822,
+    "global_supervised_tokens": 36528
+  },
+  {
+    "step": 442,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 204159,
+    "global_supervised_tokens": 37294
+  },
+  {
+    "step": 443,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198255,
+    "global_supervised_tokens": 36937
+  },
+  {
+    "step": 444,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211962,
+    "global_supervised_tokens": 39239
+  },
+  {
+    "step": 445,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210819,
+    "global_supervised_tokens": 38942
+  },
+  {
+    "step": 446,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196897,
+    "global_supervised_tokens": 35894
+  },
+  {
+    "step": 447,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204666,
+    "global_supervised_tokens": 37555
+  },
+  {
+    "step": 448,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220167,
+    "global_supervised_tokens": 40696
+  },
+  {
+    "step": 449,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 199046,
+    "global_supervised_tokens": 36857
+  },
+  {
+    "step": 450,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 229141,
+    "global_supervised_tokens": 41840
+  },
+  {
+    "step": 451,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212608,
+    "global_supervised_tokens": 39149
+  },
+  {
+    "step": 452,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211441,
+    "global_supervised_tokens": 38772
+  },
+  {
+    "step": 453,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222567,
+    "global_supervised_tokens": 41104
+  },
+  {
+    "step": 454,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217776,
+    "global_supervised_tokens": 40145
+  },
+  {
+    "step": 455,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207188,
+    "global_supervised_tokens": 38219
+  },
+  {
+    "step": 456,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 190359,
+    "global_supervised_tokens": 34589
+  },
+  {
+    "step": 457,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223262,
+    "global_supervised_tokens": 41487
+  },
+  {
+    "step": 458,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219085,
+    "global_supervised_tokens": 40365
+  },
+  {
+    "step": 459,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 236455,
+    "global_supervised_tokens": 43080
+  },
+  {
+    "step": 460,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220863,
+    "global_supervised_tokens": 40790
+  },
+  {
+    "step": 461,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205058,
+    "global_supervised_tokens": 37719
+  },
+  {
+    "step": 462,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221753,
+    "global_supervised_tokens": 40127
+  },
+  {
+    "step": 463,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 195123,
+    "global_supervised_tokens": 36029
+  },
+  {
+    "step": 464,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209452,
+    "global_supervised_tokens": 38531
+  },
+  {
+    "step": 465,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202145,
+    "global_supervised_tokens": 36730
+  },
+  {
+    "step": 466,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200098,
+    "global_supervised_tokens": 37240
+  },
+  {
+    "step": 467,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 240793,
+    "global_supervised_tokens": 44380
+  },
+  {
+    "step": 468,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 199026,
+    "global_supervised_tokens": 36743
+  },
+  {
+    "step": 469,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216117,
+    "global_supervised_tokens": 39759
+  },
+  {
+    "step": 470,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 213050,
+    "global_supervised_tokens": 39321
+  },
+  {
+    "step": 471,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202506,
+    "global_supervised_tokens": 37076
+  },
+  {
+    "step": 472,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 194678,
+    "global_supervised_tokens": 35664
+  },
+  {
+    "step": 473,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192280,
+    "global_supervised_tokens": 35784
+  },
+  {
+    "step": 474,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 208569,
+    "global_supervised_tokens": 37948
+  },
+  {
+    "step": 475,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221274,
+    "global_supervised_tokens": 40612
+  },
+  {
+    "step": 476,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214708,
+    "global_supervised_tokens": 39381
+  },
+  {
+    "step": 477,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 190791,
+    "global_supervised_tokens": 35292
+  },
+  {
+    "step": 478,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201297,
+    "global_supervised_tokens": 36652
+  },
+  {
+    "step": 479,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 185302,
+    "global_supervised_tokens": 33668
+  },
+  {
+    "step": 480,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198396,
+    "global_supervised_tokens": 36736
+  },
+  {
+    "step": 481,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 208493,
+    "global_supervised_tokens": 38573
+  },
+  {
+    "step": 482,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 235651,
+    "global_supervised_tokens": 42997
+  },
+  {
+    "step": 483,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 225443,
+    "global_supervised_tokens": 41305
+  },
+  {
+    "step": 484,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 203544,
+    "global_supervised_tokens": 37357
+  },
+  {
+    "step": 485,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212898,
+    "global_supervised_tokens": 39250
+  },
+  {
+    "step": 486,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197799,
+    "global_supervised_tokens": 36291
+  },
+  {
+    "step": 487,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228987,
+    "global_supervised_tokens": 42608
+  },
+  {
+    "step": 488,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 227720,
+    "global_supervised_tokens": 41393
+  },
+  {
+    "step": 489,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219489,
+    "global_supervised_tokens": 40321
+  },
+  {
+    "step": 490,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 236486,
+    "global_supervised_tokens": 43617
+  },
+  {
+    "step": 491,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200793,
+    "global_supervised_tokens": 37005
+  },
+  {
+    "step": 492,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210461,
+    "global_supervised_tokens": 38898
+  },
+  {
+    "step": 493,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217175,
+    "global_supervised_tokens": 40042
+  },
+  {
+    "step": 494,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206683,
+    "global_supervised_tokens": 37797
+  },
+  {
+    "step": 495,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 227162,
+    "global_supervised_tokens": 41698
+  },
+  {
+    "step": 496,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192472,
+    "global_supervised_tokens": 35465
+  },
+  {
+    "step": 497,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213723,
+    "global_supervised_tokens": 40015
+  },
+  {
+    "step": 498,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207436,
+    "global_supervised_tokens": 38097
+  },
+  {
+    "step": 499,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 223984,
+    "global_supervised_tokens": 41543
+  },
+  {
+    "step": 500,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213025,
+    "global_supervised_tokens": 39569
+  },
+  {
+    "step": 501,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218566,
+    "global_supervised_tokens": 40479
+  },
+  {
+    "step": 502,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210047,
+    "global_supervised_tokens": 39108
+  },
+  {
+    "step": 503,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223979,
+    "global_supervised_tokens": 41231
+  },
+  {
+    "step": 504,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200149,
+    "global_supervised_tokens": 36620
+  },
+  {
+    "step": 505,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213538,
+    "global_supervised_tokens": 38832
+  },
+  {
+    "step": 506,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 199455,
+    "global_supervised_tokens": 36991
+  },
+  {
+    "step": 507,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206247,
+    "global_supervised_tokens": 38086
+  },
+  {
+    "step": 508,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 194538,
+    "global_supervised_tokens": 36301
+  },
+  {
+    "step": 509,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 200659,
+    "global_supervised_tokens": 37178
+  },
+  {
+    "step": 510,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221949,
+    "global_supervised_tokens": 40369
+  },
+  {
+    "step": 511,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228096,
+    "global_supervised_tokens": 41816
+  },
+  {
+    "step": 512,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 180650,
+    "global_supervised_tokens": 33236
+  },
+  {
+    "step": 513,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 216393,
+    "global_supervised_tokens": 39787
+  },
+  {
+    "step": 514,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200171,
+    "global_supervised_tokens": 36995
+  },
+  {
+    "step": 515,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219255,
+    "global_supervised_tokens": 40518
+  },
+  {
+    "step": 516,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197198,
+    "global_supervised_tokens": 36105
+  },
+  {
+    "step": 517,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 193331,
+    "global_supervised_tokens": 35673
+  },
+  {
+    "step": 518,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217222,
+    "global_supervised_tokens": 39513
+  },
+  {
+    "step": 519,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209941,
+    "global_supervised_tokens": 38433
+  },
+  {
+    "step": 520,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 213066,
+    "global_supervised_tokens": 39138
+  },
+  {
+    "step": 521,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214836,
+    "global_supervised_tokens": 39627
+  },
+  {
+    "step": 522,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196969,
+    "global_supervised_tokens": 35851
+  },
+  {
+    "step": 523,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220694,
+    "global_supervised_tokens": 40556
+  },
+  {
+    "step": 524,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217223,
+    "global_supervised_tokens": 40027
+  },
+  {
+    "step": 525,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204747,
+    "global_supervised_tokens": 37931
+  },
+  {
+    "step": 526,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197165,
+    "global_supervised_tokens": 36061
+  },
+  {
+    "step": 527,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212097,
+    "global_supervised_tokens": 39366
+  },
+  {
+    "step": 528,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211582,
+    "global_supervised_tokens": 38911
+  },
+  {
+    "step": 529,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201698,
+    "global_supervised_tokens": 37173
+  },
+  {
+    "step": 530,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219959,
+    "global_supervised_tokens": 40310
+  },
+  {
+    "step": 531,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210192,
+    "global_supervised_tokens": 38766
+  },
+  {
+    "step": 532,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203180,
+    "global_supervised_tokens": 37073
+  },
+  {
+    "step": 533,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223583,
+    "global_supervised_tokens": 41091
+  },
+  {
+    "step": 534,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 219316,
+    "global_supervised_tokens": 40049
+  },
+  {
+    "step": 535,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 189352,
+    "global_supervised_tokens": 34648
+  },
+  {
+    "step": 536,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207049,
+    "global_supervised_tokens": 37840
+  },
+  {
+    "step": 537,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202138,
+    "global_supervised_tokens": 37295
+  },
+  {
+    "step": 538,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 196726,
+    "global_supervised_tokens": 36190
+  },
+  {
+    "step": 539,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 194836,
+    "global_supervised_tokens": 35780
+  },
+  {
+    "step": 540,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207474,
+    "global_supervised_tokens": 38010
+  },
+  {
+    "step": 541,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221780,
+    "global_supervised_tokens": 40594
+  },
+  {
+    "step": 542,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 228832,
+    "global_supervised_tokens": 41800
+  },
+  {
+    "step": 543,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 234443,
+    "global_supervised_tokens": 43432
+  },
+  {
+    "step": 544,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197692,
+    "global_supervised_tokens": 36605
+  },
+  {
+    "step": 545,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 219217,
+    "global_supervised_tokens": 40149
+  },
+  {
+    "step": 546,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219802,
+    "global_supervised_tokens": 40871
+  },
+  {
+    "step": 547,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 194386,
+    "global_supervised_tokens": 35649
+  },
+  {
+    "step": 548,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 182933,
+    "global_supervised_tokens": 33861
+  },
+  {
+    "step": 549,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 189036,
+    "global_supervised_tokens": 35073
+  },
+  {
+    "step": 550,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 236617,
+    "global_supervised_tokens": 43999
+  },
+  {
+    "step": 551,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206240,
+    "global_supervised_tokens": 37936
+  },
+  {
+    "step": 552,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 206545,
+    "global_supervised_tokens": 38130
+  },
+  {
+    "step": 553,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220112,
+    "global_supervised_tokens": 40021
+  },
+  {
+    "step": 554,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190394,
+    "global_supervised_tokens": 34975
+  },
+  {
+    "step": 555,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219730,
+    "global_supervised_tokens": 40577
+  },
+  {
+    "step": 556,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 208069,
+    "global_supervised_tokens": 38419
+  },
+  {
+    "step": 557,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201263,
+    "global_supervised_tokens": 37072
+  },
+  {
+    "step": 558,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 188330,
+    "global_supervised_tokens": 34694
+  },
+  {
+    "step": 559,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 230176,
+    "global_supervised_tokens": 42669
+  },
+  {
+    "step": 560,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211280,
+    "global_supervised_tokens": 39087
+  },
+  {
+    "step": 561,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227032,
+    "global_supervised_tokens": 41765
+  },
+  {
+    "step": 562,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201476,
+    "global_supervised_tokens": 37089
+  },
+  {
+    "step": 563,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 203205,
+    "global_supervised_tokens": 37299
+  },
+  {
+    "step": 564,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217617,
+    "global_supervised_tokens": 40003
+  },
+  {
+    "step": 565,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213917,
+    "global_supervised_tokens": 39208
+  },
+  {
+    "step": 566,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202301,
+    "global_supervised_tokens": 37413
+  },
+  {
+    "step": 567,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 228426,
+    "global_supervised_tokens": 41599
+  },
+  {
+    "step": 568,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223069,
+    "global_supervised_tokens": 40888
+  },
+  {
+    "step": 569,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 184261,
+    "global_supervised_tokens": 34099
+  },
+  {
+    "step": 570,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 204747,
+    "global_supervised_tokens": 37303
+  },
+  {
+    "step": 571,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192662,
+    "global_supervised_tokens": 35637
+  },
+  {
+    "step": 572,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210206,
+    "global_supervised_tokens": 38751
+  },
+  {
+    "step": 573,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218351,
+    "global_supervised_tokens": 40561
+  },
+  {
+    "step": 574,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 220446,
+    "global_supervised_tokens": 40311
+  },
+  {
+    "step": 575,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214539,
+    "global_supervised_tokens": 39877
+  },
+  {
+    "step": 576,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210336,
+    "global_supervised_tokens": 38977
+  },
+  {
+    "step": 577,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 228985,
+    "global_supervised_tokens": 41840
+  },
+  {
+    "step": 578,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208422,
+    "global_supervised_tokens": 38248
+  },
+  {
+    "step": 579,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196997,
+    "global_supervised_tokens": 36188
+  },
+  {
+    "step": 580,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207994,
+    "global_supervised_tokens": 38657
+  },
+  {
+    "step": 581,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 205924,
+    "global_supervised_tokens": 37818
+  },
+  {
+    "step": 582,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218938,
+    "global_supervised_tokens": 40207
+  },
+  {
+    "step": 583,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220564,
+    "global_supervised_tokens": 40137
+  },
+  {
+    "step": 584,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211399,
+    "global_supervised_tokens": 39176
+  },
+  {
+    "step": 585,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215244,
+    "global_supervised_tokens": 39677
+  },
+  {
+    "step": 586,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208863,
+    "global_supervised_tokens": 38258
+  },
+  {
+    "step": 587,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217326,
+    "global_supervised_tokens": 39621
+  },
+  {
+    "step": 588,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 225584,
+    "global_supervised_tokens": 41995
+  },
+  {
+    "step": 589,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211989,
+    "global_supervised_tokens": 38853
+  },
+  {
+    "step": 590,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200800,
+    "global_supervised_tokens": 36481
+  },
+  {
+    "step": 591,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196559,
+    "global_supervised_tokens": 36408
+  },
+  {
+    "step": 592,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 215958,
+    "global_supervised_tokens": 39857
+  },
+  {
+    "step": 593,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206094,
+    "global_supervised_tokens": 37728
+  },
+  {
+    "step": 594,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192417,
+    "global_supervised_tokens": 35685
+  },
+  {
+    "step": 595,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 203512,
+    "global_supervised_tokens": 37646
+  },
+  {
+    "step": 596,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228716,
+    "global_supervised_tokens": 41741
+  },
+  {
+    "step": 597,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200176,
+    "global_supervised_tokens": 36983
+  },
+  {
+    "step": 598,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205119,
+    "global_supervised_tokens": 37606
+  },
+  {
+    "step": 599,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 230222,
+    "global_supervised_tokens": 41933
+  },
+  {
+    "step": 600,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223989,
+    "global_supervised_tokens": 41128
+  },
+  {
+    "step": 601,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208255,
+    "global_supervised_tokens": 38099
+  },
+  {
+    "step": 602,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212529,
+    "global_supervised_tokens": 38974
+  },
+  {
+    "step": 603,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 232823,
+    "global_supervised_tokens": 43039
+  },
+  {
+    "step": 604,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 233382,
+    "global_supervised_tokens": 43130
+  },
+  {
+    "step": 605,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 229226,
+    "global_supervised_tokens": 42519
+  },
+  {
+    "step": 606,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 218617,
+    "global_supervised_tokens": 39875
+  },
+  {
+    "step": 607,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211403,
+    "global_supervised_tokens": 38821
+  },
+  {
+    "step": 608,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 233040,
+    "global_supervised_tokens": 42617
+  },
+  {
+    "step": 609,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 191928,
+    "global_supervised_tokens": 35124
+  },
+  {
+    "step": 610,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227599,
+    "global_supervised_tokens": 42126
+  },
+  {
+    "step": 611,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226042,
+    "global_supervised_tokens": 41467
+  },
+  {
+    "step": 612,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196121,
+    "global_supervised_tokens": 35881
+  },
+  {
+    "step": 613,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 207410,
+    "global_supervised_tokens": 37863
+  },
+  {
+    "step": 614,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218120,
+    "global_supervised_tokens": 39936
+  },
+  {
+    "step": 615,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215748,
+    "global_supervised_tokens": 39567
+  },
+  {
+    "step": 616,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215695,
+    "global_supervised_tokens": 39466
+  },
+  {
+    "step": 617,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 189129,
+    "global_supervised_tokens": 34511
+  },
+  {
+    "step": 618,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213489,
+    "global_supervised_tokens": 39614
+  },
+  {
+    "step": 619,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192944,
+    "global_supervised_tokens": 35323
+  },
+  {
+    "step": 620,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 184331,
+    "global_supervised_tokens": 33803
+  },
+  {
+    "step": 621,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208986,
+    "global_supervised_tokens": 38877
+  },
+  {
+    "step": 622,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203981,
+    "global_supervised_tokens": 37731
+  },
+  {
+    "step": 623,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 185693,
+    "global_supervised_tokens": 33828
+  },
+  {
+    "step": 624,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 222813,
+    "global_supervised_tokens": 41057
+  },
+  {
+    "step": 625,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208410,
+    "global_supervised_tokens": 38491
+  },
+  {
+    "step": 626,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228213,
+    "global_supervised_tokens": 41721
+  },
+  {
+    "step": 627,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 216191,
+    "global_supervised_tokens": 39779
+  },
+  {
+    "step": 628,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200160,
+    "global_supervised_tokens": 37191
+  },
+  {
+    "step": 629,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203497,
+    "global_supervised_tokens": 37802
+  },
+  {
+    "step": 630,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215269,
+    "global_supervised_tokens": 39668
+  },
+  {
+    "step": 631,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 214152,
+    "global_supervised_tokens": 39319
+  },
+  {
+    "step": 632,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217615,
+    "global_supervised_tokens": 40068
+  },
+  {
+    "step": 633,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 206688,
+    "global_supervised_tokens": 37933
+  },
+  {
+    "step": 634,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 208224,
+    "global_supervised_tokens": 38454
+  },
+  {
+    "step": 635,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218817,
+    "global_supervised_tokens": 40606
+  },
+  {
+    "step": 636,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 196634,
+    "global_supervised_tokens": 35711
+  },
+  {
+    "step": 637,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198779,
+    "global_supervised_tokens": 36561
+  },
+  {
+    "step": 638,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211443,
+    "global_supervised_tokens": 39099
+  },
+  {
+    "step": 639,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 199835,
+    "global_supervised_tokens": 37078
+  },
+  {
+    "step": 640,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197206,
+    "global_supervised_tokens": 36422
+  },
+  {
+    "step": 641,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220750,
+    "global_supervised_tokens": 40734
+  },
+  {
+    "step": 642,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 192865,
+    "global_supervised_tokens": 35675
+  },
+  {
+    "step": 643,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203760,
+    "global_supervised_tokens": 37437
+  },
+  {
+    "step": 644,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215897,
+    "global_supervised_tokens": 39732
+  },
+  {
+    "step": 645,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 209423,
+    "global_supervised_tokens": 38230
+  },
+  {
+    "step": 646,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203307,
+    "global_supervised_tokens": 37313
+  },
+  {
+    "step": 647,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216978,
+    "global_supervised_tokens": 39605
+  },
+  {
+    "step": 648,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224236,
+    "global_supervised_tokens": 41381
+  },
+  {
+    "step": 649,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 197876,
+    "global_supervised_tokens": 36877
+  },
+  {
+    "step": 650,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217027,
+    "global_supervised_tokens": 40617
+  },
+  {
+    "step": 651,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197129,
+    "global_supervised_tokens": 36518
+  },
+  {
+    "step": 652,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217515,
+    "global_supervised_tokens": 39619
+  },
+  {
+    "step": 653,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227815,
+    "global_supervised_tokens": 42002
+  },
+  {
+    "step": 654,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 229517,
+    "global_supervised_tokens": 42531
+  },
+  {
+    "step": 655,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 181909,
+    "global_supervised_tokens": 33599
+  },
+  {
+    "step": 656,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212248,
+    "global_supervised_tokens": 39365
+  },
+  {
+    "step": 657,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228369,
+    "global_supervised_tokens": 42219
+  },
+  {
+    "step": 658,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212949,
+    "global_supervised_tokens": 39203
+  },
+  {
+    "step": 659,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 229562,
+    "global_supervised_tokens": 42569
+  },
+  {
+    "step": 660,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 193903,
+    "global_supervised_tokens": 35799
+  },
+  {
+    "step": 661,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214442,
+    "global_supervised_tokens": 39026
+  },
+  {
+    "step": 662,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228706,
+    "global_supervised_tokens": 41770
+  },
+  {
+    "step": 663,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 186616,
+    "global_supervised_tokens": 33987
+  },
+  {
+    "step": 664,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222805,
+    "global_supervised_tokens": 41008
+  },
+  {
+    "step": 665,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 228351,
+    "global_supervised_tokens": 41785
+  },
+  {
+    "step": 666,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214667,
+    "global_supervised_tokens": 39946
+  },
+  {
+    "step": 667,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 213401,
+    "global_supervised_tokens": 39298
+  },
+  {
+    "step": 668,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217092,
+    "global_supervised_tokens": 39870
+  },
+  {
+    "step": 669,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205933,
+    "global_supervised_tokens": 37541
+  },
+  {
+    "step": 670,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 204030,
+    "global_supervised_tokens": 37491
+  },
+  {
+    "step": 671,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209115,
+    "global_supervised_tokens": 38199
+  },
+  {
+    "step": 672,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204824,
+    "global_supervised_tokens": 37937
+  },
+  {
+    "step": 673,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201114,
+    "global_supervised_tokens": 37022
+  },
+  {
+    "step": 674,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 223383,
+    "global_supervised_tokens": 41158
+  },
+  {
+    "step": 675,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198807,
+    "global_supervised_tokens": 36658
+  },
+  {
+    "step": 676,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 197982,
+    "global_supervised_tokens": 36673
+  },
+  {
+    "step": 677,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212406,
+    "global_supervised_tokens": 39348
+  },
+  {
+    "step": 678,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223974,
+    "global_supervised_tokens": 41359
+  },
+  {
+    "step": 679,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 199309,
+    "global_supervised_tokens": 36649
+  },
+  {
+    "step": 680,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217356,
+    "global_supervised_tokens": 39692
+  },
+  {
+    "step": 681,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212021,
+    "global_supervised_tokens": 39176
+  },
+  {
+    "step": 682,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 218085,
+    "global_supervised_tokens": 40623
+  },
+  {
+    "step": 683,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 202620,
+    "global_supervised_tokens": 36994
+  },
+  {
+    "step": 684,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 206485,
+    "global_supervised_tokens": 37988
+  },
+  {
+    "step": 685,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205908,
+    "global_supervised_tokens": 37746
+  },
+  {
+    "step": 686,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223331,
+    "global_supervised_tokens": 41136
+  },
+  {
+    "step": 687,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 226128,
+    "global_supervised_tokens": 41404
+  },
+  {
+    "step": 688,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 216068,
+    "global_supervised_tokens": 39528
+  },
+  {
+    "step": 689,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200301,
+    "global_supervised_tokens": 37081
+  },
+  {
+    "step": 690,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213916,
+    "global_supervised_tokens": 39307
+  },
+  {
+    "step": 691,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217946,
+    "global_supervised_tokens": 40217
+  },
+  {
+    "step": 692,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 233518,
+    "global_supervised_tokens": 43401
+  },
+  {
+    "step": 693,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201385,
+    "global_supervised_tokens": 36918
+  },
+  {
+    "step": 694,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 187255,
+    "global_supervised_tokens": 34481
+  },
+  {
+    "step": 695,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 205557,
+    "global_supervised_tokens": 37594
+  },
+  {
+    "step": 696,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208169,
+    "global_supervised_tokens": 38616
+  },
+  {
+    "step": 697,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191126,
+    "global_supervised_tokens": 35229
+  },
+  {
+    "step": 698,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 189116,
+    "global_supervised_tokens": 34387
+  },
+  {
+    "step": 699,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 193846,
+    "global_supervised_tokens": 36172
+  },
+  {
+    "step": 700,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212942,
+    "global_supervised_tokens": 39468
+  },
+  {
+    "step": 701,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204997,
+    "global_supervised_tokens": 37578
+  },
+  {
+    "step": 702,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 209703,
+    "global_supervised_tokens": 39029
+  },
+  {
+    "step": 703,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 204984,
+    "global_supervised_tokens": 38057
+  },
+  {
+    "step": 704,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 175321,
+    "global_supervised_tokens": 32464
+  },
+  {
+    "step": 705,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209053,
+    "global_supervised_tokens": 38157
+  },
+  {
+    "step": 706,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210040,
+    "global_supervised_tokens": 38254
+  },
+  {
+    "step": 707,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210415,
+    "global_supervised_tokens": 38710
+  },
+  {
+    "step": 708,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203652,
+    "global_supervised_tokens": 37340
+  },
+  {
+    "step": 709,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 219587,
+    "global_supervised_tokens": 40319
+  },
+  {
+    "step": 710,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 223978,
+    "global_supervised_tokens": 41504
+  },
+  {
+    "step": 711,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 230277,
+    "global_supervised_tokens": 42461
+  },
+  {
+    "step": 712,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 219572,
+    "global_supervised_tokens": 39985
+  },
+  {
+    "step": 713,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 216782,
+    "global_supervised_tokens": 39531
+  },
+  {
+    "step": 714,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216907,
+    "global_supervised_tokens": 39867
+  },
+  {
+    "step": 715,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 193528,
+    "global_supervised_tokens": 35669
+  },
+  {
+    "step": 716,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211245,
+    "global_supervised_tokens": 38650
+  },
+  {
+    "step": 717,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211692,
+    "global_supervised_tokens": 38348
+  },
+  {
+    "step": 718,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210676,
+    "global_supervised_tokens": 38893
+  },
+  {
+    "step": 719,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 176612,
+    "global_supervised_tokens": 32976
+  },
+  {
+    "step": 720,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211029,
+    "global_supervised_tokens": 39020
+  },
+  {
+    "step": 721,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 201442,
+    "global_supervised_tokens": 37097
+  },
+  {
+    "step": 722,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 233747,
+    "global_supervised_tokens": 43087
+  },
+  {
+    "step": 723,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200398,
+    "global_supervised_tokens": 36928
+  },
+  {
+    "step": 724,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 240978,
+    "global_supervised_tokens": 44090
+  },
+  {
+    "step": 725,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210755,
+    "global_supervised_tokens": 38640
+  },
+  {
+    "step": 726,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207264,
+    "global_supervised_tokens": 37886
+  },
+  {
+    "step": 727,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 213001,
+    "global_supervised_tokens": 39371
+  },
+  {
+    "step": 728,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 182987,
+    "global_supervised_tokens": 33396
+  },
+  {
+    "step": 729,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217084,
+    "global_supervised_tokens": 40019
+  },
+  {
+    "step": 730,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207053,
+    "global_supervised_tokens": 38252
+  },
+  {
+    "step": 731,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 205979,
+    "global_supervised_tokens": 37895
+  },
+  {
+    "step": 732,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203119,
+    "global_supervised_tokens": 37367
+  },
+  {
+    "step": 733,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222832,
+    "global_supervised_tokens": 40840
+  },
+  {
+    "step": 734,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 223035,
+    "global_supervised_tokens": 41213
+  },
+  {
+    "step": 735,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 191112,
+    "global_supervised_tokens": 34992
+  },
+  {
+    "step": 736,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214420,
+    "global_supervised_tokens": 39641
+  },
+  {
+    "step": 737,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 203528,
+    "global_supervised_tokens": 37517
+  },
+  {
+    "step": 738,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 206836,
+    "global_supervised_tokens": 38386
+  },
+  {
+    "step": 739,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 237579,
+    "global_supervised_tokens": 43813
+  },
+  {
+    "step": 740,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 195120,
+    "global_supervised_tokens": 35975
+  },
+  {
+    "step": 741,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221497,
+    "global_supervised_tokens": 40904
+  },
+  {
+    "step": 742,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 212991,
+    "global_supervised_tokens": 39453
+  },
+  {
+    "step": 743,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192434,
+    "global_supervised_tokens": 35374
+  },
+  {
+    "step": 744,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 198613,
+    "global_supervised_tokens": 36659
+  },
+  {
+    "step": 745,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217897,
+    "global_supervised_tokens": 39925
+  },
+  {
+    "step": 746,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 187830,
+    "global_supervised_tokens": 35005
+  },
+  {
+    "step": 747,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200940,
+    "global_supervised_tokens": 37297
+  },
+  {
+    "step": 748,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210695,
+    "global_supervised_tokens": 38558
+  },
+  {
+    "step": 749,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 211154,
+    "global_supervised_tokens": 38955
+  },
+  {
+    "step": 750,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215931,
+    "global_supervised_tokens": 39700
+  },
+  {
+    "step": 751,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215810,
+    "global_supervised_tokens": 39860
+  },
+  {
+    "step": 752,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 201064,
+    "global_supervised_tokens": 36847
+  },
+  {
+    "step": 753,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 214348,
+    "global_supervised_tokens": 39183
+  },
+  {
+    "step": 754,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 225042,
+    "global_supervised_tokens": 41659
+  },
+  {
+    "step": 755,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220901,
+    "global_supervised_tokens": 41056
+  },
+  {
+    "step": 756,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 223409,
+    "global_supervised_tokens": 40826
+  },
+  {
+    "step": 757,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208181,
+    "global_supervised_tokens": 38439
+  },
+  {
+    "step": 758,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217574,
+    "global_supervised_tokens": 40501
+  },
+  {
+    "step": 759,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217727,
+    "global_supervised_tokens": 39974
+  },
+  {
+    "step": 760,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 200988,
+    "global_supervised_tokens": 37255
+  },
+  {
+    "step": 761,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190331,
+    "global_supervised_tokens": 35064
+  },
+  {
+    "step": 762,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 221648,
+    "global_supervised_tokens": 40895
+  },
+  {
+    "step": 763,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210342,
+    "global_supervised_tokens": 38840
+  },
+  {
+    "step": 764,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216643,
+    "global_supervised_tokens": 39890
+  },
+  {
+    "step": 765,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215977,
+    "global_supervised_tokens": 39661
+  },
+  {
+    "step": 766,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212771,
+    "global_supervised_tokens": 38938
+  },
+  {
+    "step": 767,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 199962,
+    "global_supervised_tokens": 36667
+  },
+  {
+    "step": 768,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 205047,
+    "global_supervised_tokens": 38055
+  },
+  {
+    "step": 769,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210716,
+    "global_supervised_tokens": 38787
+  },
+  {
+    "step": 770,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 210707,
+    "global_supervised_tokens": 38418
+  },
+  {
+    "step": 771,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 220266,
+    "global_supervised_tokens": 40230
+  },
+  {
+    "step": 772,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227792,
+    "global_supervised_tokens": 42181
+  },
+  {
+    "step": 773,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216404,
+    "global_supervised_tokens": 39330
+  },
+  {
+    "step": 774,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 207359,
+    "global_supervised_tokens": 38285
+  },
+  {
+    "step": 775,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 194928,
+    "global_supervised_tokens": 35511
+  },
+  {
+    "step": 776,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 215887,
+    "global_supervised_tokens": 39450
+  },
+  {
+    "step": 777,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 226153,
+    "global_supervised_tokens": 41379
+  },
+  {
+    "step": 778,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 210339,
+    "global_supervised_tokens": 38771
+  },
+  {
+    "step": 779,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 192415,
+    "global_supervised_tokens": 35465
+  },
+  {
+    "step": 780,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 211826,
+    "global_supervised_tokens": 38637
+  },
+  {
+    "step": 781,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 217882,
+    "global_supervised_tokens": 39916
+  },
+  {
+    "step": 782,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 224263,
+    "global_supervised_tokens": 41916
+  },
+  {
+    "step": 783,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 213552,
+    "global_supervised_tokens": 39365
+  },
+  {
+    "step": 784,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 229384,
+    "global_supervised_tokens": 42197
+  },
+  {
+    "step": 785,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209770,
+    "global_supervised_tokens": 38714
+  },
+  {
+    "step": 786,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 189688,
+    "global_supervised_tokens": 35111
+  },
+  {
+    "step": 787,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 207884,
+    "global_supervised_tokens": 38526
+  },
+  {
+    "step": 788,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 197329,
+    "global_supervised_tokens": 36064
+  },
+  {
+    "step": 789,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 217708,
+    "global_supervised_tokens": 40217
+  },
+  {
+    "step": 790,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 232627,
+    "global_supervised_tokens": 42882
+  },
+  {
+    "step": 791,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 209691,
+    "global_supervised_tokens": 38454
+  },
+  {
+    "step": 792,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 199928,
+    "global_supervised_tokens": 36647
+  },
+  {
+    "step": 793,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 208976,
+    "global_supervised_tokens": 38134
+  },
+  {
+    "step": 794,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 212013,
+    "global_supervised_tokens": 38989
+  },
+  {
+    "step": 795,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 235416,
+    "global_supervised_tokens": 43077
+  },
+  {
+    "step": 796,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 227863,
+    "global_supervised_tokens": 41500
+  },
+  {
+    "step": 797,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 216768,
+    "global_supervised_tokens": 39809
+  },
+  {
+    "step": 798,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 190633,
+    "global_supervised_tokens": 35185
+  },
+  {
+    "step": 799,
+    "nominal_episodes": 10,
+    "tolerance_episodes": 6,
+    "global_true_tokens": 198465,
+    "global_supervised_tokens": 36909
+  },
+  {
+    "step": 800,
+    "nominal_episodes": 11,
+    "tolerance_episodes": 5,
+    "global_true_tokens": 222186,
+    "global_supervised_tokens": 40792
+  }
+]

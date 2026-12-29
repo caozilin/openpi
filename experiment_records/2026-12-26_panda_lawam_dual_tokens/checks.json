@@ -1,0 +1,14 @@
+{
+  "seed": 11,
+  "max_abs_action_vs_original": 9.313225746154785e-10,
+  "max_abs_action_when_t_noise_changed": 0.0,
+  "max_abs_t_change_rad": 0.5235987901687622,
+  "python": "3.11.14",
+  "torch": "2.7.1+cu126",
+  "diffusers": "0.33.1",
+  "cuda_available": false,
+  "scope": "tiny original LaWAM AlternateVLDiT with simulated visual encoding, random untrained weights",
+  "hidden_dim": 32,
+  "layers": 4,
+  "euler_steps": 4
+}

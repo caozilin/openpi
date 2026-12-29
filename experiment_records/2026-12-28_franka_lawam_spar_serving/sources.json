@@ -1,0 +1,96 @@
+{
+  "test_dual_ttc_across_websocket0": {
+    "counts": {
+      "observation": 2,
+      "response": 2,
+      "server_metadata": 1,
+      "submit_attempt": 8,
+      "submitted": 8
+    },
+    "path": "/media/czl/sata/franka_my_code/openpi/analysis/2026-12-28_franka_lawam_spar_serving/raw-mixed/wire_full_2/test_dual_ttc_across_websocket0/teleop/epo_1",
+    "sha256": {
+      "events.jsonl": "0c89e6b8666634edaf0eac4f1c49dbcff02e63209da12ad02009f8f50ddde9e9",
+      "metadata.json": "bb4e7565ab060e5c50a37f59effd1d194d3db108e39bc68e4f3286fdae413def",
+      "rounds/000001/observation.json": "39afb3a498e3af939325fb9708768ee73fb17213124c6de55e97168e6cab838f",
+      "rounds/000001/observation.npz": "c318bc36834e7c5b99bb977465d36ae6ef7ae67da122c3743dffc9bba72292b7",
+      "rounds/000001/response.json": "365b70e82f6b1bf19373dea0d01e9b07e9e70ae8a616e86633458d8ba481f7ee",
+      "rounds/000002/observation.json": "ae2030dd0a86230c2fa025bdbea19e4a29b5836d694bd39ae9e42629f711aa8d",
+      "rounds/000002/observation.npz": "c318bc36834e7c5b99bb977465d36ae6ef7ae67da122c3743dffc9bba72292b7",
+      "rounds/000002/response.json": "74c4bf5f8c6bf2d0035b1fbe5995056b407e59808431cf3d69170c92aa297b8a",
+      "summary.json": "bb4e7565ab060e5c50a37f59effd1d194d3db108e39bc68e4f3286fdae413def",
+      "telemetry.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "status": "paused"
+  },
+  "test_lawam_physical_chunk0": {
+    "counts": {
+      "observation": 1,
+      "response": 1,
+      "server_metadata": 1,
+      "submit_attempt": 1,
+      "submitted": 1
+    },
+    "path": "/media/czl/sata/franka_my_code/openpi/analysis/2026-12-28_franka_lawam_spar_serving/raw-mixed/wire_full_2/test_lawam_physical_chunk0/teleop/epo_1",
+    "sha256": {
+      "events.jsonl": "48c86dfece6e6c8095c93dea1e4b449cce6ba63c2a5ce382260abb792a697037",
+      "metadata.json": "f8522a0a3791f5391068ce0ddd8772408a50a4133545745b5bad8b5b085aacd8",
+      "rounds/000001/observation.json": "cfb56fe6d176d055355a4ebed4c773b418a88d33201a474c476c81d75011d9d6",
+      "rounds/000001/observation.npz": "c318bc36834e7c5b99bb977465d36ae6ef7ae67da122c3743dffc9bba72292b7",
+      "rounds/000001/response.json": "8cb2e5065ad0b5b0e1a61e727ce67d9740524e7e7c0fec575b3174365e7ceb32",
+      "summary.json": "f8522a0a3791f5391068ce0ddd8772408a50a4133545745b5bad8b5b085aacd8",
+      "telemetry.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "status": "paused"
+  },
+  "test_live_sparse_client_waits_0": {
+    "counts": {
+      "arrival_check": 4,
+      "observation": 2,
+      "response": 2,
+      "server_metadata": 1,
+      "skipped_infeasible": 1,
+      "submit_attempt": 7,
+      "submitted": 6,
+      "waypoint_tick": 6
+    },
+    "path": "/media/czl/sata/franka_my_code/openpi/analysis/2026-12-28_franka_lawam_spar_serving/raw-mixed/wire_full_2/test_live_sparse_client_waits_0/teleop/epo_1",
+    "sha256": {
+      "events.jsonl": "170c0b22e97e260bdd0ca3809b2e84d63ea773bae9587d58e9853993f7f3b352",
+      "metadata.json": "b06b603a705829434138b327228d2ca7524cdc20789fd3276d1605a9dc82452c",
+      "rounds/000001/observation.json": "27a5f5c7db564a0f03bd47bfc44d66247bd9f674dd90321f04bd4726a67e1709",
+      "rounds/000001/observation.npz": "b886cbc492f7d3d412ac33ff402f87d5c6d0e7554463842db359d77f9d8c750f",
+      "rounds/000001/response.json": "b65393f141da043237e67915bfdcc4e60e9dedd54c7bf9dfb7c20573368d9555",
+      "rounds/000002/observation.json": "7b06ed05f5dd103ba8b25f6cec8d846ff2b05d480e3568039dde2bb88a96d9ac",
+      "rounds/000002/observation.npz": "b886cbc492f7d3d412ac33ff402f87d5c6d0e7554463842db359d77f9d8c750f",
+      "rounds/000002/response.json": "33f39e7f6ad31f50ed42f3b0eaed4a76f9f0055b14462eb311f687ec7d943a48",
+      "summary.json": "b06b603a705829434138b327228d2ca7524cdc20789fd3276d1605a9dc82452c",
+      "telemetry.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "status": "error"
+  },
+  "test_sparse_ipopt_closed_loop0": {
+    "counts": {
+      "arrival_check": 4,
+      "observation": 2,
+      "response": 2,
+      "server_metadata": 1,
+      "submit_attempt": 3,
+      "submitted": 3,
+      "waypoint_tick": 3
+    },
+    "path": "/media/czl/sata/franka_my_code/openpi/analysis/2026-12-28_franka_lawam_spar_serving/raw-mixed/wire_full_2/test_sparse_ipopt_closed_loop0/teleop/epo_1",
+    "sha256": {
+      "events.jsonl": "ebe64f10094534e4ec74ba9c31b38f15524a83e78bf5781b954c518740948739",
+      "metadata.json": "fbfbe22cc3840853e34b6a1252a8b492e1b559d2c1344e24fb43f483447e14a0",
+      "rounds/000001/observation.json": "0ef76d4cc061f1d5b4a27449be6a48c084a65947c1115f5b9457ca8a848f77bf",
+      "rounds/000001/observation.npz": "4d2ce872c4b355b275fdd5719584eb8dc8dca8fc8705195ad6b00d8b2220fa68",
+      "rounds/000001/response.json": "afcb0aee4fd7d55ebab1714da25b3a25899820783252a6fc666e70e4e05f6c98",
+      "rounds/000002/observation.json": "26ba28471be37cf1a45b6df65a2c39d73ebc3a0ff285a80e6e2f8bf2ebfbdaae",
+      "rounds/000002/observation.npz": "4d2ce872c4b355b275fdd5719584eb8dc8dca8fc8705195ad6b00d8b2220fa68",
+      "rounds/000002/response.json": "171fd92d48ef10d0d7fccb94e934e98d81422fc9d1d3d8988a3e7442f3a6e629",
+      "summary.json": "fbfbe22cc3840853e34b6a1252a8b492e1b559d2c1344e24fb43f483447e14a0",
+      "telemetry.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "status": "paused"
+  }
+}

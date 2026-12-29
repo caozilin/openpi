@@ -1,0 +1,14 @@
+{
+  "source": "/media/czl/sata/franka_my_code/franka_mujoco/datasets/panda_16x50_mix20_phase_end_fps_20261221",
+  "original_targets_sha256": "e7e096572e92d6dc2e3e67882e3178fd6dd9d4a9057b76fd58b07fe0b8b01938",
+  "labels_800": {
+    "verified": 766,
+    "reference": 34
+  },
+  "paired_verified": 160,
+  "files": 962,
+  "manifest_sha256": "50fd324e56c294b7b92326d2035da3cbc600b5063d9e9b8c79be48ef89ffb1e7",
+  "archive_sha256": "51c4c88b4b38412a8c18761759d6c46ea4eb62d73c419dd75bec5f072495da73",
+  "targets_sha256": "cd6729d975e6663faeff65450a21f0840c5e0f4884f13958a762b38ac353bc01",
+  "splits_sha256": "eb6ef5de5938e9d4578a9f725ecc8ae9d674ba9d2f2af78f92bc4105ca34f89f"
+}

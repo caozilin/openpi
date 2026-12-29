@@ -1,0 +1,4602 @@
+[
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 11,
+    "episode": 11,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "9fcf3c4d515e251a6db8e190bbcb51d1cbaea1ffdc05c99b69cab1f25d9f40bc",
+    "reset_rgb_sha256": [
+      "ade6023d1bb3fe919303f0665e9dfeb01defff19d796e178a2c22a5f4099111a",
+      "bb1b7f58c1534f0f66a397e7d888f22d0661e6a11edec106934c8cb0297ec9eb"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 2,
+    "episode": 2,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "a4c67317fe7d785b3a60a49d7089b60a50155e994096837afa3e49fd6ec7a4c8",
+    "reset_rgb_sha256": [
+      "fc16233786160ed7ba391fafabc660b362fceba65e4de8fe5175c43b102e8457",
+      "cce5793c8791c8abac8fd2dfe7f4a218c25b6fef692319a7c1d8d4e55675edfd"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 22,
+    "episode": 22,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "551bf5417b73bfd70e84bd1db315c0e3cdfac707c25d2b83470ac2ef233eca7a",
+    "reset_rgb_sha256": [
+      "d08cd118dd5378cb11d33230e59a9d3d13402585de32d0b291558432a09d7382",
+      "ae55f084730dabf51ab261e1a886ade31ec30b21d4b3c7e2e8256314af9b14ff"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 20,
+    "episode": 20,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "40d42b1e5ecb1f2d247852369e6ecc0ad6d437f9a309706c3d3676175d0c42de",
+    "reset_rgb_sha256": [
+      "2e88e37530586aa3f0708ad115d4f6eb56ef7781f1df0b73d31b64c17991c796",
+      "e98fd67cd5494ecc8fe5b24df1c6a0afb94a87665941940dfab1c47ba933f5fc"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 19,
+    "episode": 19,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "fdf0586c0437d990950eeea07f897e0e5b20312241ec1a792d630bcb08875bc7",
+    "reset_rgb_sha256": [
+      "79c7db8bfdd328fd07e4cb6b56fac8003ab368a3605d0b2b3647ab76eb20e361",
+      "519cc2c04b4eff35d41b5cd71197db3a4be909123f4f05705302161a82cb4168"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 12,
+    "episode": 12,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "c1fe54b8bbc94eb68dca6bde2b61325c2384c1c27029241319b425d3473a44b3",
+    "reset_rgb_sha256": [
+      "54edf3c791215c4e3f23efd036a530b9489179fdb58d963c30996f5b8e9fe26b",
+      "e53d65b011a1bd6f544fcd77ee629540b737ee3252ee26a6cf4c54359b20ec7a"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 10,
+    "episode": 10,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "a0a423a1ac287dbd03f0571a81780567ba1d42bac87b5312a4a7a607b4b50837",
+    "reset_rgb_sha256": [
+      "8406cbdde284c1f2865f8dc017c0ef3b1f1faab4bf5af374f937da3db2883c6c",
+      "1f81bff779f0656c1675cfba51e473877083e692b00fb8d9782d564fe1c0125d"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 9,
+    "episode": 9,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "4976bbe637299467bee5547bf55d257afbebaaa4c5ddd76ce51445caed84a5d1",
+    "reset_rgb_sha256": [
+      "0c201fa1d8d7d16054e82f98522c9ca81119e0cf35b2bd4e8514b2a2d4c3ee06",
+      "abb27206924204ad918cc32a71a0f987587a2a5bf5a9024db3eb58b484916fdf"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 34,
+    "episode": 34,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "c8e614fbccc4cc94e06f637bd7b6219fa575ae93be02226860f338b7dc1cb25e",
+    "reset_rgb_sha256": [
+      "cd65b4ff1701d920c8eb62099d3db709809369387160a979900f7193958919e1",
+      "3d8837a02505b35a89f1f5cf262ea9aac12e830e1fe35b37449df22a1f999741"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 48,
+    "episode": 48,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "56f1cc5ac55431bb7509830a4ed8b87a4bb178fc5b4dbf7f3c85d8a22432a1dc",
+    "reset_rgb_sha256": [
+      "d64f2f0589938f3b09c439c9a560506a42c04272a63ed6e8275cd2babc840161",
+      "d0ff99c4578d0691627e021db5230c94de71f3f937b925a8ca72413d58733885"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 18,
+    "episode": 268,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "c8a5ec10f91e455382a2902ad167a1875419fdcd7e8a4991bbf558e311701827",
+    "reset_rgb_sha256": [
+      "9fabc845a1a5d1f575178fd974cc8e8e5e53cd2ff974996e4ab5d0a45f03d10e",
+      "8786db111a1cef48a98bdfce99e8182bebd7d16d79842c7cc50d8824856ac373"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 25,
+    "episode": 275,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "6e3bd07cb964cb7a6fdc3fae2a7f4e53fb071429df72b896f40d61d4ea438804",
+    "reset_rgb_sha256": [
+      "820d7ba1e807e3ea462cb5a22e1ea6a9d93fec962beb45e9a218a007142197db",
+      "8b70e77599bc5139c8bec2a795a92c345de2ed35d5a38604decfb97effe3d0fd"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 8,
+    "episode": 258,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "4a6ba87609f3092ded027948145700d5c43a293b05ad01d62d4e17404d9a2fbd",
+    "reset_rgb_sha256": [
+      "62d8775d9aac6789093f5995d19850cb1770cb250a166ec6ad8e23a626d5b912",
+      "6e8672045a77c8286e65fd0a5094990590dff62eaf785e2d4c7f9348b81522f1"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 49,
+    "episode": 299,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "0142772a7e4f4d919e7943b0651e9716c707fe6e052687ac29202cb456a3bc26",
+    "reset_rgb_sha256": [
+      "c10b3d5528260cf9b71e184076801d5a7d047469861897b22ce0fa181de88baf",
+      "e15e7e9a042de1cf921a71f79e58203b849f49e26bd7d01d6eae52ed03e02fc1"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 9,
+    "episode": 259,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "457db718f24492fe5b59fbbbb11dc4470f5aee4992a6585b24f94f1cdf75ef32",
+    "reset_rgb_sha256": [
+      "e6899a2dcb533279740ea0f85ed033eb90d08cb250ff51f8931c3ecafd8fdc88",
+      "8bca9609e13ea37d50d85004f02147bba478c6a5f9310c348910ee1ec343ff88"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 31,
+    "episode": 281,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "116ba4a8dcd3faa24048dfad2cdc34cda636d9d8ec2c989becca7afddd5cb3f3",
+    "reset_rgb_sha256": [
+      "f52cf3d30b94fbd018504c166051b56793fb2ea54e0aa096afa57dd99491c48d",
+      "ff0bb91974e3eb34f2ea458221cea707b074a2add618f2dc6045fdd9578f84c8"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 24,
+    "episode": 274,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "b7d14a386ac32c1e1c1d0e8807e542a3c8f67deb51c4b2c2848180b51c50a933",
+    "reset_rgb_sha256": [
+      "427503f30886086039c6ed350cf55a4d37f26f077a689921aa10ae160487319b",
+      "f45085e56bf7abe441163c38215207632ef1d3dea1f6f2102d0ac76fa81c0683"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 37,
+    "episode": 287,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "bdf11fb1e6c8de053cac11f081d713bd3dcf86596dced8130711f7f3518af5c2",
+    "reset_rgb_sha256": [
+      "3612119179dcc2a2a108c59b446c8c8d436f4b6e46dc2865858db5a43db719b0",
+      "e21f371f817aa58b4464d478a1a4a915f38c1b99530199af1db792b1ecb1caa8"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 30,
+    "episode": 280,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "c60a93c9f76cb1694b988a5ebbfd6a8dfc9043af6c00b64fe6a318f1bac49399",
+    "reset_rgb_sha256": [
+      "086bf52184482f16ff4af814079d5fb2742da16d62f9875d76277424d9debaf2",
+      "ca45636833a106556eb81be3657452e4b1cc76f2302d558341ed5684068d862b"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 47,
+    "episode": 297,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "1db83000aa36e8a560a96614c21e25345f36b057a953223d83fc6abaf9b5f3c7",
+    "reset_rgb_sha256": [
+      "2f743227ce9b226de28e3837ca1fc64fa01b1abb908bae0e844e39972f381ccd",
+      "ba3f08f61d12d5ff6d5a231007b551c78a3903cc1b70354545e1dedfa55f251f"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 31,
+    "episode": 331,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "52af5fa2ea7fec6ee9301a0d00475f3c6c033f1e96b172302b647140218ccf6d",
+    "reset_rgb_sha256": [
+      "0178d25604702f8734b8c5105431c5bb872b81c7235a224bf1a3a2e2d0d94b0d",
+      "01ba6743cfa63980148b3883ce06312516b355d95f242f97a4881a3d307142a7"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 29,
+    "episode": 329,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "4bd8be2aaa6bf4708f1d4a5b636237f8695fde23574b9c10b21207cfd4fa32e5",
+    "reset_rgb_sha256": [
+      "00c5328e066932e9a220c47566ad65aa7b27d205febd8f0f0a53fb70e6e6bc02",
+      "43364994f4bf0ffcf0e664b4855a609c1fa37b88a5b95d7203b3c837c746017f"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 17,
+    "episode": 317,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "1b3ec8eb23c24ca69e12cd64953c12600897b8b58b5d10128ece0388717c58ce",
+    "reset_rgb_sha256": [
+      "e717647b4f3df9d7ea915a92f41119bf2b80fd24cbd45a9fff449168debdd5f6",
+      "a374e4a094b9bed4c0ad06042e4b817d497783a623df802be0725f1aab56ac28"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 23,
+    "episode": 323,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "cf31b1e4ef8a4f5daeb9aa44d0abc982e59ca0d6c84cc988ff474ce576248704",
+    "reset_rgb_sha256": [
+      "8b440c04a3824216a48f3a1d7d074c277a37fab04e1a66fab3b092a813ea1f16",
+      "391edf8b74a07514f5b5e6e8d2e37ccd3143047113a06863625437c4ef360edc"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 5,
+    "episode": 305,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "1b62672ba914d8dd8ce9b9cffc6088e9fad6d285cdd4e5e637492ec8fb695e1e",
+    "reset_rgb_sha256": [
+      "adcd1fba9958d821dd9c1df4a6e333eee8d3712df96662ee4d19437fadd0013b",
+      "c7218db9ec8b637e3a0092fefa7f3da306a061b569a25dcdb75483cb950d1e98"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 13,
+    "episode": 313,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "cbd601638b61def85deddf5bd44c935dc50e52cb14417a584d9b2c22b0f9afb4",
+    "reset_rgb_sha256": [
+      "d45d7d8e96ccaa64f437e1f074070626fdb0edc72d02f2c0af8e75af0657d0a1",
+      "f24eab6ee6795f6a9f3f5fae2c30fb7092e8804484b7da5e6e5098bacfecbb84"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 21,
+    "episode": 321,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "05de185145dff6c3c0084aa84b245d4a9053218981fc47e7e16d4a80f8a77638",
+    "reset_rgb_sha256": [
+      "58cee91e4e68eaaf5d89c0bef55982cdfe1a03de89446b5a07450136ee1b28c7",
+      "ab730c9baa3da61482ca03cd0ca9df1d8b2cb5a208cd4801e39597c0ce724d1c"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 44,
+    "episode": 344,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "3189c76b8714ea61fc4e96951c5fcdc652f6c454f264a089d899325c83993b3f",
+    "reset_rgb_sha256": [
+      "8f648a423c3e11db904774b88438213ac8e1049ee46831c6258d07f3b3089dd0",
+      "8e3d6f617dae460d66d3cd996dd9fa3f70f66591674960ffc5d7130a49aae64e"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 39,
+    "episode": 339,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "e6f1217b5081f113ae3c5adf31698fa231fa03ffdb181f579aeef4cf5527881c",
+    "reset_rgb_sha256": [
+      "d7d292a532a594b1451288880c80f5f93986476501bc4eaf735d21604df18376",
+      "11ac44c156ca37de8e7fd5b58c5fdce3675f92b482c95a22071f998177b1eccc"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 16,
+    "episode": 316,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "d595adc477fc4014faef2145f2bb4dbf06b31fc5ab70c5a2e48d3ef37ad790b2",
+    "reset_rgb_sha256": [
+      "9d020aa75cb1ee8886ace901218e5655ae44be9ffa73f1d0a818b8302993a95e",
+      "effc297ccb7e23266a72e1c3d7b613c10e824cd8465b5dbd39d60086f1367bab"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 29,
+    "episode": 579,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "c04dd1eeb2075944fa0c1cc391796cba9d8a36a7d9974782591c0760ffd91e98",
+    "reset_rgb_sha256": [
+      "e66e7322b05f6532d3688e81080038389874fdfc8f6dfbeb77a7deb857c0b3e4",
+      "139f312005ef921d6753995152a27307c6043616ed613b1eb65b58da857b4a56"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 48,
+    "episode": 598,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "96d6611430904a8427c68269e532edfc0448dc164b3bdd6ea47be74431ff24b0",
+    "reset_rgb_sha256": [
+      "3a7fe34405d56173b91151d6e63a76524ae7b33b1e31a088669da3e9b4d4f782",
+      "a8a47148325b11c636aa8ecff686b2890c284805da9b3598161bdcbe8b86d2c1"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 35,
+    "episode": 585,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "10d7475b5a548d61a6265902cf9bbcf456b41e7b2762b86dc42b164667744736",
+    "reset_rgb_sha256": [
+      "1b7bfc7b066b09c45db6147d1a044b8e02bbf0052e72803e466c3452d51818c2",
+      "d607582b098039f01c470fc795494ef4e98266917ba5485177d39ae40676d01c"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 42,
+    "episode": 592,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "bf228fb4ca1fb68c89e6bb55a9cde34243df6319f6434bd434759f47d43a9efb",
+    "reset_rgb_sha256": [
+      "addc81165053112846adf6798294a8432a19190faf3b25de0bef2aeacb3209a6",
+      "9f5ad25c07da9a0c0ee3a0ca216a563668044e882938b8c4e05d473b051a5906"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 21,
+    "episode": 571,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "5a979ece43f1417ebf58a933d885145ca9c7dbc7005b95cb900d850b6c83d585",
+    "reset_rgb_sha256": [
+      "c03136bc9ff8bac63b9e2bbbc4c21c9541cd28fb05c27153c494c1adaca939c2",
+      "a7c1a5e37b386b18df314db6f356f9e972b5d5f6e0064341f7939d195c5bea94"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 1,
+    "episode": 551,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "913bfc0f607ef80c582936174f25175ee7dc6b2cc27d920442bd67743f2ae418",
+    "reset_rgb_sha256": [
+      "1a78f346d985c1526b6cbb63475e71a440a123b438f5ba39b744de3ecfe782e0",
+      "e17c4570999ab13182f7494033a11a33d9fb52a2504c296d05cea57f9aeabd50"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 11,
+    "episode": 561,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "4f36541a8acb9745e3d3971206a396422dae67a630a7159d5edb487b740f56db",
+    "reset_rgb_sha256": [
+      "1f0d10c57e61fb26c8d88d5228c0957311360aaebda735cc6cd35bf9424c8a3f",
+      "c648b287e5851393a584e3f444ceb4e56f598e5e90169b61c569bfa15fa56424"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 22,
+    "episode": 572,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "f5dd808234a944aa7672001874ecbc07601b2c170947b5205bd6b19e21ac0361",
+    "reset_rgb_sha256": [
+      "b1df9e78e250f109b513f50405391440f185e8154e0bdd654f037cab15c75c1e",
+      "f86d769d3c0516fdaab679666d5c780c6ff4354956ddf6eb3f0e3171fbbcace4"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 26,
+    "episode": 576,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "b7bd8eb2f29d6c483ae4b18e0924b57d518d6da79f1e93b3149c8911be27d1d0",
+    "reset_rgb_sha256": [
+      "342542d6285bd7a2d46e92446fdbbb6dddcde14dfbccfc2f8f92b670055522d8",
+      "ddc60c62854798623edbb8f92e5870e157780bf236a91174726e6143ca4be4a9"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 6,
+    "episode": 556,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "c338f0f1c420a3fdabade59706ffe0db450f9538aa53a42c915758a6cbe48442",
+    "reset_rgb_sha256": [
+      "a82e49a202222b4e80b6583e02466ed99e925bd5994c16d1f5e20b76a389e890",
+      "acf6810ecd045b1c1257adbce15f8cb56c9d4e3fd208eebbfba759eeb5417e9f"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 44,
+    "episode": 44,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "b75d01f99621cb6d8ec8d6ee4bedc1f811a61804a13df260eb4e5c424f96c925",
+    "reset_rgb_sha256": [
+      "314ead9b5e220fb5dca2b362afc8b46b44e26959f9c4c1a467ba01f03d4ac900",
+      "58a898b29690b5a24c9d35e6167a53ed6171fde7a303239d48ba3c69c8dfa7ef"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 1,
+    "episode": 1,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "73e833c94ed39822943cb4f1ca8e097011e6ae2c1c10df14f8291acfa868aa80",
+    "reset_rgb_sha256": [
+      "12ce1cceab99da5fffb749b25e166ce228ca91e608cb62fa467efa2812885e98",
+      "e4119837ca3d40fca5124197cb610cb410c8a960d47c072ec1c122f97b1c57e6"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 14,
+    "episode": 14,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "95ce0ecdf39e1acd76c040d55051d0cf8b990ebcaac552876c9f8c3298b31b41",
+    "reset_rgb_sha256": [
+      "302dbf40f27d8084ff8dc2209f4f66bdbb1a1c671461ff09edd185332cb6df66",
+      "cf84a6d000b1b863d1e276a3a2932b2deb60ae33f18fc928800fcc1bf84da0b8"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 4,
+    "episode": 4,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "b5c39989e681916008028cd03bba5238fd397bb471f12a4e607d2906ef025acb",
+    "reset_rgb_sha256": [
+      "98c62d554cd79b72a8a0a51da53c7f8c5802b64b37396e9eb1c74aab159536f5",
+      "1a008c8845553149a07148b216be4167d8d25790e3bb77c869878c5f221a3c1b"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 25,
+    "episode": 25,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "cd3324aff518bf41f2d6d683129ef63dcd39819f3a13d7ca73ee93f3fecd5963",
+    "reset_rgb_sha256": [
+      "da3a36007931f625b60dcaa0d5300b61c77601e48f153a8921610b36a74e68a6",
+      "6d649fb4124584a4c0e4bfa869f390bb7aa56c1c6b18c8ca59a8291b5cb91c67"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 41,
+    "episode": 41,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "c3be2f14bee015b0f2bed3b30c6467603a6c771ac207c864129b5743db241e8a",
+    "reset_rgb_sha256": [
+      "e1a42b1e6fa246143b3e229e4706f673aad21be52334fb7b2bb6ebacbd3fc890",
+      "5d15920a31b78a72a43058ee61a648eb91185d8633d31983a0d16b40ce8bce65"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 6,
+    "episode": 6,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "9a6443074b5d29f1bac712f069cca18e02e76a06e772e22c478f9fa31d9a59fd",
+    "reset_rgb_sha256": [
+      "e848c984cd3472dbdca02933864afaed0232a380288025a78eca67be5f825405",
+      "34bebc2b7b9a7273589e216b7efefc76285b9e079eda68d5b8276ca460d409bc"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 39,
+    "episode": 39,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "317978f17616ddacaefeff870b875b900a6af39cc6dbe14a46d661af8fa6d539",
+    "reset_rgb_sha256": [
+      "6c56e03fda01e27a7f9ba5bc61ba3b38d8eaf640c7f717a745b063625fc6ae89",
+      "486f83db2806778c2075c8a156efd4c2e0f2a6da03d2614747d1b5a2bdda450c"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 7,
+    "episode": 7,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "887d90189d0ea98e51c0e185fabb7b44b65305c135edbed4a4023b7f32b914cb",
+    "reset_rgb_sha256": [
+      "dd1a5dc2850bd8ce135d6a5079d26c810df817cea0432723663d6e6481ef68d1",
+      "92774ae8f2220504f550979c07444c26dabf081dec8d8c56407b739552b3c859"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 30,
+    "episode": 30,
+    "instruction": "Stand the bottle upright",
+    "trajectory_sha256": "6e60f16d59ef77ecb863259651a57c2ff1b73d639641672b8f3ee021452929b2",
+    "reset_rgb_sha256": [
+      "c7c558cfba757619fc5d3ca3f034ccebc7223f7f9be5be842fb55469c6ea26b3",
+      "8e6675bbf5f9045ff96ecf5ee17cfb2816f61e7185ee2dd57f12d5654349bf56"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 22,
+    "episode": 272,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "f0836f7eeb207a4597d2dab5c658b5bed0b6b273650691cb37db6000ae2f471b",
+    "reset_rgb_sha256": [
+      "8f6b3ca6be2a1dccb1ebccabc0976682fa02336f9c20f3e504702d1f83f416af",
+      "08b43d0632c339951beb9eef30c9cd4f729f76f01d5816be29fd1442a9ec2e86"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 45,
+    "episode": 295,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "bd4d06ff0b3af03e0ebd29a0d2ca21dcd55ee2e948ccda6eddb83fd63649f9c7",
+    "reset_rgb_sha256": [
+      "1ecd8468d6a7da953613ed9be86703e2dce9d1efe12c2661ee1b98ef0854ff6c",
+      "42cd8674615260c1dd73bb428da9f70732eb7a2213a0e63cbfe4a5ad7181c142"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 23,
+    "episode": 273,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "b8782d70c302703fb9170823c740d2478d1a2ff9a58d07792d89fa820159c904",
+    "reset_rgb_sha256": [
+      "5f1927f1879062d5c6016c411b6bb6df53108c4b460f9e96a96d7281cb081d0e",
+      "bf97ad17c852917bb95d289868640f939cbe1218be12772145768b611d907c3f"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 1,
+    "episode": 251,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "19257c9f1656ebd8c7a68ba9d7f344b830af771ad34cf5ac855284da3e8aabb8",
+    "reset_rgb_sha256": [
+      "f953b60117d496d26e884e0d2dd4bb31733626cb1949d41097ef6651656906cc",
+      "9a18a780db977965c64324a804c37472ffcf4e95bad036e08c963e8444e34bf6"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 5,
+    "episode": 255,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "e9112bd8dc30cc6494780df8102091e227afe844bb67afc7722ac2c46ea2aeef",
+    "reset_rgb_sha256": [
+      "5ebff7d6a3c339395f7be65ae3f49c7059a951be1af12e2f287d86ba7ecbf018",
+      "444aa4673e981275d1264e25e71b83eedca25228f2fe65bffbede2c29b426938"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 19,
+    "episode": 269,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "8ee8e8ce9bfa52caeed47fd57c1d6c09a0afd27ae91f31caeb72dcd24d6b854d",
+    "reset_rgb_sha256": [
+      "ee1165593202a94a9072006085ec675d7a2af8e94d3c4d53e1ede79d320a90e9",
+      "fa89a1eb7932900b673c9bbeb472a7b5607dd29eebfdded9e1881879ab8d000c"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 35,
+    "episode": 285,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "539edbde46b4248b32808db453e34f2b44ea603c47a0d9b58cafcfe8323b823d",
+    "reset_rgb_sha256": [
+      "8f45270297819beb2a234f296af303718e7d32168eb594619874ea5285e79863",
+      "d3f32a6016a4a80bd476c9466da94f38bda2eaa4e86758bf0a87d9ec9145d412"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 13,
+    "episode": 263,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "2da352dcbea6b95da6c585d3cbc9e6fbd953c62f0c84dddd8b55e24240aac98e",
+    "reset_rgb_sha256": [
+      "220bf57b1062b05f072d5f3635fddded5f1e4a287d4ad0891fe87b1e8efac7ed",
+      "5fc75354a539bafec1bc838aaf1e511143a03bf992baadaa02669895a029642e"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 6,
+    "episode": 256,
+    "instruction": "Place the red cylinder in the box",
+    "trajectory_sha256": "a6ef05a09504d8d8b26be660b77392529a07f1e8b7f15692474fa9b4e438d212",
+    "reset_rgb_sha256": [
+      "b4fb6afe74d8c3d012964361bef835fa2a19cd25cd1ba36eeb712ef269afedcc",
+      "257c25e218463a8a79d5b2ac764d0474e8c68769c071fa8f8fcf1e1cce3f0ee4"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 46,
+    "episode": 296,
+    "instruction": "Place the cylinder in the box",
+    "trajectory_sha256": "4755ff9868341eab6a16846946b732db82da8e0f1e4c33d7c87a2fd3e7232f43",
+    "reset_rgb_sha256": [
+      "91ed14cef0e26d1156e893f223f1338784952c61508e365710a9a938ec769d46",
+      "719e842b48645a82de3ca13c42cbe6fa5480cd7af3c916c9d79e178f5b62ce2a"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 35,
+    "episode": 335,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "a2bc1d59d61e2f76d065f9b20f4922f372a95b93cfd1c9c78dad62d6a4f791f3",
+    "reset_rgb_sha256": [
+      "2a3e35c489c5cb358b2500ddd5d8846441600b1d0952b592dcf4f242cb6f8b03",
+      "2927b97927e8eabcd1ef7817ed8d53e42d205c81627b754493ae0b8d9de966ff"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 14,
+    "episode": 314,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "68a37d1114c63f3dd75f226c8b6e7931fe3dae3148167cb692c108f3f163d640",
+    "reset_rgb_sha256": [
+      "ca92ef7b4b6862a5482e8b45948c2f4fd36bf2c12678c5561e1d31d1697e2f03",
+      "697a3b0af6f89b3c422a3094a77d1eb6b288302a2ce56ca369f5e2f171e87eac"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 28,
+    "episode": 328,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "c97bada99f1cf07faf089b050fa2d957b8bca4732e0db3499e040e7c17786ff0",
+    "reset_rgb_sha256": [
+      "c1202b7bbfbeddbd41d64214e756f1bba3fc27d6f2d8d79993bcd9c0ec1d7db2",
+      "b17b0eaad13c5c2ea1b6c8ca52b3a430d92427511f14416984c1ca9bf801d4e6"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 12,
+    "episode": 312,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "673f0decfe609d7887dbaeac52bdf40a0774580f7e04396c9eaed889eba12e27",
+    "reset_rgb_sha256": [
+      "80a22e2c4e3dd1e1c19e18a107799d2bed333569466f08be1b007b51853cb15f",
+      "1d25c6fbe5a64f19863b916e9c7330d2248388ff943acd61d7a24764c736d873"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 20,
+    "episode": 320,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "7ca9e5e7b1e643cf814b676e1aab48e7267d41256cc3d55eebfeab791867490b",
+    "reset_rgb_sha256": [
+      "84c7718e168844f93cf25afa28500b81c45cc3dd1dd8a6a4f2c7437771658949",
+      "8ae747761bc45548adfbc61c1ff22728590b0001b26797c4373a714739ad96c7"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 30,
+    "episode": 330,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "f3751a6663aa06095552f7ef3740cdeff1466d6fd06ffba44f8a5b4c9991c26d",
+    "reset_rgb_sha256": [
+      "7b352931730831a240be83d859c19c8c18931cee7cc1730ef212a2a4d308b4dc",
+      "0c9c7ae38459425a51ffc7c2b49ddd22b036c2e5e8b8240b80d0b273bb9c8f18"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 9,
+    "episode": 309,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "9bb59b7ef4b8fdb8faa034841ed8dba94dd2c5ffac7090dbda25e5b7ae93e8c3",
+    "reset_rgb_sha256": [
+      "1ea252396e8141c980c2d99452a9fafd844ec0a15d838d1644b3c3aad72ae32b",
+      "dd4d169559057e457e5d6e051a095034fea050950cd425bc0714cc536398accc"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 32,
+    "episode": 332,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "d48751217e7b15250902edc2d212e7c9555c6177f4e5d4f56fb9b71cde499e27",
+    "reset_rgb_sha256": [
+      "78658b0688bbd547a0628cc8e082f092d636e1853d666398fb5bb0212944e800",
+      "df014af5f4aa9d95b3ed91232e8026e4aa56f0fda97aef7d30dfaa8772ffed30"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 18,
+    "episode": 318,
+    "instruction": "Place the red ball on the tray",
+    "trajectory_sha256": "2d2bfb7c6741b5b6b5395baededff1de6e020044eb90bebb97dcef0a37a6853f",
+    "reset_rgb_sha256": [
+      "543983683f654936d70e734a4022d1e864181174c7dad65ff317e644ed474543",
+      "2a4c34b3035d6fc8ef1e2401b3dc9314528db7dd15726ba27d9c9056e1c61bc7"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 2,
+    "episode": 302,
+    "instruction": "Place the ball on the tray",
+    "trajectory_sha256": "6994c20593f70a4f800f776afa9846d16cb6997cf4d2a931f43c13806d73d05a",
+    "reset_rgb_sha256": [
+      "4733488dfab0adb146f09d8b3c779712d5c0c0f746996e500f61a8a84b38ebc3",
+      "dcd90527c3dafb3804a07f3029f664bf4dede1a0b3c771409d81aa086baf55a1"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 36,
+    "episode": 586,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "2d885d6bb19b814d0aed4d90511894f7731e746408b159e5fba758b9f3e22ebb",
+    "reset_rgb_sha256": [
+      "f8c50746fead9dd4b599a1690f6082c4385d6ab2a7615f33f0b6696c41741128",
+      "8f1d5fc3dd9fe4cb1fc1d781d42bf018a9a8755042c80aae4ea4b65fc53e2994"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 17,
+    "episode": 567,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "805a46261328ce6c68e69ccb81f99dcdfce3ca885660e6dfe9e63f3c3474420a",
+    "reset_rgb_sha256": [
+      "200ba5d5519d2b5b7bedadc96d2c2cb251be41574c629af7b2ee2805c8b8215f",
+      "4f8b740c833ed0023a7b9e79c72450ed5abe38694fbe126755ac9f3da17e6ccc"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 33,
+    "episode": 583,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "9ea65bda5a37e3ca19aff047dbc57c055a0220cd9bb181c7dd0020133a072feb",
+    "reset_rgb_sha256": [
+      "baf10c8b3b0718c856c6ccdf3d28f81f125e717a25f171ddc3c854e2227856e9",
+      "4ae2ef9d82e11007e421d341a31c899a3facafe90b6dd9702f6a4e970d19bbc4"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 43,
+    "episode": 593,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "de1f2eba3687d74e4892f7451c255b294e377a01038c2fa448c022c237c957e4",
+    "reset_rgb_sha256": [
+      "05fa51a0a06ba072f2eedd3e5b20a4a615347237090109dd1491d299e2d45a14",
+      "0bb14c704433d6ba44512043318c25e7d8dc9b1049bc3cf67f2f32c93860f923"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 40,
+    "episode": 590,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "7f32d526d668b1a5d161d1149f5acc011149228ca427796bca6c1b42052a25b5",
+    "reset_rgb_sha256": [
+      "c2eb843df8d7ec3ef99acd8e35a4a1fea4253a7893c3edcfe546db9ecd9baad6",
+      "eb689e35b82a8866010e08bb9218396330f4ee500b657869f0ac087de08c2e63"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 0,
+    "episode": 550,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "395173ef0b4b975dce418fdcc756313b0b0b4b6b505859921a51026ed5901692",
+    "reset_rgb_sha256": [
+      "b41fb228a2a5ff6a49aabb873058d1841ad724cbc1f01a8b043e8a64db76c259",
+      "9ba79a8cde5bc54c35fbdebaaacfd018049690dd8a35c6eb2d20d5b3341b0042"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 5,
+    "episode": 555,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "c03b2c821f862041803e0c3a5e9e34eafdfbdf538a40f8e3ee6dcf3f5e4ae88a",
+    "reset_rgb_sha256": [
+      "e42f83ad83203976d1be615f883d185dbbeb24f56e8a5618744c9b11d1cfff8e",
+      "ca0a194be4b91c504501f1689e22822eb3a195c0ae38154f5ca7765e64a95024"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 8,
+    "episode": 558,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "61f000811f432422f416199157263dc78682e09c545d62363ad876acc95c9c52",
+    "reset_rgb_sha256": [
+      "178ee19233edbe72e2a2ecf24bafb245ba9d7b1c47b1b0eb7020fbe687cc9bc3",
+      "7c828f3d0492ab999664284474eff196749cf9fae78ea37799e6498ba4841bbc"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 41,
+    "episode": 591,
+    "instruction": "Place the red rectangular block in the white target area",
+    "trajectory_sha256": "cd6d87b8801f794c1a997e21adaeb9ba60a7840b18de4ff258a96e96a18924f1",
+    "reset_rgb_sha256": [
+      "ccee48feb7e9d3f6c1ea2612407b6cb9769675dc89f5a8f440a0d112f028e615",
+      "5a8cd1bea4c30d37803d505500ed2eda3d55d2218f4d6ea51d1a376daddedcbe"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 4,
+    "episode": 554,
+    "instruction": "Place the rectangular block in the white target area",
+    "trajectory_sha256": "782937d26796cb2839d80b6766c33d4ce30ff33b26adb69df5fffee1fd2a13c5",
+    "reset_rgb_sha256": [
+      "072fd77df297f9b1626f045e4ed54054090d06e882e2daf49b1c3bec11fbb5ea",
+      "538b303cd530843b3ef380b9a64b758c12a8ebc7833e91b232cdc3e0f278fd16"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 115163,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 0,
+    "reference_sampling_seed": 3215801011,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0000_seed_115163",
+    "reset_rgb_sha256": [
+      "69573ab0d9c09eac14a99ffc09c57ac084a6bab6853c2091495e5f403b530d96",
+      "26d7bff47c5201c3a9829db3ee911a5a3f185b515b22e3826f576090d02e4b4d"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 861057,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 1,
+    "reference_sampling_seed": 398325490,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0001_seed_861057",
+    "reset_rgb_sha256": [
+      "cbd7ab68ccf11dff67fa3dcb19b20f71b7eeded767484e146b05392884341eed",
+      "3e020baec9f1dfd40bf81f99d77f4d6b213e01c84c4c38cf7aae7c60a190463f"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 527657,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 2,
+    "reference_sampling_seed": 3488217656,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0002_seed_527657",
+    "reset_rgb_sha256": [
+      "6fa2fc8cde74821c21f871aa24a2c5c100bcdbd20530253f98205ba50d624d06",
+      "79be0ca7044c86ce50580d3f2f78e0b38aa46a49696d39de4019073e6ad58f19"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 753513,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 3,
+    "reference_sampling_seed": 1360470301,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0003_seed_753513",
+    "reset_rgb_sha256": [
+      "e3d72bce78f6e76bb57d72d75c333fdfe8f5820de623fb750e9e8c162c806179",
+      "35935a672217060a749a7be213a9e8a80c1ec8c90c2810e56775e6ac311b6979"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 123800,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 4,
+    "reference_sampling_seed": 4071859546,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0004_seed_123800",
+    "reset_rgb_sha256": [
+      "0753a5ca2980dc950784e81f5ec522faadfe0aab67c1fd2f8bb4e7de0e444ca8",
+      "96302e49a46895b52ba0ed171c5d430f32b617c49411f51aba324165f65fa7a1"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 119901,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 5,
+    "reference_sampling_seed": 2662670013,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0005_seed_119901",
+    "reset_rgb_sha256": [
+      "7c6f85ad04bae4c4b75195c3456fa5fb572768c5cafba97a8bb231eb19a70c9a",
+      "25bb350c6a871961e3e27393837c5a1371024e2c2c1fe25fa1438c3dda381d3a"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 767367,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 6,
+    "reference_sampling_seed": 388060646,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0006_seed_767367",
+    "reset_rgb_sha256": [
+      "0b503768190bff0250d8d0cd349a741c96a722bb431daa09dcf724be14ac7860",
+      "6812f7cac38d8d69929ef155e62733ec2036b15b4e0c63a2b57b6c66e696524a"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 960367,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 7,
+    "reference_sampling_seed": 1963747944,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0007_seed_960367",
+    "reset_rgb_sha256": [
+      "36d09c7b2e6aad772c9367be52983e1192b7f93b1773601d2661bf57e741b27b",
+      "90afe14819e8b492a0f78fea82231b6761879011b56225a961aa7651a24dda55"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 512543,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 8,
+    "reference_sampling_seed": 153285693,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0008_seed_512543",
+    "reset_rgb_sha256": [
+      "ac4e9c0ccc7e23fc3230e13c0eb48df3b685c579955ba4055bac1e0d99835f28",
+      "d655d6518515e9398adae5e9b4e0d99f1319afe0a439c1b2fcb45e3c981c4025"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "adjust_cylindrical_bottle",
+    "seed": 564329,
+    "instruction": "Stand the bottle upright",
+    "episode_index": 9,
+    "reference_sampling_seed": 3000683029,
+    "reference_job_id": "off/adjust_cylindrical_bottle/0009_seed_564329",
+    "reset_rgb_sha256": [
+      "4692050a01366993ef80602ee7f42502209749becc9a903eab0ae8436eb06341",
+      "b74ceec152bfe85f9a98e5de9c802c8eb346b75eb6aa14905a730c14211ba517"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 115163,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 0,
+    "reference_sampling_seed": 2497080920,
+    "reference_job_id": "off/cylinder_to_narrow_box/0000_seed_115163",
+    "reset_rgb_sha256": [
+      "50845c357cd74fff41b2bddbbd3ce8472550cdcd232ef235f41f62d18b321e8e",
+      "f8c88c898e62bf8138bd6ee2b855bb112a26ca607e3c7be1cdd378b968099cc7"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 861057,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 1,
+    "reference_sampling_seed": 3971958852,
+    "reference_job_id": "off/cylinder_to_narrow_box/0001_seed_861057",
+    "reset_rgb_sha256": [
+      "bf3e45fa0f53a8fed6b420aa95fdee303dab926a0ce05061dc1d613466b137eb",
+      "5e226c1914098d19e00b65fd5d6fe3d4baf1c3eb81c648dfc789003f7426ab02"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 527657,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 2,
+    "reference_sampling_seed": 2830276422,
+    "reference_job_id": "off/cylinder_to_narrow_box/0002_seed_527657",
+    "reset_rgb_sha256": [
+      "baf33ce8082821e0c6ec51dcc3f10667c3ff4102f1af79067c0eb0179ceb47b9",
+      "a92f013c3a55e35430d5fe6b1173931403f96588bea5250a65bf4c70c1014cca"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 753513,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 3,
+    "reference_sampling_seed": 775258360,
+    "reference_job_id": "off/cylinder_to_narrow_box/0003_seed_753513",
+    "reset_rgb_sha256": [
+      "03858f147c19fc2a7221737d3ff23bc60f715acaf704807fa4c2ce9fea7066e0",
+      "098c7e0439760e3c9dcceebf6a29f725d7ff1ef4e65871d376b8f4571fcafcbf"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 123800,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 4,
+    "reference_sampling_seed": 3327445746,
+    "reference_job_id": "off/cylinder_to_narrow_box/0004_seed_123800",
+    "reset_rgb_sha256": [
+      "5fa5861ea00017dd16ebb95799317f25262ff8e90261223b132e08da91c97f55",
+      "287c2c0f57d492b89a1feb9ae3fd4553334aeda13743c59297694e5c9ebbaee8"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 119901,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 5,
+    "reference_sampling_seed": 2988251521,
+    "reference_job_id": "off/cylinder_to_narrow_box/0005_seed_119901",
+    "reset_rgb_sha256": [
+      "bfba02d942b31440420bd93f561baa9e7b871d191eecdfc817bbd06b2c18d655",
+      "a57c34a772ff50647e5b07f1383e17e3aae7fdc62ddcc22ccdbf3adb7c2d7c0f"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 767367,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 6,
+    "reference_sampling_seed": 2165475065,
+    "reference_job_id": "off/cylinder_to_narrow_box/0006_seed_767367",
+    "reset_rgb_sha256": [
+      "b7083df396246e05c1e360fb33a4656376009fa43d287a5beaf200b40aa05cb2",
+      "ea53f7e4cfce70ebea45f88e6bb3b40a4125a2318d06aed6580ab595a9abe109"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 960367,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 7,
+    "reference_sampling_seed": 3643926375,
+    "reference_job_id": "off/cylinder_to_narrow_box/0007_seed_960367",
+    "reset_rgb_sha256": [
+      "2632d3508f555e5f8185e719ae3a00d4c5a78144bb32defffd814b0798ab2e2d",
+      "43ebc0b5b33a6c0c3d1ea4bda47b1aa7755d7d0e4812844b613988eaf4e4f279"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 512543,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 8,
+    "reference_sampling_seed": 3804943777,
+    "reference_job_id": "off/cylinder_to_narrow_box/0008_seed_512543",
+    "reset_rgb_sha256": [
+      "6822826160c7cdf4821a066e39171469e6efae9bb6ca84f98abd22f327b984ae",
+      "67dbcf69b26d47e6b4be7073d2594bcbe683c2eaf2ccdd4004ae74610b482046"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "cylinder_to_narrow_box",
+    "seed": 564329,
+    "instruction": "Place the cylinder in the box",
+    "episode_index": 9,
+    "reference_sampling_seed": 3227230528,
+    "reference_job_id": "off/cylinder_to_narrow_box/0009_seed_564329",
+    "reset_rgb_sha256": [
+      "da69850ba2f3f46e8325a67ed3f74d95b9a9ab120881f1179cc81a81f1301f33",
+      "9c4b1b5d5b4bceab45cdcb5d2f4e66f1d85f3205b6d73dfaa32b0baad7c6605c"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 115163,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 0,
+    "reference_sampling_seed": 261196916,
+    "reference_job_id": "off/geometry_plate_ball/0000_seed_115163",
+    "reset_rgb_sha256": [
+      "2f515fe13300c5043c789f5421d0582022be3478659981c9ef594c9111314121",
+      "a03e806dd373dd1d0b5dc7e2c711a6f4aa2bcefe693dd4e2bc0c5ae074c6dbc8"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 861057,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 1,
+    "reference_sampling_seed": 230230900,
+    "reference_job_id": "off/geometry_plate_ball/0001_seed_861057",
+    "reset_rgb_sha256": [
+      "a7719d625db1759d7c58dd2630d6578cdf0ed390b54b34200adad659cac07d4c",
+      "3483756593b7fbcaebe14307164611698d86b8ff42a8e47e6e79e2b3a654c46a"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 527657,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 2,
+    "reference_sampling_seed": 1853049536,
+    "reference_job_id": "off/geometry_plate_ball/0002_seed_527657",
+    "reset_rgb_sha256": [
+      "1a50e7fd896beff7c46506bb9f62d568c79724680fbee8b1267b5917342d7013",
+      "9d9d64cab792acda12951e3a52fa3127cb418cd51bf665735a2b6285675004d3"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 753513,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 3,
+    "reference_sampling_seed": 4137285822,
+    "reference_job_id": "off/geometry_plate_ball/0003_seed_753513",
+    "reset_rgb_sha256": [
+      "f3c88f24502843c72fabe7eda9cb8f1a8c8faf8b5ba6e6182d55b33f1417df01",
+      "a187fe9bd6f1ea76472cd542d14a97b03af3520a59a75e4a6085e6bb0f6ec54c"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 123800,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 4,
+    "reference_sampling_seed": 3065646382,
+    "reference_job_id": "off/geometry_plate_ball/0004_seed_123800",
+    "reset_rgb_sha256": [
+      "c81ae9ff6e8aa549d1a0699060e9a23632ecad044fc5cbd7f15e3396bc3d487c",
+      "bb523d2e6e0f90ed13d0710e11e8c9f0353295680b051004a2ad8ab86e7fd26a"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 119901,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 5,
+    "reference_sampling_seed": 3161528461,
+    "reference_job_id": "off/geometry_plate_ball/0005_seed_119901",
+    "reset_rgb_sha256": [
+      "d8782f16070e4fbbf9ca3bbcbe54c6df500995570593d61f76fe98f37c01c5e1",
+      "b29d53d5cf73cf81e20f09f69adf17c454b211377b4d232e5a572f72a0f2df47"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 767367,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 6,
+    "reference_sampling_seed": 3037983743,
+    "reference_job_id": "off/geometry_plate_ball/0006_seed_767367",
+    "reset_rgb_sha256": [
+      "2b89393170435d8b9f306ace0756f120949bf64f39cc13cc5fc70823f802ad9a",
+      "8e39fb42d679ab2617461659a4a2696cbed77ef8c1b9eacc96937cfbc95c128b"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 960367,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 7,
+    "reference_sampling_seed": 1555347775,
+    "reference_job_id": "off/geometry_plate_ball/0007_seed_960367",
+    "reset_rgb_sha256": [
+      "6532d43311dc69874b1b5debf5fe2a6341de3e2b0dd70a050cf57c5a4c57e728",
+      "1699e00d88db86fab3152983af78f7c7ea904b05cbc1f5a767d27a6292bc6bec"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 512543,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 8,
+    "reference_sampling_seed": 2508350653,
+    "reference_job_id": "off/geometry_plate_ball/0008_seed_512543",
+    "reset_rgb_sha256": [
+      "75b992442b958db6a34087d7026e7efa91c879f1eb9016f3c390cb7675c9113d",
+      "d0b3ca221cfaf045ad6cd954877dc2377c532deea40cf3f3f4da41daabd30965"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_plate_ball",
+    "seed": 564329,
+    "instruction": "Place the ball on the tray",
+    "episode_index": 9,
+    "reference_sampling_seed": 346508203,
+    "reference_job_id": "off/geometry_plate_ball/0009_seed_564329",
+    "reset_rgb_sha256": [
+      "c6b8a9a420359a6b90813e2fba49838813cf219b4a77c370c3330f88ecea5933",
+      "187d12dd366f20e1d1b21b4e19300ee0107074827430e8738901d1a45d62d765"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 115163,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 0,
+    "reference_sampling_seed": 3142003870,
+    "reference_job_id": "off/geometry_region_box_upright/0000_seed_115163",
+    "reset_rgb_sha256": [
+      "ab44680841d272de5f3eb32826a2b2d2237fc5655f17e41bafd8df725ec97884",
+      "8b745c078b0d7b9bac9f73b7b2f648ec5bc64937d2fa75f44fffb0bb95b30341"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 861057,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 1,
+    "reference_sampling_seed": 3583831085,
+    "reference_job_id": "off/geometry_region_box_upright/0001_seed_861057",
+    "reset_rgb_sha256": [
+      "d56fbc1e89a18d88dee1dd7f02b3833df633e7832746dd455fd8c24c94953341",
+      "4b3527c2d04e894b3ae994bc89453dc2f1d7839e23dd6bb7e89df825fa445386"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 527657,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 2,
+    "reference_sampling_seed": 4049089998,
+    "reference_job_id": "off/geometry_region_box_upright/0002_seed_527657",
+    "reset_rgb_sha256": [
+      "75f3ed90409379eac174c88c8b3adcaa5d9d0bc0eb0524bd010eb8a936ef6a94",
+      "c65d3dc8e033c43fd3775b5fc8a1349e70f2ba65bd3f86e4d842ad96a60e3f5f"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 753513,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 3,
+    "reference_sampling_seed": 424293106,
+    "reference_job_id": "off/geometry_region_box_upright/0003_seed_753513",
+    "reset_rgb_sha256": [
+      "e1dc6b5091098894b6c58d45c31fee40e3911f9c091ff6a16b60efd9ee162783",
+      "de0b79438189770eea15fe3545ec183c597e6c8b4cb879349f4a62722d0769de"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 123800,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 4,
+    "reference_sampling_seed": 124932146,
+    "reference_job_id": "off/geometry_region_box_upright/0004_seed_123800",
+    "reset_rgb_sha256": [
+      "faff6a09e6517016946dd63c68ca0cd443ae67a27394a59e351a472df5fbff33",
+      "9046aeab8937d03be2c95ad9a27c2f1834498b0e5cdfdbb5020b85b98edc79aa"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 119901,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 5,
+    "reference_sampling_seed": 3322854655,
+    "reference_job_id": "off/geometry_region_box_upright/0005_seed_119901",
+    "reset_rgb_sha256": [
+      "5a4e78c08234d8bfe7272b1c4a533393e9366bfd919df2b6e77e410e193dc6a9",
+      "8bc8434f40b814c69a348f692a83b9d5199d75bfc1a2ea3b3c1a3b2a09fd7697"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 767367,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 6,
+    "reference_sampling_seed": 2107777131,
+    "reference_job_id": "off/geometry_region_box_upright/0006_seed_767367",
+    "reset_rgb_sha256": [
+      "31d1be2e4bd6c06bfd0a8f93844cf472020ca5ac5243af9a93f4ee570eefb6fa",
+      "42ba7786c453f41cf4bb7964059ec0953cee256fdde541b49cb2d2762f33daa4"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 960367,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 7,
+    "reference_sampling_seed": 1969148310,
+    "reference_job_id": "off/geometry_region_box_upright/0007_seed_960367",
+    "reset_rgb_sha256": [
+      "1e0304f75f9043a357850177036d7a0d3369b4d29bd422905ab083fdb60b7ab4",
+      "104d01d285728cc88592594c7e436e3c7edb76e3ad860464b80b1445f5518307"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 512543,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 8,
+    "reference_sampling_seed": 3780552998,
+    "reference_job_id": "off/geometry_region_box_upright/0008_seed_512543",
+    "reset_rgb_sha256": [
+      "921faeac0939192433b366b70c5d30525a2590a486641678d3e25a31755e5746",
+      "06cc1dfe053698cd80e0b638d07d1de8b051753b4fe369fed947114c2bc4082e"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "task": "geometry_region_box_upright",
+    "seed": 564329,
+    "instruction": "Place the rectangular block in the white target area",
+    "episode_index": 9,
+    "reference_sampling_seed": 2718668643,
+    "reference_job_id": "off/geometry_region_box_upright/0009_seed_564329",
+    "reset_rgb_sha256": [
+      "bc8932ce4c112d028c9cd66c4bfc8d8833d0d613192f0304daba590098cad86d",
+      "16b4335ebd4883b769c02594eae0083211f522e3bb339d280f3f138096173273"
+    ],
+    "reset_state": {
+      "ee_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "width_cm": 8.0,
+      "closed_cmd": 0,
+      "nominal_cm": [
+        30.6,
+        0,
+        98.35
+      ],
+      "nominal_R6": [
+        1.0,
+        0.0001,
+        -0.0083,
+        0.0001,
+        -1.0,
+        0.0004
+      ],
+      "ee_minus_nominal_rotvec_rad": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+]

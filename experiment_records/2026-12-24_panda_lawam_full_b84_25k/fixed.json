@@ -1,0 +1,1410 @@
+[
+  {
+    "index": 28,
+    "rank": 0,
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0035_seed_35",
+    "random": [
+      15,
+      143,
+      157,
+      171
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370028,
+    "source": 0,
+    "task": "adjust_cylindrical_bottle"
+  },
+  {
+    "index": 32,
+    "rank": 1,
+    "path": "nominal/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0040_seed_40",
+    "random": [
+      136,
+      165,
+      178,
+      197
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370032,
+    "source": 0,
+    "task": "adjust_cylindrical_bottle"
+  },
+  {
+    "index": 649,
+    "rank": 2,
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0044_seed_44",
+    "random": [
+      27,
+      42,
+      107,
+      110
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370649,
+    "source": 1,
+    "task": "adjust_cylindrical_bottle"
+  },
+  {
+    "index": 647,
+    "rank": 3,
+    "path": "tolerance/panda/adjust_cylindrical_bottle/adjust_cylindrical_bottle/episode_0039_seed_39",
+    "random": [
+      12,
+      47,
+      58,
+      106
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370647,
+    "source": 1,
+    "task": "adjust_cylindrical_bottle"
+  },
+  {
+    "index": 52,
+    "rank": 4,
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0012_seed_12",
+    "random": [
+      62,
+      142,
+      183,
+      216
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370052,
+    "source": 0,
+    "task": "adjust_rectangular_bottle"
+  },
+  {
+    "index": 60,
+    "rank": 5,
+    "path": "nominal/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0023_seed_23",
+    "random": [
+      7,
+      17,
+      58,
+      130
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370060,
+    "source": 0,
+    "task": "adjust_rectangular_bottle"
+  },
+  {
+    "index": 659,
+    "rank": 6,
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0048_seed_48",
+    "random": [
+      54,
+      86,
+      114,
+      180
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370659,
+    "source": 1,
+    "task": "adjust_rectangular_bottle"
+  },
+  {
+    "index": 653,
+    "rank": 0,
+    "path": "tolerance/panda/adjust_rectangular_bottle/adjust_rectangular_bottle/episode_0024_seed_24",
+    "random": [
+      23,
+      94,
+      135,
+      141
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370653,
+    "source": 1,
+    "task": "adjust_rectangular_bottle"
+  },
+  {
+    "index": 96,
+    "rank": 1,
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0019_seed_19",
+    "random": [
+      11,
+      47,
+      84,
+      102
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370096,
+    "source": 0,
+    "task": "box_to_narrow_box"
+  },
+  {
+    "index": 109,
+    "rank": 2,
+    "path": "nominal/panda/box_to_narrow_box/box_to_narrow_box/episode_0035_seed_35",
+    "random": [
+      7,
+      84,
+      126,
+      163
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370109,
+    "source": 0,
+    "task": "box_to_narrow_box"
+  },
+  {
+    "index": 662,
+    "rank": 3,
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0018_seed_18",
+    "random": [
+      8,
+      28,
+      153,
+      155
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370662,
+    "source": 1,
+    "task": "box_to_narrow_box"
+  },
+  {
+    "index": 660,
+    "rank": 4,
+    "path": "tolerance/panda/box_to_narrow_box/box_to_narrow_box/episode_0003_seed_3",
+    "random": [
+      0,
+      78,
+      125,
+      142
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370660,
+    "source": 1,
+    "task": "box_to_narrow_box"
+  },
+  {
+    "index": 195,
+    "rank": 5,
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0044_seed_44",
+    "random": [
+      137,
+      139,
+      186,
+      187
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370195,
+    "source": 0,
+    "task": "close_cylindrical_pot_lid"
+  },
+  {
+    "index": 173,
+    "rank": 6,
+    "path": "nominal/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0018_seed_18",
+    "random": [
+      9,
+      24,
+      53,
+      107
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370173,
+    "source": 0,
+    "task": "close_cylindrical_pot_lid"
+  },
+  {
+    "index": 683,
+    "rank": 0,
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0016_seed_16",
+    "random": [
+      15,
+      67,
+      141,
+      148
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370683,
+    "source": 1,
+    "task": "close_cylindrical_pot_lid"
+  },
+  {
+    "index": 689,
+    "rank": 1,
+    "path": "tolerance/panda/close_cylindrical_pot_lid/close_cylindrical_pot_lid/episode_0048_seed_48",
+    "random": [
+      47,
+      102,
+      138,
+      144
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370689,
+    "source": 1,
+    "task": "close_cylindrical_pot_lid"
+  },
+  {
+    "index": 226,
+    "rank": 2,
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0033_seed_33",
+    "random": [
+      4,
+      40,
+      120,
+      158
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370226,
+    "source": 0,
+    "task": "close_handle_pot_lid"
+  },
+  {
+    "index": 206,
+    "rank": 3,
+    "path": "nominal/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0008_seed_8",
+    "random": [
+      26,
+      46,
+      107,
+      126
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370206,
+    "source": 0,
+    "task": "close_handle_pot_lid"
+  },
+  {
+    "index": 690,
+    "rank": 4,
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0002_seed_2",
+    "random": [
+      59,
+      99,
+      107,
+      131
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370690,
+    "source": 1,
+    "task": "close_handle_pot_lid"
+  },
+  {
+    "index": 691,
+    "rank": 5,
+    "path": "tolerance/panda/close_handle_pot_lid/close_handle_pot_lid/episode_0004_seed_4",
+    "random": [
+      20,
+      36,
+      44,
+      128
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370691,
+    "source": 1,
+    "task": "close_handle_pot_lid"
+  },
+  {
+    "index": 264,
+    "rank": 6,
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0031_seed_31",
+    "random": [
+      8,
+      13,
+      151,
+      166
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370264,
+    "source": 0,
+    "task": "cylinder_to_narrow_box"
+  },
+  {
+    "index": 240,
+    "rank": 0,
+    "path": "nominal/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0000_seed_0",
+    "random": [
+      9,
+      10,
+      17,
+      109
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370240,
+    "source": 0,
+    "task": "cylinder_to_narrow_box"
+  },
+  {
+    "index": 706,
+    "rank": 1,
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0023_seed_23",
+    "random": [
+      5,
+      32,
+      65,
+      161
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370706,
+    "source": 1,
+    "task": "cylinder_to_narrow_box"
+  },
+  {
+    "index": 702,
+    "rank": 2,
+    "path": "tolerance/panda/cylinder_to_narrow_box/cylinder_to_narrow_box/episode_0006_seed_6",
+    "random": [
+      86,
+      107,
+      169,
+      201
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370702,
+    "source": 1,
+    "task": "cylinder_to_narrow_box"
+  },
+  {
+    "index": 313,
+    "rank": 3,
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0043_seed_43",
+    "random": [
+      12,
+      40,
+      63,
+      134
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370313,
+    "source": 0,
+    "task": "geometry_plate_ball"
+  },
+  {
+    "index": 283,
+    "rank": 4,
+    "path": "nominal/panda/geometry_plate_ball/geometry_plate_ball/episode_0004_seed_4",
+    "random": [
+      2,
+      23,
+      114,
+      143
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370283,
+    "source": 0,
+    "task": "geometry_plate_ball"
+  },
+  {
+    "index": 713,
+    "rank": 5,
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0014_seed_14",
+    "random": [
+      29,
+      70,
+      71,
+      169
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370713,
+    "source": 1,
+    "task": "geometry_plate_ball"
+  },
+  {
+    "index": 710,
+    "rank": 6,
+    "path": "tolerance/panda/geometry_plate_ball/geometry_plate_ball/episode_0002_seed_2",
+    "random": [
+      47,
+      75,
+      83,
+      151
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370710,
+    "source": 1,
+    "task": "geometry_plate_ball"
+  },
+  {
+    "index": 340,
+    "rank": 0,
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0026_seed_26",
+    "random": [
+      36,
+      38,
+      77,
+      129
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370340,
+    "source": 0,
+    "task": "geometry_plate_box_upright"
+  },
+  {
+    "index": 333,
+    "rank": 1,
+    "path": "nominal/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0017_seed_17",
+    "random": [
+      12,
+      118,
+      128,
+      134
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370333,
+    "source": 0,
+    "task": "geometry_plate_box_upright"
+  },
+  {
+    "index": 726,
+    "rank": 2,
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0039_seed_39",
+    "random": [
+      39,
+      67,
+      114,
+      120
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370726,
+    "source": 1,
+    "task": "geometry_plate_box_upright"
+  },
+  {
+    "index": 728,
+    "rank": 3,
+    "path": "tolerance/panda/geometry_plate_box_upright/geometry_plate_box_upright/episode_0044_seed_44",
+    "random": [
+      2,
+      53,
+      61,
+      129
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370728,
+    "source": 1,
+    "task": "geometry_plate_box_upright"
+  },
+  {
+    "index": 377,
+    "rank": 4,
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0021_seed_21",
+    "random": [
+      57,
+      58,
+      94,
+      183
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370377,
+    "source": 0,
+    "task": "geometry_plate_cylinder_lying"
+  },
+  {
+    "index": 388,
+    "rank": 5,
+    "path": "nominal/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0035_seed_35",
+    "random": [
+      46,
+      126,
+      145,
+      166
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370388,
+    "source": 0,
+    "task": "geometry_plate_cylinder_lying"
+  },
+  {
+    "index": 737,
+    "rank": 6,
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0036_seed_36",
+    "random": [
+      65,
+      84,
+      89,
+      109
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370737,
+    "source": 1,
+    "task": "geometry_plate_cylinder_lying"
+  },
+  {
+    "index": 730,
+    "rank": 0,
+    "path": "tolerance/panda/geometry_plate_cylinder_lying/geometry_plate_cylinder_lying/episode_0001_seed_1",
+    "random": [
+      8,
+      10,
+      74,
+      233
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370730,
+    "source": 1,
+    "task": "geometry_plate_cylinder_lying"
+  },
+  {
+    "index": 435,
+    "rank": 1,
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0045_seed_45",
+    "random": [
+      0,
+      3,
+      90,
+      113
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370435,
+    "source": 0,
+    "task": "geometry_plate_cylinder_upright"
+  },
+  {
+    "index": 400,
+    "rank": 2,
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0003_seed_3",
+    "random": [
+      11,
+      24,
+      71,
+      105
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370400,
+    "source": 0,
+    "task": "geometry_plate_cylinder_upright"
+  },
+  {
+    "index": 749,
+    "rank": 3,
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0026_seed_26",
+    "random": [
+      47,
+      82,
+      118,
+      139
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370749,
+    "source": 1,
+    "task": "geometry_plate_cylinder_upright"
+  },
+  {
+    "index": 742,
+    "rank": 4,
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright/episode_0002_seed_2",
+    "random": [
+      7,
+      28,
+      73,
+      91
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370742,
+    "source": 1,
+    "task": "geometry_plate_cylinder_upright"
+  },
+  {
+    "index": 462,
+    "rank": 5,
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0031_seed_31",
+    "random": [
+      67,
+      69,
+      98,
+      146
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370462,
+    "source": 0,
+    "task": "geometry_plate_cylinder_upright_stable"
+  },
+  {
+    "index": 463,
+    "rank": 6,
+    "path": "nominal/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0032_seed_32",
+    "random": [
+      24,
+      44,
+      76,
+      85
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370463,
+    "source": 0,
+    "task": "geometry_plate_cylinder_upright_stable"
+  },
+  {
+    "index": 750,
+    "rank": 0,
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0001_seed_1",
+    "random": [
+      2,
+      19,
+      73,
+      98
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370750,
+    "source": 1,
+    "task": "geometry_plate_cylinder_upright_stable"
+  },
+  {
+    "index": 751,
+    "rank": 1,
+    "path": "tolerance/panda/geometry_plate_cylinder_upright/geometry_plate_cylinder_upright_stable/episode_0002_seed_2",
+    "random": [
+      1,
+      40,
+      65,
+      146
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370751,
+    "source": 1,
+    "task": "geometry_plate_cylinder_upright_stable"
+  },
+  {
+    "index": 515,
+    "rank": 2,
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0045_seed_45",
+    "random": [
+      130,
+      138,
+      168,
+      172
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370515,
+    "source": 0,
+    "task": "geometry_region_box_upright"
+  },
+  {
+    "index": 503,
+    "rank": 3,
+    "path": "nominal/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0028_seed_28",
+    "random": [
+      0,
+      4,
+      161,
+      206
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370503,
+    "source": 0,
+    "task": "geometry_region_box_upright"
+  },
+  {
+    "index": 765,
+    "rank": 4,
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0033_seed_33",
+    "random": [
+      21,
+      102,
+      123,
+      128
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370765,
+    "source": 1,
+    "task": "geometry_region_box_upright"
+  },
+  {
+    "index": 768,
+    "rank": 5,
+    "path": "tolerance/panda/geometry_region_box_upright/geometry_region_box_upright/episode_0041_seed_41",
+    "random": [
+      8,
+      47,
+      125,
+      127
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370768,
+    "source": 1,
+    "task": "geometry_region_box_upright"
+  },
+  {
+    "index": 545,
+    "rank": 6,
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0033_seed_33",
+    "random": [
+      2,
+      40,
+      72,
+      131
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370545,
+    "source": 0,
+    "task": "geometry_region_cylinder_lying"
+  },
+  {
+    "index": 556,
+    "rank": 0,
+    "path": "nominal/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0045_seed_45",
+    "random": [
+      6,
+      15,
+      71,
+      129
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370556,
+    "source": 0,
+    "task": "geometry_region_cylinder_lying"
+  },
+  {
+    "index": 773,
+    "rank": 1,
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0012_seed_12",
+    "random": [
+      51,
+      131,
+      136,
+      145
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370773,
+    "source": 1,
+    "task": "geometry_region_cylinder_lying"
+  },
+  {
+    "index": 772,
+    "rank": 2,
+    "path": "tolerance/panda/geometry_region_cylinder_lying/geometry_region_cylinder_lying/episode_0010_seed_10",
+    "random": [
+      27,
+      136,
+      160,
+      171
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370772,
+    "source": 1,
+    "task": "geometry_region_cylinder_lying"
+  },
+  {
+    "index": 150,
+    "rank": 3,
+    "path": "nominal/panda/button/press_button/episode_0039_seed_39",
+    "random": [
+      0,
+      14,
+      23,
+      60
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370150,
+    "source": 0,
+    "task": "press_button"
+  },
+  {
+    "index": 145,
+    "rank": 4,
+    "path": "nominal/panda/button/press_button/episode_0032_seed_32",
+    "random": [
+      29,
+      38,
+      43,
+      50
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370145,
+    "source": 0,
+    "task": "press_button"
+  },
+  {
+    "index": 677,
+    "rank": 5,
+    "path": "tolerance/panda/button/press_button/episode_0036_seed_36",
+    "random": [
+      8,
+      26,
+      28,
+      43
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370677,
+    "source": 1,
+    "task": "press_button"
+  },
+  {
+    "index": 674,
+    "rank": 6,
+    "path": "tolerance/panda/button/press_button/episode_0015_seed_15",
+    "random": [
+      12,
+      33,
+      39,
+      59
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370674,
+    "source": 1,
+    "task": "press_button"
+  },
+  {
+    "index": 571,
+    "rank": 0,
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0015_seed_15",
+    "random": [
+      16,
+      28,
+      43,
+      55
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370571,
+    "source": 0,
+    "task": "rotate_knob"
+  },
+  {
+    "index": 582,
+    "rank": 1,
+    "path": "nominal/panda/rotate_knob/rotate_knob/episode_0029_seed_29",
+    "random": [
+      1,
+      75,
+      76,
+      126
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370582,
+    "source": 0,
+    "task": "rotate_knob"
+  },
+  {
+    "index": 783,
+    "rank": 2,
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0006_seed_6",
+    "random": [
+      9,
+      13,
+      91,
+      97
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370783,
+    "source": 1,
+    "task": "rotate_knob"
+  },
+  {
+    "index": 789,
+    "rank": 3,
+    "path": "tolerance/panda/rotate_knob/rotate_knob/episode_0035_seed_35",
+    "random": [
+      40,
+      78,
+      128,
+      131
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370789,
+    "source": 1,
+    "task": "rotate_knob"
+  },
+  {
+    "index": 601,
+    "rank": 4,
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0001_seed_1",
+    "random": [
+      60,
+      66,
+      76,
+      104
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370601,
+    "source": 0,
+    "task": "wipe_whiteboard"
+  },
+  {
+    "index": 634,
+    "rank": 5,
+    "path": "nominal/panda/whiteboard/wipe_whiteboard/episode_0040_seed_40",
+    "random": [
+      113,
+      157,
+      166,
+      183
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370634,
+    "source": 0,
+    "task": "wipe_whiteboard"
+  },
+  {
+    "index": 791,
+    "rank": 6,
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0019_seed_19",
+    "random": [
+      15,
+      32,
+      64,
+      72
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370791,
+    "source": 1,
+    "task": "wipe_whiteboard"
+  },
+  {
+    "index": 796,
+    "rank": 0,
+    "path": "tolerance/panda/whiteboard/wipe_whiteboard/episode_0042_seed_42",
+    "random": [
+      58,
+      126,
+      130,
+      163
+    ],
+    "early": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "noise_seed": 370796,
+    "source": 1,
+    "task": "wipe_whiteboard"
+  }
+]

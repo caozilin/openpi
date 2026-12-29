@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1180" viewBox="0 0 1720 1180">
+<title>LaWAM 动作流与双 Token Flow Matching 架构对照</title>
+<desc>两条流共享同一 DiT。动作读动作，容差读动作和容差，预测结果按控制步对齐。</desc>
+<rect x="0" y="0" width="1720" height="1180" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="44" y="60" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="42" text-anchor="start" fill="#142D45">LaWAM  |  从单动作流到双 Token Flow Matching</text>
+<text x="46" y="102" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="23" text-anchor="start" fill="#415C73">双视角 + 语言指令     /     Panda  ·  10 Hz     /     每次预测 8 步，执行前 5 步后重规划</text>
+<rect x="1215" y="78" width="20" height="20" rx="5" fill="#20599F" stroke="none" stroke-width="2"/>
+<text x="1246" y="97" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#142D45">动作</text>
+<rect x="1340" y="78" width="20" height="20" rx="5" fill="#B64320" stroke="none" stroke-width="2"/>
+<text x="1371" y="97" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#142D45">新增容差</text>
+<rect x="1517" y="78" width="20" height="20" rx="5" fill="#006D65" stroke="none" stroke-width="2"/>
+<text x="1548" y="97" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#142D45">共享网络</text>
+<rect x="37" y="128" width="465" height="876" rx="22" fill="white" stroke="#CBD9E2" stroke-width="2"/>
+<rect x="524" y="128" width="1158" height="876" rx="22" fill="white" stroke="#CBD9E2" stroke-width="2"/>
+<text x="66" y="174" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="29" text-anchor="start" fill="#142D45">A    原版  Action7</text>
+<text x="555" y="174" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="29" text-anchor="start" fill="#142D45">B    改版  Action7 + Tolerance Tokens</text>
+<rect x="58" y="197" width="423" height="62" rx="10" fill="#F3F7FA" stroke="#CBD9E2" stroke-width="2"/>
+<text x="269.5" y="237" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#415C73">当前视觉  ·  预测未来视觉  ·  VLM</text>
+<path d="M71 259 V615 H103" stroke="#415C73" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none" stroke-dasharray="7 6"/>
+<path d="M110 615 l-12 -7 v14 Z" fill="#415C73"/>
+<rect x="548" y="197" width="786" height="62" rx="10" fill="#F3F7FA" stroke="#CBD9E2" stroke-width="2"/>
+<text x="941.0" y="237" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#415C73">原有世界模型条件不变   /   当前视觉  ·  预测未来视觉  ·  VLM</text>
+<path d="M561 259 V615 H588" stroke="#415C73" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none" stroke-dasharray="7 6"/>
+<path d="M595 615 l-12 -7 v14 Z" fill="#415C73"/>
+<text x="283" y="307" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#20599F">带噪动作</text>
+<path d="M283 321 V342" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M283 349 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="128.0" y="350" width="310" height="76" rx="12" fill="#EAF2FE" stroke="#20599F" stroke-width="1.8"/>
+<text x="283" y="382" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#20599F">原动作编码器</text>
+<text x="283" y="410" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#20599F">保留 32 维内部投影</text>
+<path d="M283 426 V450" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M283 457 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="132" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="149.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A1</text>
+<rect x="170" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="187.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A2</text>
+<rect x="208" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="225.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A3</text>
+<rect x="246" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="263.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A4</text>
+<rect x="284" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="301.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A5</text>
+<rect x="322" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="339.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A6</text>
+<rect x="360" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="377.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A7</text>
+<rect x="398" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="415.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A8</text>
+<path d="M283 501 V531" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M283 538 l-7 -12 h14 Z" fill="#20599F"/>
+<path d="M283 704 V733" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M283 740 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="128.0" y="742" width="310" height="76" rx="12" fill="#EAF2FE" stroke="#20599F" stroke-width="1.8"/>
+<text x="283" y="774" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#20599F">原动作解码器</text>
+<text x="283" y="802" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#20599F">动作速度场</text>
+<path d="M283 818 V847" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M283 854 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="128" y="856" width="310" height="84" rx="12" fill="#20599F" stroke="none" stroke-width="2"/>
+<text x="283" y="892" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="white">actions   [8, 7]</text>
+<text x="283" y="922" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="18" text-anchor="middle" fill="white">位移、旋转、夹爪</text>
+<text x="766" y="307" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#20599F">带噪动作</text>
+<path d="M766 321 V342" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M766 349 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="611.0" y="350" width="310" height="76" rx="12" fill="#EAF2FE" stroke="#20599F" stroke-width="1.8"/>
+<text x="766" y="382" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#20599F">原动作编码器</text>
+<text x="766" y="410" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#20599F">保留 32 维内部投影</text>
+<path d="M766 426 V450" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M766 457 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="615" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="632.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A1</text>
+<rect x="653" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="670.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A2</text>
+<rect x="691" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="708.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A3</text>
+<rect x="729" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="746.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A4</text>
+<rect x="767" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="784.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A5</text>
+<rect x="805" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="822.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A6</text>
+<rect x="843" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="860.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A7</text>
+<rect x="881" y="459" width="35" height="42" rx="6" fill="#EAF2FE" stroke="#20599F" stroke-width="1.6"/>
+<text x="898.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#20599F">A8</text>
+<path d="M766 501 V531" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M766 538 l-7 -12 h14 Z" fill="#20599F"/>
+<path d="M766 704 V733" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M766 740 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="611.0" y="742" width="310" height="76" rx="12" fill="#EAF2FE" stroke="#20599F" stroke-width="1.8"/>
+<text x="766" y="774" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#20599F">原动作解码器</text>
+<text x="766" y="802" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#20599F">动作速度场</text>
+<path d="M766 818 V847" stroke="#20599F" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M766 854 l-7 -12 h14 Z" fill="#20599F"/>
+<rect x="611" y="856" width="310" height="84" rx="12" fill="#20599F" stroke="none" stroke-width="2"/>
+<text x="766" y="892" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="white">actions   [8, 7]</text>
+<text x="766" y="922" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="18" text-anchor="middle" fill="white">位移、旋转、夹爪</text>
+<text x="1162" y="307" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#B64320">带噪容差</text>
+<path d="M1162 321 V342" stroke="#B64320" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M1162 349 l-7 -12 h14 Z" fill="#B64320"/>
+<rect x="1007.0" y="350" width="310" height="76" rx="12" fill="#FFEBDE" stroke="#B64320" stroke-width="1.8"/>
+<text x="1162" y="382" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#B64320">独立容差编码器</text>
+<text x="1162" y="410" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#B64320">六向幅值 → 隐藏特征</text>
+<path d="M1162 426 V450" stroke="#B64320" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M1162 457 l-7 -12 h14 Z" fill="#B64320"/>
+<rect x="1011" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1028.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T1</text>
+<rect x="1049" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1066.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T2</text>
+<rect x="1087" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1104.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T3</text>
+<rect x="1125" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1142.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T4</text>
+<rect x="1163" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1180.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T5</text>
+<rect x="1201" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1218.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T6</text>
+<rect x="1239" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1256.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T7</text>
+<rect x="1277" y="459" width="35" height="42" rx="6" fill="#FFEBDE" stroke="#B64320" stroke-width="1.6"/>
+<text x="1294.5" y="487" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#B64320">T8</text>
+<path d="M1162 501 V531" stroke="#B64320" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M1162 538 l-7 -12 h14 Z" fill="#B64320"/>
+<path d="M1162 704 V733" stroke="#B64320" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M1162 740 l-7 -12 h14 Z" fill="#B64320"/>
+<rect x="1007.0" y="742" width="310" height="76" rx="12" fill="#FFEBDE" stroke="#B64320" stroke-width="1.8"/>
+<text x="1162" y="774" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#B64320">独立容差解码器</text>
+<text x="1162" y="802" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#B64320">容差速度场</text>
+<path d="M1162 818 V847" stroke="#B64320" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M1162 854 l-7 -12 h14 Z" fill="#B64320"/>
+<rect x="1007" y="856" width="310" height="84" rx="12" fill="#B64320" stroke="none" stroke-width="2"/>
+<text x="1162" y="892" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="white">rotation_tolerance   [8, 6]</text>
+<text x="1162" y="922" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="18" text-anchor="middle" fill="white">三个旋转轴的正负边界 · rad</text>
+<rect x="110" y="539" width="346" height="165" rx="14" fill="#DDF5EF" stroke="#006D65" stroke-width="2"/>
+<text x="283" y="587" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="28" text-anchor="middle" fill="#006D65">Action DiT</text>
+<text x="283" y="633" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="22" text-anchor="middle" fill="#006D65">动作 Token 互相可见</text>
+<text x="283" y="667" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="20" text-anchor="middle" fill="#006D65">交叉注意力读取视觉与语言</text>
+<rect x="595" y="539" width="738" height="165" rx="14" fill="#DDF5EF" stroke="#006D65" stroke-width="2"/>
+<text x="964" y="581" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#006D65">同一个 Action DiT  ·  每层自注意力使用分块掩码</text>
+<rect x="648" y="607" width="236" height="60" rx="10" fill="white" stroke="#20599F" stroke-width="2"/>
+<text x="766" y="646" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#20599F">A  只读 A</text>
+<rect x="1044" y="607" width="236" height="60" rx="10" fill="white" stroke="#B64320" stroke-width="2"/>
+<text x="1162" y="646" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#B64320">T  读取 A 和 T</text>
+<path d="M885 637 H1034" stroke="#006D65" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M1043 637 l-12 -7 v14 Z" fill="#006D65"/>
+<text x="964" y="623" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#006D65">信息流</text>
+<text x="964" y="693" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#006D65">共享条件与时间编码，分别预测两个速度场</text>
+<text x="278" y="981" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#415C73">欧拉积分后取有效的 7 个通道</text>
+<text x="964" y="981" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="20" text-anchor="middle" fill="#415C73">两条流同步欧拉积分   /   同一步的动作与容差一起交给控制器</text>
+<path d="M1358 201 V962" stroke="#CBD9E2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="1514" y="234" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#142D45">注意力可见性</text>
+<text x="1514" y="270" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#415C73">行查询，列提供信息</text>
+<text x="1485" y="327" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#20599F">A</text>
+<text x="1588" y="327" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#B64320">T</text>
+<text x="1400" y="395" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#20599F">A</text>
+<rect x="1438" y="343" width="94" height="79" rx="10" fill="#DDF5EF" stroke="none" stroke-width="2"/>
+<text x="1485" y="392" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#006D65">可见</text>
+<rect x="1541" y="343" width="94" height="79" rx="10" fill="#FEF1ED" stroke="none" stroke-width="2"/>
+<text x="1588" y="392" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#B64320">屏蔽</text>
+<text x="1400" y="483" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#B64320">T</text>
+<rect x="1438" y="431" width="94" height="79" rx="10" fill="#DDF5EF" stroke="none" stroke-width="2"/>
+<text x="1485" y="480" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#006D65">可见</text>
+<rect x="1541" y="431" width="94" height="79" rx="10" fill="#DDF5EF" stroke="none" stroke-width="2"/>
+<text x="1588" y="480" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#006D65">可见</text>
+<text x="1514" y="554" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#B64320">A 无法读取 T</text>
+<text x="1514" y="593" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="19" text-anchor="middle" fill="#415C73">前缀同样屏蔽 T</text>
+<path d="M1386 635 H1640" stroke="#CBD9E2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="1514" y="687" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#142D45">同一控制步</text>
+<text x="1514" y="728" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="20" text-anchor="middle" fill="#415C73">A₁ 与 T₁ 时间对齐</text>
+<text x="1514" y="772" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="21" text-anchor="middle" fill="#415C73">独立高斯噪声</text>
+<text x="1514" y="811" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="21" text-anchor="middle" fill="#415C73">共享流时间 τ</text>
+<path d="M1386 855 H1640" stroke="#CBD9E2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="1514" y="903" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#142D45">8 + 8 个有效 Token</text>
+<text x="1514" y="941" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="20" text-anchor="middle" fill="#415C73">原动作维度保持 7</text>
+<rect x="37" y="1027" width="1645" height="124" rx="18" fill="#F3F7FA" stroke="none" stroke-width="2"/>
+<text x="67" y="1075" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#006D65">冻结训练</text>
+<text x="217" y="1075" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="23" text-anchor="start" fill="#142D45">只更新橙色编码器和解码器。原动作模型保持冻结，容差损失仍通过 DiT 回传到容差编码器。</text>
+<text x="67" y="1120" font-family="Noto Sans SC, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#006D65">联合训练</text>
+<text x="217" y="1120" font-family="Noto Sans SC, sans-serif" font-weight="400" font-size="23" text-anchor="start" fill="#142D45">动作损失 + λ × 容差损失 + 原世界模型损失。单向掩码限制前向读取，共享参数仍会收到容差梯度。</text>
+</svg>

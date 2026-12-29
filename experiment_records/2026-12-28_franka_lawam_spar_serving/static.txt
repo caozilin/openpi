@@ -1,0 +1,16 @@
+11 client files byte-identical
+All checks passed!
+7 files already formatted
+## main...origin/main
+ M docs/teleop_dashboard.md
+ M src/client/openpi_protocol.py
+ M src/client/websocket_client_policy.py
+ M src/data_collection/key_control.py
+ M src/data_collection/policy_inference.py
+ M src/data_collection/rollout_archive.py
+ M src/static/teleop/app.js
+ M src/static/teleop/index.html
+ M src/teleop_dashboard/server.py
+?? src/data_collection/waypoint_executor.py
+?? tests/test_waypoint_executor.py
+node --check and git diff --check passed

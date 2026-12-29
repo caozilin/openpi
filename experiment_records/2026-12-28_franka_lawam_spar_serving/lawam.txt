@@ -1,0 +1,17 @@
+....................................                                     [100%]
+=============================== warnings summary ===============================
+examples/lawam_tasktol/test_dual_flow.py: 5 warnings
+examples/lawam_tasktol/test_policy.py: 4 warnings
+examples/lawam_tasktol/test_serve_real.py: 3 warnings
+examples/lawam_tasktol/test_ttc.py: 6 warnings
+  /media/czl/sata/franka_my_code/LaWAM/starVLA/model/framework/vlas/cross_attention_dit.py:293: FutureWarning: Accessing config attribute `output_dim` directly via 'AlternateVLDiT' object attribute is deprecated. Please access 'output_dim' over 'AlternateVLDiT's config object instead, e.g. 'unet.config.output_dim'.
+    self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+
+examples/lawam_tasktol/test_dual_flow.py::test_action_parity_and_guidance[False-2-1.0]
+examples/lawam_tasktol/test_dual_flow.py::test_action_parity_and_guidance[False-0-1.6]
+examples/lawam_tasktol/test_ttc.py::test_each_euler_step_and_cfg[False-0]
+  /media/czl/sata/franka_my_code/LaWAM/starVLA/model/framework/vlas/cross_attention_dit.py:293: FutureWarning: Accessing config attribute `output_dim` directly via 'DiT' object attribute is deprecated. Please access 'output_dim' over 'DiT's config object instead, e.g. 'unet.config.output_dim'.
+    self.proj_out_2 = nn.Linear(self.inner_dim, self.output_dim)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+36 passed, 21 warnings in 6.57s

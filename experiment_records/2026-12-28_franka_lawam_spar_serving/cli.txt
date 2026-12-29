@@ -1,0 +1,63 @@
+spar_tasktol.serve_real
+usage: serve_real.py [-h] [--backend-port BACKEND_PORT] [--port PORT]
+
+Bridge one local Panda V6 engine to the Franka WebSocket client.
+
+options:
+  -h, --help            show this help message and exit
+  --backend-port BACKEND_PORT
+  --port PORT
+lawam_tasktol.serve_real
+usage: serve_real.py [-h] [--dual DUAL] [--action7 ACTION7] --stats STATS
+                     [--release RELEASE] [--port PORT]
+
+Serve a Panda LaWAM Action7 or dual-token checkpoint with physical OpenPI
+actions.
+
+options:
+  -h, --help         show this help message and exit
+  --dual DUAL        Dual-token checkpoint directory
+  --action7 ACTION7  Standalone weights or parent of a frozen tolerance head
+  --stats STATS      Training Action7 q01/q99 JSON
+  --release RELEASE  Real training manifest. Omit for offline-only serving
+  --port PORT
+franka.release_hashes
+usage: release_hashes.py [-h] {spar,lawam} ...
+
+Compute content fingerprints. Training provenance is supplied separately by
+the training run.
+
+positional arguments:
+  {spar,lawam}
+
+options:
+  -h, --help    show this help message and exit
+spar_tasktol.backend
+usage: backend.py [-h] --port PORT --model MODEL [--max-num-seqs MAX_NUM_SEQS]
+                  [--gpu-util GPU_UTIL] [--max-model-len MAX_MODEL_LEN]
+                  [--max-num-batched-tokens MAX_NUM_BATCHED_TOKENS]
+                  [--max-new-tokens MAX_NEW_TOKENS]
+                  [--mm-cache-gb MM_CACHE_GB] [--mm-uuids]
+                  [--spec-method {none,suffix,ngram}]
+                  [--spec-tokens SPEC_TOKENS]
+                  [--prompt-lookup-max PROMPT_LOOKUP_MAX]
+                  [--kv-dtype {auto,fp8}] [--checkpoint-step CHECKPOINT_STEP]
+                  [--omit-state]
+
+options:
+  -h, --help            show this help message and exit
+  --port PORT
+  --model MODEL
+  --max-num-seqs MAX_NUM_SEQS
+  --gpu-util GPU_UTIL
+  --max-model-len MAX_MODEL_LEN
+  --max-num-batched-tokens MAX_NUM_BATCHED_TOKENS
+  --max-new-tokens MAX_NEW_TOKENS
+  --mm-cache-gb MM_CACHE_GB
+  --mm-uuids
+  --spec-method {none,suffix,ngram}
+  --spec-tokens SPEC_TOKENS
+  --prompt-lookup-max PROMPT_LOOKUP_MAX
+  --kv-dtype {auto,fp8}
+  --checkpoint-step CHECKPOINT_STEP
+  --omit-state
