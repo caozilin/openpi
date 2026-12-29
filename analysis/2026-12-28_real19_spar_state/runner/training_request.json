@@ -1,0 +1,62 @@
+{
+ "base": "manyuan97/SPAR-9B-CoSFT",
+ "base_revision": "3e02a671e422dd51a1d6ec1977de510913034004",
+ "base_local_path": "/root/czl/SPAR-9B-CoSFT",
+ "base_safetensors_sha256": "1364961e0054bac9478e76a36c7b488c8a07d64f507638d996f90ff1dc1e54d4",
+ "experiment": "TaskTol_real_1228_19x20_SPAR_state_v6_tol_6733_full_8xA800_bs16_800",
+ "kind": "spar",
+ "batch": 16,
+ "microbatch_per_gpu": 1,
+ "gradient_accumulation_steps": 2,
+ "expected_device_count": 8,
+ "seed": 42,
+ "model": "SPAR-9B-CoSFT",
+ "fsdp_devices": 8,
+ "num_train_steps": 800,
+ "save_interval": 100,
+ "sampling_percent": [
+  67,
+  33
+ ],
+ "optimizer": "AdamW FP32, clip 1, wd 0, betas 0.9/0.999",
+ "lr_schedule": {
+  "language": 2e-06,
+  "vision": 5e-07,
+  "warmup": 67,
+  "decay": "cosine",
+  "minimum_ratio": 0.1
+ },
+ "dataset_remote_path": "/root/czl/runs/real19_pair_ttc_20261228/spar/state_view",
+ "labels_sha256": "25dd531a595c81a551a8ffb700f32cbc672630bc832a51703bfbd47122c9ea72",
+ "plan_sha256": "e452f5bd242f98505f52a42e77d11e681d236be0ea9d30c3c134610a10db29c2",
+ "prompt_schema": "panda16_spar_nominal_delta_v6_cubic_tol",
+ "sources": [
+  304,
+  76
+ ],
+ "draws": [
+  8576,
+  4224
+ ],
+ "epochs": null,
+ "turns": 9592,
+ "method": "full",
+ "dtype": "BF16, FP32 master",
+ "fsdp_version": 2,
+ "geometry": "OFF measured TCP at original frame a to OFF measured TCP at b. Accumulate decoded deltas from previous nominal.",
+ "events": "Original gripper commands on frame a. Grasp predicts EXEC, release predicts next APP or strict zeros.",
+ "observation": "Matched original RGB, measured TCP, finger width. The 76 paired real replays replace observations only.",
+ "bounds": "1228 v2, negative then positive, rx/ry/rz, nonnegative radii, floor 0.01 rad",
+ "max_turns": 66,
+ "max_tokens": 46015,
+ "activation_checkpoint_group": 3,
+ "retain_inference": [
+  500,
+  600,
+  700,
+  800
+ ],
+ "restart": "single latest verified 8-shard FP32 cache, volatile",
+ "protocol": "no real robot execution",
+ "preflight": "ordinary, longest 16, ordinary; discarded"
+}

@@ -1,0 +1,8124 @@
+{
+ "episodes": [
+  {
+   "episode": 0,
+   "id": "apple_banana/epo_1",
+   "turns": 44,
+   "images": 88,
+   "assistant_tokens": 6225,
+   "total_tokens": 30908,
+   "max_answer": 154,
+   "last_with_512": 31300,
+   "all_answers_512": 47211,
+   "events": [
+    87,
+    146,
+    235,
+    321
+   ],
+   "peaks": [
+    0.3390948592725135,
+    0.0024531342852190823,
+    7.952414727615756,
+    0.4019948758116871
+   ]
+  },
+  {
+   "episode": 1,
+   "id": "apple_banana/epo_2",
+   "turns": 49,
+   "images": 98,
+   "assistant_tokens": 6880,
+   "total_tokens": 34365,
+   "max_answer": 160,
+   "last_with_512": 34768,
+   "all_answers_512": 52573,
+   "events": [
+    113,
+    176,
+    281,
+    350
+   ],
+   "peaks": [
+    0.3612017795731862,
+    0.003900156347375922,
+    7.8322793617184026,
+    0.5470811211865837
+   ]
+  },
+  {
+   "episode": 2,
+   "id": "apple_banana/epo_3",
+   "turns": 46,
+   "images": 92,
+   "assistant_tokens": 6314,
+   "total_tokens": 32034,
+   "max_answer": 149,
+   "last_with_512": 32426,
+   "all_answers_512": 49272,
+   "events": [
+    89,
+    165,
+    244,
+    309
+   ],
+   "peaks": [
+    0.3638872418573176,
+    0.003414498832389,
+    7.965958824899863,
+    0.2890225433568444
+   ]
+  },
+  {
+   "episode": 3,
+   "id": "apple_banana/epo_4",
+   "turns": 49,
+   "images": 98,
+   "assistant_tokens": 6943,
+   "total_tokens": 34362,
+   "max_answer": 153,
+   "last_with_512": 34758,
+   "all_answers_512": 52507,
+   "events": [
+    75,
+    154,
+    225,
+    341
+   ],
+   "peaks": [
+    0.2542629754346111,
+    0.003127252850557104,
+    7.990957389449652,
+    0.468030826366675
+   ]
+  },
+  {
+   "episode": 4,
+   "id": "apple_banana/epo_5",
+   "turns": 48,
+   "images": 96,
+   "assistant_tokens": 6740,
+   "total_tokens": 33568,
+   "max_answer": 154,
+   "last_with_512": 33967,
+   "all_answers_512": 51404,
+   "events": [
+    73,
+    133,
+    211,
+    284
+   ],
+   "peaks": [
+    0.4070990014448283,
+    0.003746094725954381,
+    7.9751238234901365,
+    0.3942429037176409
+   ]
+  },
+  {
+   "episode": 5,
+   "id": "apple_banana/epo_6",
+   "turns": 41,
+   "images": 82,
+   "assistant_tokens": 5830,
+   "total_tokens": 28852,
+   "max_answer": 160,
+   "last_with_512": 29247,
+   "all_answers_512": 44014,
+   "events": [
+    54,
+    111,
+    183,
+    256
+   ],
+   "peaks": [
+    0.18948133040067427,
+    0.00396016599575721,
+    7.93456363009334,
+    0.39602282466409006
+   ]
+  },
+  {
+   "episode": 6,
+   "id": "apple_banana/epo_7",
+   "turns": 39,
+   "images": 78,
+   "assistant_tokens": 5515,
+   "total_tokens": 27346,
+   "max_answer": 153,
+   "last_with_512": 27738,
+   "all_answers_512": 41799,
+   "events": [
+    62,
+    112,
+    195,
+    266
+   ],
+   "peaks": [
+    0.20001494490637642,
+    0.0032683536686806433,
+    7.957694389708614,
+    0.14410376142478523
+   ]
+  },
+  {
+   "episode": 7,
+   "id": "apple_banana/epo_8",
+   "turns": 44,
+   "images": 88,
+   "assistant_tokens": 6227,
+   "total_tokens": 30826,
+   "max_answer": 152,
+   "last_with_512": 31229,
+   "all_answers_512": 47127,
+   "events": [
+    64,
+    114,
+    195,
+    255
+   ],
+   "peaks": [
+    0.37600368805664397,
+    0.0032086233588991433,
+    7.9661534004813115,
+    0.3910638019968201
+   ]
+  },
+  {
+   "episode": 8,
+   "id": "apple_banana/epo_9",
+   "turns": 43,
+   "images": 86,
+   "assistant_tokens": 6048,
+   "total_tokens": 30148,
+   "max_answer": 154,
+   "last_with_512": 30544,
+   "all_answers_512": 46116,
+   "events": [
+    61,
+    115,
+    187,
+    254
+   ],
+   "peaks": [
+    0.21750965962540644,
+    0.0060337659995504155,
+    7.940768224800419,
+    0.39507028151685436
+   ]
+  },
+  {
+   "episode": 9,
+   "id": "apple_banana/epo_10",
+   "turns": 39,
+   "images": 78,
+   "assistant_tokens": 5562,
+   "total_tokens": 27418,
+   "max_answer": 152,
+   "last_with_512": 27810,
+   "all_answers_512": 41824,
+   "events": [
+    66,
+    128,
+    197,
+    277
+   ],
+   "peaks": [
+    0.34617884671160526,
+    0.004590330166607547,
+    7.983263743607622,
+    0.39100511721618686
+   ]
+  },
+  {
+   "episode": 10,
+   "id": "apple_banana/epo_11",
+   "turns": 44,
+   "images": 88,
+   "assistant_tokens": 6046,
+   "total_tokens": 30689,
+   "max_answer": 154,
+   "last_with_512": 31085,
+   "all_answers_512": 47171,
+   "events": [
+    61,
+    110,
+    178,
+    245
+   ],
+   "peaks": [
+    0.6556020621183415,
+    0.0027564975065540002,
+    7.9421281782655715,
+    0.39017747268317565
+   ]
+  },
+  {
+   "episode": 11,
+   "id": "apple_banana/epo_12",
+   "turns": 42,
+   "images": 84,
+   "assistant_tokens": 5904,
+   "total_tokens": 29409,
+   "max_answer": 161,
+   "last_with_512": 29808,
+   "all_answers_512": 45009,
+   "events": [
+    70,
+    120,
+    204,
+    261
+   ],
+   "peaks": [
+    0.2987078328587724,
+    0.0027089214630827488,
+    7.837250793486195,
+    0.3910113617863397
+   ]
+  },
+  {
+   "episode": 12,
+   "id": "apple_banana/epo_13",
+   "turns": 47,
+   "images": 94,
+   "assistant_tokens": 6678,
+   "total_tokens": 32904,
+   "max_answer": 160,
+   "last_with_512": 33299,
+   "all_answers_512": 50290,
+   "events": [
+    79,
+    130,
+    206,
+    262
+   ],
+   "peaks": [
+    0.5290534644841283,
+    0.004440832417771549,
+    7.960778856368264,
+    0.3850107415293299
+   ]
+  },
+  {
+   "episode": 13,
+   "id": "apple_banana/epo_14",
+   "turns": 48,
+   "images": 96,
+   "assistant_tokens": 6642,
+   "total_tokens": 33438,
+   "max_answer": 155,
+   "last_with_512": 33837,
+   "all_answers_512": 51372,
+   "events": [
+    90,
+    148,
+    231,
+    279
+   ],
+   "peaks": [
+    0.21092151117713162,
+    0.002781326384658738,
+    7.938343655952419,
+    0.3960088529936438
+   ]
+  },
+  {
+   "episode": 14,
+   "id": "apple_banana/epo_15",
+   "turns": 43,
+   "images": 86,
+   "assistant_tokens": 5999,
+   "total_tokens": 30097,
+   "max_answer": 153,
+   "last_with_512": 30496,
+   "all_answers_512": 46114,
+   "events": [
+    74,
+    120,
+    199,
+    254
+   ],
+   "peaks": [
+    0.34695757327523574,
+    0.0037841093214249235,
+    7.981265563806284,
+    0.39401273305630163
+   ]
+  },
+  {
+   "episode": 15,
+   "id": "apple_banana/epo_16",
+   "turns": 42,
+   "images": 84,
+   "assistant_tokens": 5926,
+   "total_tokens": 29456,
+   "max_answer": 152,
+   "last_with_512": 29859,
+   "all_answers_512": 45034,
+   "events": [
+    66,
+    124,
+    204,
+    256
+   ],
+   "peaks": [
+    0.36707961742187606,
+    0.004777650223748128,
+    7.9246703401466485,
+    0.41502989247978916
+   ]
+  },
+  {
+   "episode": 16,
+   "id": "apple_banana/epo_17",
+   "turns": 36,
+   "images": 72,
+   "assistant_tokens": 5078,
+   "total_tokens": 25275,
+   "max_answer": 161,
+   "last_with_512": 25673,
+   "all_answers_512": 38629,
+   "events": [
+    40,
+    76,
+    140,
+    203
+   ],
+   "peaks": [
+    0.211081112055878,
+    0.002861840732625279,
+    7.794465985556675,
+    0.3910012624370105
+   ]
+  },
+  {
+   "episode": 17,
+   "id": "apple_banana/epo_18",
+   "turns": 35,
+   "images": 70,
+   "assistant_tokens": 4836,
+   "total_tokens": 24473,
+   "max_answer": 152,
+   "last_with_512": 24865,
+   "all_answers_512": 37557,
+   "events": [
+    37,
+    77,
+    152,
+    197
+   ],
+   "peaks": [
+    0.3750341179255114,
+    0.002220358548703126,
+    7.8841930468501324,
+    0.10101106610658793
+   ]
+  },
+  {
+   "episode": 18,
+   "id": "apple_banana/epo_19",
+   "turns": 40,
+   "images": 80,
+   "assistant_tokens": 5588,
+   "total_tokens": 27969,
+   "max_answer": 154,
+   "last_with_512": 28364,
+   "all_answers_512": 42861,
+   "events": [
+    69,
+    111,
+    181,
+    235
+   ],
+   "peaks": [
+    0.4078988041640081,
+    0.0032356701543994797,
+    7.860445280007994,
+    0.2880624155913279
+   ]
+  },
+  {
+   "episode": 19,
+   "id": "apple_banana/epo_20",
+   "turns": 38,
+   "images": 76,
+   "assistant_tokens": 5339,
+   "total_tokens": 26656,
+   "max_answer": 152,
+   "last_with_512": 27052,
+   "all_answers_512": 40773,
+   "events": [
+    58,
+    112,
+    190,
+    246
+   ],
+   "peaks": [
+    0.3145534646346404,
+    0.003994396297002797,
+    7.8774742144928664,
+    0.4412108749193266
+   ]
+  },
+  {
+   "episode": 20,
+   "id": "ball_lid/epo_3",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3483,
+   "total_tokens": 18058,
+   "max_answer": 140,
+   "last_with_512": 18454,
+   "all_answers_512": 27887,
+   "events": [
+    63,
+    161
+   ],
+   "peaks": [
+    0.3799383114090493,
+    0.002112349186412141,
+    7.988648196034171,
+    0.014820770488479237
+   ]
+  },
+  {
+   "episode": 21,
+   "id": "ball_lid/epo_4",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3179,
+   "total_tokens": 16701,
+   "max_answer": 143,
+   "last_with_512": 17101,
+   "all_answers_512": 25810,
+   "events": [
+    50,
+    159
+   ],
+   "peaks": [
+    0.2799265771054064,
+    0.002034098300576213,
+    7.834066632343642,
+    0.010200905982058818
+   ]
+  },
+  {
+   "episode": 22,
+   "id": "ball_lid/epo_5",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3097,
+   "total_tokens": 16162,
+   "max_answer": 146,
+   "last_with_512": 16561,
+   "all_answers_512": 24841,
+   "events": [
+    50,
+    141
+   ],
+   "peaks": [
+    0.34736036418548677,
+    0.0021414644816934504,
+    7.970909609323142,
+    0.07107658668405788
+   ]
+  },
+  {
+   "episode": 23,
+   "id": "ball_lid/epo_6",
+   "turns": 28,
+   "images": 56,
+   "assistant_tokens": 3807,
+   "total_tokens": 19551,
+   "max_answer": 146,
+   "last_with_512": 19947,
+   "all_answers_512": 30080,
+   "events": [
+    91,
+    200
+   ],
+   "peaks": [
+    0.25265840353342045,
+    0.005392751305097003,
+    7.728298648473675,
+    0.012564448532994975
+   ]
+  },
+  {
+   "episode": 24,
+   "id": "ball_lid/epo_7",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2965,
+   "total_tokens": 15384,
+   "max_answer": 145,
+   "last_with_512": 15787,
+   "all_answers_512": 23683,
+   "events": [
+    71,
+    153
+   ],
+   "peaks": [
+    0.2512572667796518,
+    0.0022452034363756803,
+    7.820415589979859,
+    0.010051436563507543
+   ]
+  },
+  {
+   "episode": 25,
+   "id": "ball_lid/epo_8",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3353,
+   "total_tokens": 17516,
+   "max_answer": 146,
+   "last_with_512": 17912,
+   "all_answers_512": 26963,
+   "events": [
+    45,
+    142
+   ],
+   "peaks": [
+    0.13448357067596786,
+    0.00397436133064796,
+    7.921445575145992,
+    0.012341141880566486
+   ]
+  },
+  {
+   "episode": 26,
+   "id": "ball_lid/epo_9",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3109,
+   "total_tokens": 15988,
+   "max_answer": 145,
+   "last_with_512": 16388,
+   "all_answers_512": 24655,
+   "events": [
+    71,
+    152
+   ],
+   "peaks": [
+    0.18108809496718065,
+    0.0034748852576799573,
+    7.8439084645347545,
+    0.007886271951584624
+   ]
+  },
+  {
+   "episode": 27,
+   "id": "ball_lid/epo_10",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3071,
+   "total_tokens": 16031,
+   "max_answer": 146,
+   "last_with_512": 16430,
+   "all_answers_512": 24736,
+   "events": [
+    53,
+    136
+   ],
+   "peaks": [
+    0.2545346565052983,
+    0.002135632590518666,
+    7.665246245229178,
+    0.009436879058249657
+   ]
+  },
+  {
+   "episode": 28,
+   "id": "ball_lid/epo_11",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2373,
+   "total_tokens": 12512,
+   "max_answer": 146,
+   "last_with_512": 12912,
+   "all_answers_512": 19355,
+   "events": [
+    59,
+    137
+   ],
+   "peaks": [
+    0.14452845617354987,
+    0.002651173539046265,
+    7.95945978066351,
+    0.018106430339149094
+   ]
+  },
+  {
+   "episode": 29,
+   "id": "ball_lid/epo_12",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2551,
+   "total_tokens": 13330,
+   "max_answer": 146,
+   "last_with_512": 13726,
+   "all_answers_512": 20507,
+   "events": [
+    37,
+    110
+   ],
+   "peaks": [
+    0.1450852301024262,
+    0.0018558852053352295,
+    7.886158760765598,
+    0.012877403072987148
+   ]
+  },
+  {
+   "episode": 30,
+   "id": "ball_lid/epo_13",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2829,
+   "total_tokens": 14646,
+   "max_answer": 148,
+   "last_with_512": 15042,
+   "all_answers_512": 22569,
+   "events": [
+    40,
+    115
+   ],
+   "peaks": [
+    0.21423249054164353,
+    0.0021156325772859015,
+    7.886780078080028,
+    0.013786411705710258
+   ]
+  },
+  {
+   "episode": 31,
+   "id": "ball_lid/epo_14",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3111,
+   "total_tokens": 15981,
+   "max_answer": 146,
+   "last_with_512": 16381,
+   "all_answers_512": 24646,
+   "events": [
+    38,
+    141
+   ],
+   "peaks": [
+    0.309533121895738,
+    0.0029931700042342864,
+    7.634094576307003,
+    0.012252969495989448
+   ]
+  },
+  {
+   "episode": 32,
+   "id": "ball_lid/epo_15",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2467,
+   "total_tokens": 13180,
+   "max_answer": 146,
+   "last_with_512": 13576,
+   "all_answers_512": 20441,
+   "events": [
+    37,
+    106
+   ],
+   "peaks": [
+    0.3074411431573177,
+    0.002960962447353657,
+    7.843761852580687,
+    0.012580285508156876
+   ]
+  },
+  {
+   "episode": 33,
+   "id": "ball_lid/epo_16",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2740,
+   "total_tokens": 14485,
+   "max_answer": 146,
+   "last_with_512": 14885,
+   "all_answers_512": 22497,
+   "events": [
+    48,
+    135
+   ],
+   "peaks": [
+    0.17245673534424383,
+    0.0025389127584377726,
+    7.9158701353673075,
+    0.018709403048002397
+   ]
+  },
+  {
+   "episode": 34,
+   "id": "ball_lid/epo_17",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3111,
+   "total_tokens": 16033,
+   "max_answer": 146,
+   "last_with_512": 16429,
+   "all_answers_512": 24698,
+   "events": [
+    49,
+    133
+   ],
+   "peaks": [
+    0.14715324193016655,
+    0.002570938393999407,
+    7.930630491959641,
+    0.016031218876510142
+   ]
+  },
+  {
+   "episode": 35,
+   "id": "ball_lid/epo_18",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2979,
+   "total_tokens": 15379,
+   "max_answer": 146,
+   "last_with_512": 15775,
+   "all_answers_512": 23664,
+   "events": [
+    66,
+    165
+   ],
+   "peaks": [
+    0.14390579171756007,
+    0.0015982563867694328,
+    7.931330279341544,
+    0.01714684771644421
+   ]
+  },
+  {
+   "episode": 36,
+   "id": "ball_lid/epo_19",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3527,
+   "total_tokens": 18225,
+   "max_answer": 146,
+   "last_with_512": 18621,
+   "all_answers_512": 28010,
+   "events": [
+    53,
+    139
+   ],
+   "peaks": [
+    0.3023132721998955,
+    0.0017280345778309546,
+    7.78073261332119,
+    0.03401664204170362
+   ]
+  },
+  {
+   "episode": 37,
+   "id": "ball_lid/epo_20",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2583,
+   "total_tokens": 13283,
+   "max_answer": 146,
+   "last_with_512": 13683,
+   "all_answers_512": 20428,
+   "events": [
+    35,
+    109
+   ],
+   "peaks": [
+    0.2783383024009185,
+    0.0023602044730458467,
+    7.143955486983384,
+    0.012165523087803495
+   ]
+  },
+  {
+   "episode": 38,
+   "id": "ball_lid/epo_21",
+   "turns": 28,
+   "images": 56,
+   "assistant_tokens": 3748,
+   "total_tokens": 19462,
+   "max_answer": 145,
+   "last_with_512": 19857,
+   "all_answers_512": 30050,
+   "events": [
+    79,
+    184
+   ],
+   "peaks": [
+    0.2143961017661546,
+    0.004365926065963847,
+    7.823272972356259,
+    0.016558221790792617
+   ]
+  },
+  {
+   "episode": 39,
+   "id": "ball_lid/epo_22",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2831,
+   "total_tokens": 14703,
+   "max_answer": 146,
+   "last_with_512": 15106,
+   "all_answers_512": 22624,
+   "events": [
+    55,
+    125
+   ],
+   "peaks": [
+    0.18167999481047234,
+    0.001984410370381906,
+    7.742267109832883,
+    0.017968715071861853
+   ]
+  },
+  {
+   "episode": 40,
+   "id": "ball_tray/epo_1",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2353,
+   "total_tokens": 11984,
+   "max_answer": 149,
+   "last_with_512": 12387,
+   "all_answers_512": 18335,
+   "events": [
+    49,
+    99
+   ],
+   "peaks": [
+    0.3004932089202316,
+    0.001778821982829817,
+    7.908381629638267,
+    0.012356988846711107
+   ]
+  },
+  {
+   "episode": 41,
+   "id": "ball_tray/epo_2",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3304,
+   "total_tokens": 16268,
+   "max_answer": 152,
+   "last_with_512": 16671,
+   "all_answers_512": 24740,
+   "events": [
+    53,
+    123
+   ],
+   "peaks": [
+    0.32208085509470286,
+    0.0023472709429486383,
+    7.570191543151335,
+    0.016531939837350827
+   ]
+  },
+  {
+   "episode": 42,
+   "id": "ball_tray/epo_3",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3367,
+   "total_tokens": 16875,
+   "max_answer": 152,
+   "last_with_512": 17288,
+   "all_answers_512": 25796,
+   "events": [
+    49,
+    113
+   ],
+   "peaks": [
+    0.22260042231539762,
+    0.0035476767247057477,
+    7.778592417655012,
+    0.018058709051233798
+   ]
+  },
+  {
+   "episode": 43,
+   "id": "ball_tray/epo_4",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2695,
+   "total_tokens": 13446,
+   "max_answer": 152,
+   "last_with_512": 13846,
+   "all_answers_512": 20479,
+   "events": [
+    50,
+    99
+   ],
+   "peaks": [
+    0.20562253427156285,
+    0.0027359677012320496,
+    7.876001523615901,
+    0.012885581902740043
+   ]
+  },
+  {
+   "episode": 44,
+   "id": "ball_tray/epo_5",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2669,
+   "total_tokens": 13411,
+   "max_answer": 152,
+   "last_with_512": 13824,
+   "all_answers_512": 20470,
+   "events": [
+    48,
+    108
+   ],
+   "peaks": [
+    0.17108977662381933,
+    0.001793541779857943,
+    7.9099115039297345,
+    0.011188684667521822
+   ]
+  },
+  {
+   "episode": 45,
+   "id": "ball_tray/epo_6",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 3111,
+   "total_tokens": 15551,
+   "max_answer": 154,
+   "last_with_512": 15958,
+   "all_answers_512": 23704,
+   "events": [
+    59,
+    115
+   ],
+   "peaks": [
+    0.27177109647904435,
+    0.003391364325743119,
+    7.640857281745291,
+    0.011673884984005997
+   ]
+  },
+  {
+   "episode": 46,
+   "id": "ball_tray/epo_7",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2955,
+   "total_tokens": 14808,
+   "max_answer": 153,
+   "last_with_512": 15211,
+   "all_answers_512": 22605,
+   "events": [
+    51,
+    106
+   ],
+   "peaks": [
+    0.16636360227101002,
+    0.0022555197690329654,
+    7.925029968397595,
+    0.00911736620785502
+   ]
+  },
+  {
+   "episode": 47,
+   "id": "ball_tray/epo_8",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2970,
+   "total_tokens": 14827,
+   "max_answer": 153,
+   "last_with_512": 15230,
+   "all_answers_512": 22609,
+   "events": [
+    44,
+    95
+   ],
+   "peaks": [
+    0.17109022122825743,
+    0.0033795902103329716,
+    7.638618985130755,
+    0.013965760847398775
+   ]
+  },
+  {
+   "episode": 48,
+   "id": "ball_tray/epo_9",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2647,
+   "total_tokens": 13382,
+   "max_answer": 149,
+   "last_with_512": 13774,
+   "all_answers_512": 20463,
+   "events": [
+    51,
+    102
+   ],
+   "peaks": [
+    0.16949986113799273,
+    0.0018051071090039,
+    7.537227607018379,
+    0.010082914466996004
+   ]
+  },
+  {
+   "episode": 49,
+   "id": "ball_tray/epo_10",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3622,
+   "total_tokens": 17732,
+   "max_answer": 154,
+   "last_with_512": 18135,
+   "all_answers_512": 26910,
+   "events": [
+    68,
+    126
+   ],
+   "peaks": [
+    0.38227181585119013,
+    0.0013383567715910148,
+    7.940837487318324,
+    0.014933764044087557
+   ]
+  },
+  {
+   "episode": 50,
+   "id": "ball_tray/epo_11",
+   "turns": 14,
+   "images": 28,
+   "assistant_tokens": 1951,
+   "total_tokens": 9896,
+   "max_answer": 154,
+   "last_with_512": 10299,
+   "all_answers_512": 15113,
+   "events": [
+    41,
+    80
+   ],
+   "peaks": [
+    0.08180266905105467,
+    0.0027788718653484912,
+    7.761030859363981,
+    0.018439077200270954
+   ]
+  },
+  {
+   "episode": 51,
+   "id": "ball_tray/epo_12",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2353,
+   "total_tokens": 12011,
+   "max_answer": 150,
+   "last_with_512": 12424,
+   "all_answers_512": 18362,
+   "events": [
+    35,
+    86
+   ],
+   "peaks": [
+    0.332458714093473,
+    0.003962656855457726,
+    7.9124269348917196,
+    0.014071617682809952
+   ]
+  },
+  {
+   "episode": 52,
+   "id": "ball_tray/epo_13",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2315,
+   "total_tokens": 11414,
+   "max_answer": 161,
+   "last_with_512": 11814,
+   "all_answers_512": 17291,
+   "events": [
+    47,
+    101
+   ],
+   "peaks": [
+    0.2537067586251331,
+    0.0034622866570849305,
+    7.70369391915333,
+    0.017071730170236825
+   ]
+  },
+  {
+   "episode": 53,
+   "id": "ball_tray/epo_14",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2697,
+   "total_tokens": 13432,
+   "max_answer": 161,
+   "last_with_512": 13828,
+   "all_answers_512": 20463,
+   "events": [
+    59,
+    109
+   ],
+   "peaks": [
+    0.22219829689459636,
+    0.0025028496785074435,
+    7.987170963488888,
+    0.009497598709462702
+   ]
+  },
+  {
+   "episode": 54,
+   "id": "ball_tray/epo_15",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2571,
+   "total_tokens": 12765,
+   "max_answer": 154,
+   "last_with_512": 13161,
+   "all_answers_512": 19410,
+   "events": [
+    40,
+    90
+   ],
+   "peaks": [
+    0.11777105788198364,
+    0.003897792920314418,
+    7.700889559005505,
+    0.016311409111805026
+   ]
+  },
+  {
+   "episode": 55,
+   "id": "ball_tray/epo_16",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2713,
+   "total_tokens": 13431,
+   "max_answer": 154,
+   "last_with_512": 13827,
+   "all_answers_512": 20446,
+   "events": [
+    55,
+    104
+   ],
+   "peaks": [
+    0.22338293758581804,
+    0.0031766008081613507,
+    7.973744415266889,
+    0.009702422167776847
+   ]
+  },
+  {
+   "episode": 56,
+   "id": "ball_tray/epo_17",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2725,
+   "total_tokens": 13430,
+   "max_answer": 152,
+   "last_with_512": 13822,
+   "all_answers_512": 20433,
+   "events": [
+    44,
+    91
+   ],
+   "peaks": [
+    0.25197289564344444,
+    0.0017746924749725969,
+    7.774953376065994,
+    0.0165217540731739
+   ]
+  },
+  {
+   "episode": 57,
+   "id": "ball_tray/epo_18",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 3016,
+   "total_tokens": 14881,
+   "max_answer": 153,
+   "last_with_512": 15281,
+   "all_answers_512": 22617,
+   "events": [
+    77,
+    135
+   ],
+   "peaks": [
+    0.28272997190675225,
+    0.0016697415522514388,
+    7.835764161841523,
+    0.009836912055906151
+   ]
+  },
+  {
+   "episode": 58,
+   "id": "ball_tray/epo_19",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3611,
+   "total_tokens": 17671,
+   "max_answer": 152,
+   "last_with_512": 18067,
+   "all_answers_512": 26860,
+   "events": [
+    70,
+    139
+   ],
+   "peaks": [
+    0.27271445280281087,
+    0.0035220895924067846,
+    7.781914931429151,
+    0.012360687591268446
+   ]
+  },
+  {
+   "episode": 59,
+   "id": "ball_tray/epo_20",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2714,
+   "total_tokens": 13446,
+   "max_answer": 152,
+   "last_with_512": 13849,
+   "all_answers_512": 20460,
+   "events": [
+    53,
+    93
+   ],
+   "peaks": [
+    0.3014883279673946,
+    0.0026577286338107745,
+    7.546529003455826,
+    0.013379007600279427
+   ]
+  },
+  {
+   "episode": 60,
+   "id": "blocks/epo_1",
+   "turns": 33,
+   "images": 66,
+   "assistant_tokens": 4189,
+   "total_tokens": 22662,
+   "max_answer": 137,
+   "last_with_512": 23075,
+   "all_answers_512": 35369,
+   "events": [
+    63,
+    130,
+    194,
+    249
+   ],
+   "peaks": [
+    0.39468033497782523,
+    0.002508863491685344,
+    7.841938535846861,
+    0.09214407434694386
+   ]
+  },
+  {
+   "episode": 61,
+   "id": "blocks/epo_2",
+   "turns": 41,
+   "images": 82,
+   "assistant_tokens": 5307,
+   "total_tokens": 28355,
+   "max_answer": 140,
+   "last_with_512": 28768,
+   "all_answers_512": 44040,
+   "events": [
+    37,
+    121,
+    194,
+    279
+   ],
+   "peaks": [
+    0.2676516293361805,
+    0.0016457889164772377,
+    7.950698082558537,
+    0.3630796701769108
+   ]
+  },
+  {
+   "episode": 62,
+   "id": "blocks/epo_3",
+   "turns": 48,
+   "images": 96,
+   "assistant_tokens": 6228,
+   "total_tokens": 33200,
+   "max_answer": 141,
+   "last_with_512": 33603,
+   "all_answers_512": 51548,
+   "events": [
+    61,
+    115,
+    187,
+    255
+   ],
+   "peaks": [
+    0.25214617959068425,
+    0.001963557285288822,
+    7.836261863924659,
+    0.27001154544889105
+   ]
+  },
+  {
+   "episode": 63,
+   "id": "blocks/epo_4",
+   "turns": 54,
+   "images": 108,
+   "assistant_tokens": 6975,
+   "total_tokens": 37235,
+   "max_answer": 143,
+   "last_with_512": 37631,
+   "all_answers_512": 57908,
+   "events": [
+    68,
+    121,
+    223,
+    293
+   ],
+   "peaks": [
+    0.4569990798097385,
+    0.003145908596849674,
+    7.956896379870733,
+    0.15003330625629213
+   ]
+  },
+  {
+   "episode": 64,
+   "id": "blocks/epo_5",
+   "turns": 53,
+   "images": 106,
+   "assistant_tokens": 6783,
+   "total_tokens": 36514,
+   "max_answer": 140,
+   "last_with_512": 36924,
+   "all_answers_512": 56867,
+   "events": [
+    69,
+    130,
+    176,
+    223
+   ],
+   "peaks": [
+    0.2812627618255873,
+    0.0062614627992948,
+    7.793189334284135,
+    0.3623823718592004
+   ]
+  },
+  {
+   "episode": 65,
+   "id": "blocks/epo_6",
+   "turns": 50,
+   "images": 100,
+   "assistant_tokens": 6423,
+   "total_tokens": 34521,
+   "max_answer": 142,
+   "last_with_512": 34931,
+   "all_answers_512": 53698,
+   "events": [
+    74,
+    136,
+    217,
+    281
+   ],
+   "peaks": [
+    0.32769035620221326,
+    0.004419543388671968,
+    7.878515088517631,
+    0.24301817728208117
+   ]
+  },
+  {
+   "episode": 66,
+   "id": "blocks/epo_7",
+   "turns": 51,
+   "images": 102,
+   "assistant_tokens": 6540,
+   "total_tokens": 35142,
+   "max_answer": 143,
+   "last_with_512": 35548,
+   "all_answers_512": 54714,
+   "events": [
+    82,
+    168,
+    247,
+    311
+   ],
+   "peaks": [
+    0.32097775967785863,
+    0.003727031435978646,
+    7.7909370424872515,
+    0.38007306688865383
+   ]
+  },
+  {
+   "episode": 67,
+   "id": "blocks/epo_8",
+   "turns": 46,
+   "images": 92,
+   "assistant_tokens": 5920,
+   "total_tokens": 31810,
+   "max_answer": 140,
+   "last_with_512": 32206,
+   "all_answers_512": 49442,
+   "events": [
+    58,
+    150,
+    222,
+    285
+   ],
+   "peaks": [
+    0.4482171615071906,
+    0.004481752975211021,
+    7.950905608797025,
+    0.23299518637092625
+   ]
+  },
+  {
+   "episode": 68,
+   "id": "blocks/epo_9",
+   "turns": 51,
+   "images": 102,
+   "assistant_tokens": 6405,
+   "total_tokens": 34994,
+   "max_answer": 137,
+   "last_with_512": 35407,
+   "all_answers_512": 54701,
+   "events": [
+    66,
+    139,
+    236,
+    312
+   ],
+   "peaks": [
+    0.38259913318907013,
+    0.004756391688131282,
+    7.833326241131541,
+    0.2571629714393363
+   ]
+  },
+  {
+   "episode": 69,
+   "id": "blocks/epo_10",
+   "turns": 42,
+   "images": 84,
+   "assistant_tokens": 5320,
+   "total_tokens": 28977,
+   "max_answer": 140,
+   "last_with_512": 29377,
+   "all_answers_512": 45161,
+   "events": [
+    46,
+    149,
+    205,
+    280
+   ],
+   "peaks": [
+    0.28908041276295915,
+    0.0031528099755413997,
+    7.921230964944778,
+    0.47116987437429836
+   ]
+  },
+  {
+   "episode": 70,
+   "id": "blocks/epo_11",
+   "turns": 47,
+   "images": 94,
+   "assistant_tokens": 6115,
+   "total_tokens": 32517,
+   "max_answer": 140,
+   "last_with_512": 32917,
+   "all_answers_512": 50466,
+   "events": [
+    53,
+    114,
+    205,
+    302
+   ],
+   "peaks": [
+    0.3630163514657772,
+    0.0037616650172254693,
+    7.9511571484910295,
+    0.20806084906401634
+   ]
+  },
+  {
+   "episode": 71,
+   "id": "blocks/epo_12",
+   "turns": 47,
+   "images": 94,
+   "assistant_tokens": 5909,
+   "total_tokens": 32333,
+   "max_answer": 137,
+   "last_with_512": 32740,
+   "all_answers_512": 50488,
+   "events": [
+    72,
+    122,
+    199,
+    265
+   ],
+   "peaks": [
+    0.4347586497119361,
+    0.0042257327915422565,
+    7.864934837619445,
+    0.24313767526305094
+   ]
+  },
+  {
+   "episode": 72,
+   "id": "blocks/epo_13",
+   "turns": 44,
+   "images": 88,
+   "assistant_tokens": 5665,
+   "total_tokens": 30428,
+   "max_answer": 140,
+   "last_with_512": 30841,
+   "all_answers_512": 47291,
+   "events": [
+    42,
+    110,
+    188,
+    240
+   ],
+   "peaks": [
+    0.4291463222623631,
+    0.002651864808005282,
+    7.838118396656175,
+    0.3235062346345847
+   ]
+  },
+  {
+   "episode": 73,
+   "id": "blocks/epo_14",
+   "turns": 43,
+   "images": 86,
+   "assistant_tokens": 5608,
+   "total_tokens": 29806,
+   "max_answer": 140,
+   "last_with_512": 30213,
+   "all_answers_512": 46214,
+   "events": [
+    40,
+    124,
+    190,
+    254
+   ],
+   "peaks": [
+    0.24390370098264572,
+    0.003134342025620359,
+    7.767850410506115,
+    0.4580042901905888
+   ]
+  },
+  {
+   "episode": 74,
+   "id": "blocks/epo_15",
+   "turns": 50,
+   "images": 100,
+   "assistant_tokens": 6408,
+   "total_tokens": 34487,
+   "max_answer": 143,
+   "last_with_512": 34894,
+   "all_answers_512": 53679,
+   "events": [
+    53,
+    129,
+    198,
+    261
+   ],
+   "peaks": [
+    0.20232012403869679,
+    0.0027549346997647437,
+    7.870165182510466,
+    0.1810020198190001
+   ]
+  },
+  {
+   "episode": 75,
+   "id": "blocks/epo_16",
+   "turns": 45,
+   "images": 90,
+   "assistant_tokens": 5750,
+   "total_tokens": 31055,
+   "max_answer": 139,
+   "last_with_512": 31455,
+   "all_answers_512": 48345,
+   "events": [
+    47,
+    111,
+    195,
+    248
+   ],
+   "peaks": [
+    0.4854659191823058,
+    0.004250305628047162,
+    7.849114599749453,
+    0.36509221224343424
+   ]
+  },
+  {
+   "episode": 76,
+   "id": "blocks/epo_17",
+   "turns": 49,
+   "images": 98,
+   "assistant_tokens": 6295,
+   "total_tokens": 33834,
+   "max_answer": 143,
+   "last_with_512": 34235,
+   "all_answers_512": 52627,
+   "events": [
+    42,
+    107,
+    186,
+    265
+   ],
+   "peaks": [
+    0.21463754632213172,
+    0.003669519545029937,
+    7.89701209319069,
+    0.44001645402486156
+   ]
+  },
+  {
+   "episode": 77,
+   "id": "blocks/epo_18",
+   "turns": 39,
+   "images": 78,
+   "assistant_tokens": 5004,
+   "total_tokens": 26859,
+   "max_answer": 137,
+   "last_with_512": 27272,
+   "all_answers_512": 41823,
+   "events": [
+    49,
+    139,
+    196,
+    245
+   ],
+   "peaks": [
+    0.18505605034383532,
+    0.004039507977954499,
+    7.984841889480339,
+    0.5401564067477193
+   ]
+  },
+  {
+   "episode": 78,
+   "id": "blocks/epo_19",
+   "turns": 45,
+   "images": 90,
+   "assistant_tokens": 5801,
+   "total_tokens": 31093,
+   "max_answer": 140,
+   "last_with_512": 31506,
+   "all_answers_512": 48332,
+   "events": [
+    56,
+    107,
+    178,
+    245
+   ],
+   "peaks": [
+    0.4213178095494635,
+    0.0026660086172005416,
+    7.781240261038082,
+    0.5710046081334574
+   ]
+  },
+  {
+   "episode": 79,
+   "id": "blocks/epo_20",
+   "turns": 49,
+   "images": 98,
+   "assistant_tokens": 6346,
+   "total_tokens": 33830,
+   "max_answer": 140,
+   "last_with_512": 34243,
+   "all_answers_512": 52572,
+   "events": [
+    48,
+    108,
+    174,
+    240
+   ],
+   "peaks": [
+    0.18943750985704758,
+    0.002952339060820748,
+    7.922789912650718,
+    0.3670189849116977
+   ]
+  },
+  {
+   "episode": 80,
+   "id": "button/epo_1",
+   "turns": 12,
+   "images": 24,
+   "assistant_tokens": 1761,
+   "total_tokens": 8641,
+   "max_answer": 152,
+   "last_with_512": 9002,
+   "all_answers_512": 13024,
+   "events": [
+    47
+   ],
+   "peaks": [
+    0.22623299708208017,
+    0.002128753119968189,
+    7.819737847268284,
+    0.03277406117790074
+   ]
+  },
+  {
+   "episode": 81,
+   "id": "button/epo_2",
+   "turns": 11,
+   "images": 22,
+   "assistant_tokens": 1577,
+   "total_tokens": 7902,
+   "max_answer": 154,
+   "last_with_512": 8263,
+   "all_answers_512": 11957,
+   "events": [
+    44
+   ],
+   "peaks": [
+    0.145042470623697,
+    0.0023925212689920724,
+    7.951892856421044,
+    0.022224344761536834
+   ]
+  },
+  {
+   "episode": 82,
+   "id": "button/epo_3",
+   "turns": 11,
+   "images": 22,
+   "assistant_tokens": 1592,
+   "total_tokens": 7929,
+   "max_answer": 152,
+   "last_with_512": 8310,
+   "all_answers_512": 11969,
+   "events": [
+    49
+   ],
+   "peaks": [
+    0.14329531873534052,
+    0.0014577025783660776,
+    7.7626477441656485,
+    0.02817885351898175
+   ]
+  },
+  {
+   "episode": 83,
+   "id": "button/epo_4",
+   "turns": 12,
+   "images": 24,
+   "assistant_tokens": 1717,
+   "total_tokens": 8592,
+   "max_answer": 161,
+   "last_with_512": 8975,
+   "all_answers_512": 13019,
+   "events": [
+    39
+   ],
+   "peaks": [
+    0.20852813362930278,
+    0.002464820272831169,
+    7.978477298332057,
+    0.008300927091515307
+   ]
+  },
+  {
+   "episode": 84,
+   "id": "button/epo_5",
+   "turns": 10,
+   "images": 20,
+   "assistant_tokens": 1454,
+   "total_tokens": 7248,
+   "max_answer": 152,
+   "last_with_512": 7619,
+   "all_answers_512": 10914,
+   "events": [
+    37
+   ],
+   "peaks": [
+    0.3285803695493628,
+    0.0019925768548187026,
+    7.258822218514515,
+    0.01969767174030539
+   ]
+  },
+  {
+   "episode": 85,
+   "id": "button/epo_6",
+   "turns": 12,
+   "images": 24,
+   "assistant_tokens": 1803,
+   "total_tokens": 8698,
+   "max_answer": 152,
+   "last_with_512": 9058,
+   "all_answers_512": 13039,
+   "events": [
+    45
+   ],
+   "peaks": [
+    0.11927100774774234,
+    0.0021253960876180785,
+    7.4352538625120275,
+    0.02847333386812385
+   ]
+  },
+  {
+   "episode": 86,
+   "id": "button/epo_7",
+   "turns": 10,
+   "images": 20,
+   "assistant_tokens": 1450,
+   "total_tokens": 7237,
+   "max_answer": 152,
+   "last_with_512": 7611,
+   "all_answers_512": 10907,
+   "events": [
+    44
+   ],
+   "peaks": [
+    0.2135964438313846,
+    0.0014029694427974125,
+    7.851942434837382,
+    0.011039350365447944
+   ]
+  },
+  {
+   "episode": 87,
+   "id": "button/epo_8",
+   "turns": 13,
+   "images": 26,
+   "assistant_tokens": 1862,
+   "total_tokens": 9301,
+   "max_answer": 152,
+   "last_with_512": 9680,
+   "all_answers_512": 14095,
+   "events": [
+    45
+   ],
+   "peaks": [
+    0.22242814884421352,
+    0.002780431577976231,
+    7.934160321042169,
+    0.0223606052386531
+   ]
+  },
+  {
+   "episode": 88,
+   "id": "button/epo_9",
+   "turns": 10,
+   "images": 20,
+   "assistant_tokens": 1465,
+   "total_tokens": 7238,
+   "max_answer": 152,
+   "last_with_512": 7613,
+   "all_answers_512": 10893,
+   "events": [
+    35
+   ],
+   "peaks": [
+    0.17299669932271453,
+    0.0017557119293688086,
+    7.0955267598677985,
+    0.016155882222194783
+   ]
+  },
+  {
+   "episode": 89,
+   "id": "button/epo_10",
+   "turns": 9,
+   "images": 18,
+   "assistant_tokens": 1310,
+   "total_tokens": 6538,
+   "max_answer": 152,
+   "last_with_512": 6912,
+   "all_answers_512": 9836,
+   "events": [
+    37
+   ],
+   "peaks": [
+    0.18172450747637792,
+    0.0012436758195384467,
+    7.918547846669869,
+    0.013748648381180326
+   ]
+  },
+  {
+   "episode": 90,
+   "id": "button/epo_11",
+   "turns": 6,
+   "images": 12,
+   "assistant_tokens": 788,
+   "total_tokens": 4319,
+   "max_answer": 134,
+   "last_with_512": 4704,
+   "all_answers_512": 6603,
+   "events": [
+    23
+   ],
+   "peaks": [
+    0.12153526540194079,
+    0.0004756472265922711,
+    7.171868654681289,
+    0.016
+   ]
+  },
+  {
+   "episode": 91,
+   "id": "button/epo_12",
+   "turns": 6,
+   "images": 12,
+   "assistant_tokens": 908,
+   "total_tokens": 4492,
+   "max_answer": 153,
+   "last_with_512": 4853,
+   "all_answers_512": 6656,
+   "events": [
+    23
+   ],
+   "peaks": [
+    0.16764892406445417,
+    0.001882652144102688,
+    7.585314759454614,
+    0.08300752424401628
+   ]
+  },
+  {
+   "episode": 92,
+   "id": "button/epo_13",
+   "turns": 7,
+   "images": 14,
+   "assistant_tokens": 1009,
+   "total_tokens": 5142,
+   "max_answer": 152,
+   "last_with_512": 5509,
+   "all_answers_512": 7717,
+   "events": [
+    24
+   ],
+   "peaks": [
+    0.18495258263039413,
+    0.0012898600311594109,
+    7.2702200791998015,
+    0.022000000000000006
+   ]
+  },
+  {
+   "episode": 93,
+   "id": "button/epo_14",
+   "turns": 8,
+   "images": 16,
+   "assistant_tokens": 1185,
+   "total_tokens": 5857,
+   "max_answer": 152,
+   "last_with_512": 6218,
+   "all_answers_512": 8768,
+   "events": [
+    23
+   ],
+   "peaks": [
+    0.1631050238423484,
+    0.0018734533092271638,
+    7.44342663025572,
+    0.017719266832440576
+   ]
+  },
+  {
+   "episode": 94,
+   "id": "button/epo_15",
+   "turns": 7,
+   "images": 14,
+   "assistant_tokens": 1022,
+   "total_tokens": 5121,
+   "max_answer": 152,
+   "last_with_512": 5492,
+   "all_answers_512": 7683,
+   "events": [
+    27
+   ],
+   "peaks": [
+    0.08229335499822735,
+    0.001927022939121055,
+    7.295567147247704,
+    0.02531796134481929
+   ]
+  },
+  {
+   "episode": 95,
+   "id": "button/epo_16",
+   "turns": 13,
+   "images": 26,
+   "assistant_tokens": 1857,
+   "total_tokens": 9259,
+   "max_answer": 152,
+   "last_with_512": 9633,
+   "all_answers_512": 14058,
+   "events": [
+    56
+   ],
+   "peaks": [
+    0.18768726264701052,
+    0.0024272106845803073,
+    7.492396145426375,
+    0.032015619854458686
+   ]
+  },
+  {
+   "episode": 96,
+   "id": "button/epo_17",
+   "turns": 9,
+   "images": 18,
+   "assistant_tokens": 1328,
+   "total_tokens": 6545,
+   "max_answer": 152,
+   "last_with_512": 6905,
+   "all_answers_512": 9825,
+   "events": [
+    40
+   ],
+   "peaks": [
+    0.24630610401528116,
+    0.0014946141931570446,
+    7.746876790036097,
+    0.018892980525970934
+   ]
+  },
+  {
+   "episode": 97,
+   "id": "button/epo_18",
+   "turns": 11,
+   "images": 22,
+   "assistant_tokens": 1616,
+   "total_tokens": 7882,
+   "max_answer": 154,
+   "last_with_512": 8256,
+   "all_answers_512": 11898,
+   "events": [
+    38
+   ],
+   "peaks": [
+    0.17801896369902084,
+    0.0016676295347277748,
+    7.957235700920264,
+    0.017724495125215994
+   ]
+  },
+  {
+   "episode": 98,
+   "id": "button/epo_19",
+   "turns": 9,
+   "images": 18,
+   "assistant_tokens": 1283,
+   "total_tokens": 6483,
+   "max_answer": 148,
+   "last_with_512": 6854,
+   "all_answers_512": 9808,
+   "events": [
+    29
+   ],
+   "peaks": [
+    0.10719618712561771,
+    0.0017062221474653811,
+    7.323018503322251,
+    0.021023795167612557
+   ]
+  },
+  {
+   "episode": 99,
+   "id": "button/epo_20",
+   "turns": 9,
+   "images": 18,
+   "assistant_tokens": 1320,
+   "total_tokens": 6538,
+   "max_answer": 152,
+   "last_with_512": 6906,
+   "all_answers_512": 9826,
+   "events": [
+    37
+   ],
+   "peaks": [
+    0.16581818574474555,
+    0.001719869109786681,
+    7.8385011322318485,
+    0.03106264109405396
+   ]
+  },
+  {
+   "episode": 100,
+   "id": "cylinder_box/epo_1",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2968,
+   "total_tokens": 15378,
+   "max_answer": 146,
+   "last_with_512": 15781,
+   "all_answers_512": 23674,
+   "events": [
+    49,
+    134
+   ],
+   "peaks": [
+    0.36000155457342126,
+    0.002600709445788601,
+    7.967766311834203,
+    0.013
+   ]
+  },
+  {
+   "episode": 101,
+   "id": "cylinder_box/epo_2",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 3016,
+   "total_tokens": 15474,
+   "max_answer": 146,
+   "last_with_512": 15866,
+   "all_answers_512": 23722,
+   "events": [
+    78,
+    194
+   ],
+   "peaks": [
+    0.17393725179446334,
+    0.001986712039278312,
+    7.811465931564957,
+    0.6700193211371577
+   ]
+  },
+  {
+   "episode": 102,
+   "id": "cylinder_box/epo_3",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3365,
+   "total_tokens": 17511,
+   "max_answer": 146,
+   "last_with_512": 17924,
+   "all_answers_512": 26946,
+   "events": [
+    81,
+    189
+   ],
+   "peaks": [
+    0.24766230470052344,
+    0.0015318523431487303,
+    7.832873036121548,
+    0.2960060018953386
+   ]
+  },
+  {
+   "episode": 103,
+   "id": "cylinder_box/epo_4",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3478,
+   "total_tokens": 18205,
+   "max_answer": 146,
+   "last_with_512": 18615,
+   "all_answers_512": 28039,
+   "events": [
+    94,
+    195
+   ],
+   "peaks": [
+    0.26159166423230135,
+    0.003771671041647863,
+    7.958077657324036,
+    0.4931993932341477
+   ]
+  },
+  {
+   "episode": 104,
+   "id": "cylinder_box/epo_5",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2913,
+   "total_tokens": 14834,
+   "max_answer": 148,
+   "last_with_512": 15237,
+   "all_answers_512": 22673,
+   "events": [
+    76,
+    179
+   ],
+   "peaks": [
+    0.26360240554833253,
+    0.0022386237715164453,
+    7.836510703112706,
+    0.48497113243005535
+   ]
+  },
+  {
+   "episode": 105,
+   "id": "cylinder_box/epo_6",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3265,
+   "total_tokens": 16850,
+   "max_answer": 146,
+   "last_with_512": 17257,
+   "all_answers_512": 25873,
+   "events": [
+    75,
+    168
+   ],
+   "peaks": [
+    0.37745700002216276,
+    0.002967296091266342,
+    7.938167294785364,
+    0.47402356141965774
+   ]
+  },
+  {
+   "episode": 106,
+   "id": "cylinder_box/epo_7",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3408,
+   "total_tokens": 17590,
+   "max_answer": 146,
+   "last_with_512": 17997,
+   "all_answers_512": 26982,
+   "events": [
+    75,
+    169
+   ],
+   "peaks": [
+    0.17927268230813362,
+    0.003193621215859548,
+    7.8503120957067685,
+    0.4231899647841659
+   ]
+  },
+  {
+   "episode": 107,
+   "id": "cylinder_box/epo_8",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3179,
+   "total_tokens": 16239,
+   "max_answer": 146,
+   "last_with_512": 16646,
+   "all_answers_512": 24836,
+   "events": [
+    81,
+    189
+   ],
+   "peaks": [
+    0.2694132749169566,
+    0.0026814779315363383,
+    7.824717247287598,
+    0.9450637606732498
+   ]
+  },
+  {
+   "episode": 108,
+   "id": "cylinder_box/epo_9",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 3030,
+   "total_tokens": 15529,
+   "max_answer": 146,
+   "last_with_512": 15939,
+   "all_answers_512": 23763,
+   "events": [
+    69,
+    173
+   ],
+   "peaks": [
+    0.3079215468927511,
+    0.001772859285249555,
+    7.894232071582391,
+    0.3331872150279834
+   ]
+  },
+  {
+   "episode": 109,
+   "id": "cylinder_box/epo_10",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3319,
+   "total_tokens": 16943,
+   "max_answer": 146,
+   "last_with_512": 17356,
+   "all_answers_512": 25912,
+   "events": [
+    67,
+    170
+   ],
+   "peaks": [
+    0.19940412717522515,
+    0.002487607131632091,
+    7.965544551378769,
+    0.3970361497165633
+   ]
+  },
+  {
+   "episode": 110,
+   "id": "cylinder_box/epo_11",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2442,
+   "total_tokens": 12698,
+   "max_answer": 146,
+   "last_with_512": 13105,
+   "all_answers_512": 19472,
+   "events": [
+    77,
+    156
+   ],
+   "peaks": [
+    0.2764742550186676,
+    0.002001581857132491,
+    7.904770711412191,
+    0.9100309158921323
+   ]
+  },
+  {
+   "episode": 111,
+   "id": "cylinder_box/epo_12",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2319,
+   "total_tokens": 12007,
+   "max_answer": 146,
+   "last_with_512": 12417,
+   "all_answers_512": 18392,
+   "events": [
+    34,
+    137
+   ],
+   "peaks": [
+    0.1912313597198803,
+    0.002886669380182549,
+    7.964759883386317,
+    0.439028014142803
+   ]
+  },
+  {
+   "episode": 112,
+   "id": "cylinder_box/epo_13",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2836,
+   "total_tokens": 14746,
+   "max_answer": 146,
+   "last_with_512": 15159,
+   "all_answers_512": 22662,
+   "events": [
+    70,
+    145
+   ],
+   "peaks": [
+    0.155045918602696,
+    0.0021099687616617066,
+    7.634998362802706,
+    0.3971078498456799
+   ]
+  },
+  {
+   "episode": 113,
+   "id": "cylinder_box/epo_14",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2207,
+   "total_tokens": 11352,
+   "max_answer": 146,
+   "last_with_512": 11759,
+   "all_answers_512": 17337,
+   "events": [
+    69,
+    145
+   ],
+   "peaks": [
+    0.12763898393443254,
+    0.0018981881345811484,
+    7.338180973511076,
+    0.2510175000088339
+   ]
+  },
+  {
+   "episode": 114,
+   "id": "cylinder_box/epo_15",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2464,
+   "total_tokens": 12702,
+   "max_answer": 148,
+   "last_with_512": 13111,
+   "all_answers_512": 19454,
+   "events": [
+    72,
+    164
+   ],
+   "peaks": [
+    0.18616382972125067,
+    0.002817521372253237,
+    7.850636916836749,
+    0.2271612938852102
+   ]
+  },
+  {
+   "episode": 115,
+   "id": "cylinder_box/epo_16",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2655,
+   "total_tokens": 13979,
+   "max_answer": 143,
+   "last_with_512": 14389,
+   "all_answers_512": 21564,
+   "events": [
+    60,
+    137
+   ],
+   "peaks": [
+    0.27042769528446026,
+    0.0018607991915234893,
+    7.88583540279659,
+    0.36309809497046835
+   ]
+  },
+  {
+   "episode": 116,
+   "id": "cylinder_box/epo_17",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3246,
+   "total_tokens": 16823,
+   "max_answer": 146,
+   "last_with_512": 17222,
+   "all_answers_512": 25865,
+   "events": [
+    66,
+    157
+   ],
+   "peaks": [
+    0.29433035971887334,
+    0.0028928598060951887,
+    7.673076306149963,
+    0.40515851482365495
+   ]
+  },
+  {
+   "episode": 117,
+   "id": "cylinder_box/epo_18",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3419,
+   "total_tokens": 17568,
+   "max_answer": 146,
+   "last_with_512": 17978,
+   "all_answers_512": 26949,
+   "events": [
+    58,
+    146
+   ],
+   "peaks": [
+    0.3377040948167068,
+    0.0016644802090251306,
+    7.9858249417326945,
+    0.5332771909724375
+   ]
+  },
+  {
+   "episode": 118,
+   "id": "cylinder_box/epo_19",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 3061,
+   "total_tokens": 15523,
+   "max_answer": 146,
+   "last_with_512": 15926,
+   "all_answers_512": 23726,
+   "events": [
+    54,
+    117
+   ],
+   "peaks": [
+    0.27025943695175875,
+    0.003692674379074429,
+    7.985875030326982,
+    0.7090769123454315
+   ]
+  },
+  {
+   "episode": 119,
+   "id": "cylinder_box/epo_20",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3148,
+   "total_tokens": 16202,
+   "max_answer": 146,
+   "last_with_512": 16615,
+   "all_answers_512": 24830,
+   "events": [
+    50,
+    148
+   ],
+   "peaks": [
+    0.3156003664794308,
+    0.0027952892946650474,
+    7.590401833895225,
+    0.39204949429885333
+   ]
+  },
+  {
+   "episode": 120,
+   "id": "cylinder_target/epo_1",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3104,
+   "total_tokens": 16135,
+   "max_answer": 143,
+   "last_with_512": 16545,
+   "all_answers_512": 24807,
+   "events": [
+    91,
+    201
+   ],
+   "peaks": [
+    0.19939444668058556,
+    0.0023578264996167563,
+    7.980407257778266,
+    0.5610138841010709
+   ]
+  },
+  {
+   "episode": 121,
+   "id": "cylinder_target/epo_2",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3042,
+   "total_tokens": 16090,
+   "max_answer": 146,
+   "last_with_512": 16494,
+   "all_answers_512": 24824,
+   "events": [
+    75,
+    176
+   ],
+   "peaks": [
+    0.21473933681397508,
+    0.0030040824215049338,
+    7.73546378700075,
+    0.5110369582819593
+   ]
+  },
+  {
+   "episode": 122,
+   "id": "cylinder_target/epo_3",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2986,
+   "total_tokens": 15458,
+   "max_answer": 146,
+   "last_with_512": 15865,
+   "all_answers_512": 23736,
+   "events": [
+    71,
+    163
+   ],
+   "peaks": [
+    0.2496856837325997,
+    0.001176213785346644,
+    7.9091718909124715,
+    0.5480262648396004
+   ]
+  },
+  {
+   "episode": 123,
+   "id": "cylinder_target/epo_4",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 4021,
+   "total_tokens": 20999,
+   "max_answer": 140,
+   "last_with_512": 21395,
+   "all_answers_512": 32338,
+   "events": [
+    79,
+    204
+   ],
+   "peaks": [
+    0.4159377523926533,
+    0.001969503731870187,
+    7.965682644946382,
+    0.2619855020406423
+   ]
+  },
+  {
+   "episode": 124,
+   "id": "cylinder_target/epo_5",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2566,
+   "total_tokens": 13394,
+   "max_answer": 148,
+   "last_with_512": 13797,
+   "all_answers_512": 20556,
+   "events": [
+    63,
+    137
+   ],
+   "peaks": [
+    0.1721585286620446,
+    0.0031430173771358747,
+    7.968594606328019,
+    0.3660178184116002
+   ]
+  },
+  {
+   "episode": 125,
+   "id": "cylinder_target/epo_6",
+   "turns": 32,
+   "images": 64,
+   "assistant_tokens": 4299,
+   "total_tokens": 22329,
+   "max_answer": 146,
+   "last_with_512": 22732,
+   "all_answers_512": 34414,
+   "events": [
+    91,
+    209
+   ],
+   "peaks": [
+    0.44933698122319654,
+    0.002435838854149202,
+    7.981534940097676,
+    0.3930988335566262
+   ]
+  },
+  {
+   "episode": 126,
+   "id": "cylinder_target/epo_7",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2981,
+   "total_tokens": 15477,
+   "max_answer": 145,
+   "last_with_512": 15880,
+   "all_answers_512": 23760,
+   "events": [
+    76,
+    176
+   ],
+   "peaks": [
+    0.1939857005260823,
+    0.002295779000935389,
+    7.896923451572774,
+    0.517009220753001
+   ]
+  },
+  {
+   "episode": 127,
+   "id": "cylinder_target/epo_8",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2978,
+   "total_tokens": 15455,
+   "max_answer": 149,
+   "last_with_512": 15855,
+   "all_answers_512": 23741,
+   "events": [
+    70,
+    170
+   ],
+   "peaks": [
+    0.18241314026384897,
+    0.0029987280731414018,
+    7.950327037298529,
+    0.3790437058465785
+   ]
+  },
+  {
+   "episode": 128,
+   "id": "cylinder_target/epo_9",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3254,
+   "total_tokens": 16852,
+   "max_answer": 143,
+   "last_with_512": 17251,
+   "all_answers_512": 25886,
+   "events": [
+    73,
+    160
+   ],
+   "peaks": [
+    0.1881233771163844,
+    0.0025477725548248217,
+    7.5767341249380005,
+    0.4690550266841696
+   ]
+  },
+  {
+   "episode": 129,
+   "id": "cylinder_target/epo_10",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2569,
+   "total_tokens": 13941,
+   "max_answer": 140,
+   "last_with_512": 14348,
+   "all_answers_512": 21612,
+   "events": [
+    78,
+    196
+   ],
+   "peaks": [
+    0.15537802112496993,
+    0.0027822215961055123,
+    7.950182387844949,
+    1.0880080840878934
+   ]
+  },
+  {
+   "episode": 130,
+   "id": "cylinder_target/epo_11",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2445,
+   "total_tokens": 13243,
+   "max_answer": 145,
+   "last_with_512": 13656,
+   "all_answers_512": 20526,
+   "events": [
+    73,
+    158
+   ],
+   "peaks": [
+    0.21196579284605516,
+    0.002462788093302295,
+    7.761088841135631,
+    0.8590660431810647
+   ]
+  },
+  {
+   "episode": 131,
+   "id": "cylinder_target/epo_12",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2667,
+   "total_tokens": 14034,
+   "max_answer": 148,
+   "last_with_512": 14430,
+   "all_answers_512": 21607,
+   "events": [
+    49,
+    135
+   ],
+   "peaks": [
+    0.22642925127426047,
+    0.0013237153660065725,
+    7.716955358170733,
+    0.23101031825319693
+   ]
+  },
+  {
+   "episode": 132,
+   "id": "cylinder_target/epo_13",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2678,
+   "total_tokens": 14043,
+   "max_answer": 149,
+   "last_with_512": 14447,
+   "all_answers_512": 21605,
+   "events": [
+    46,
+    135
+   ],
+   "peaks": [
+    0.260729095321221,
+    0.0020683151934463608,
+    7.9402581822003775,
+    0.39212457146290747
+   ]
+  },
+  {
+   "episode": 133,
+   "id": "cylinder_target/epo_14",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2859,
+   "total_tokens": 14821,
+   "max_answer": 148,
+   "last_with_512": 15221,
+   "all_answers_512": 22714,
+   "events": [
+    52,
+    141
+   ],
+   "peaks": [
+    0.19978549725480682,
+    0.0020926538777747278,
+    7.601605093662786,
+    0.46809822463466727
+   ]
+  },
+  {
+   "episode": 134,
+   "id": "cylinder_target/epo_15",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2429,
+   "total_tokens": 12683,
+   "max_answer": 146,
+   "last_with_512": 13096,
+   "all_answers_512": 19470,
+   "events": [
+    65,
+    150
+   ],
+   "peaks": [
+    0.14833707099032803,
+    0.0018608036473872402,
+    7.912268953972686,
+    0.4540085737652014
+   ]
+  },
+  {
+   "episode": 135,
+   "id": "cylinder_target/epo_16",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2698,
+   "total_tokens": 14062,
+   "max_answer": 142,
+   "last_with_512": 14475,
+   "all_answers_512": 21604,
+   "events": [
+    74,
+    156
+   ],
+   "peaks": [
+    0.18976269454881706,
+    0.002352186004485798,
+    7.990413005596142,
+    0.5439898005043696
+   ]
+  },
+  {
+   "episode": 136,
+   "id": "cylinder_target/epo_17",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3051,
+   "total_tokens": 16458,
+   "max_answer": 146,
+   "last_with_512": 16871,
+   "all_answers_512": 25695,
+   "events": [
+    59,
+    166
+   ],
+   "peaks": [
+    0.25701086346335933,
+    0.0014676619388521639,
+    7.93097724117274,
+    0.4029964223374465
+   ]
+  },
+  {
+   "episode": 137,
+   "id": "cylinder_target/epo_18",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3384,
+   "total_tokens": 17540,
+   "max_answer": 146,
+   "last_with_512": 17950,
+   "all_answers_512": 26956,
+   "events": [
+    61,
+    160
+   ],
+   "peaks": [
+    0.4703094131005712,
+    0.002254948240135496,
+    7.855202097973035,
+    0.3930644613661504
+   ]
+  },
+  {
+   "episode": 138,
+   "id": "cylinder_target/epo_19",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2836,
+   "total_tokens": 14746,
+   "max_answer": 149,
+   "last_with_512": 15152,
+   "all_answers_512": 22662,
+   "events": [
+    61,
+    167
+   ],
+   "peaks": [
+    0.39105770077909335,
+    0.0021558145086455656,
+    7.688881583169294,
+    0.289139907369108
+   ]
+  },
+  {
+   "episode": 139,
+   "id": "cylinder_target/epo_20",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2125,
+   "total_tokens": 11258,
+   "max_answer": 147,
+   "last_with_512": 11661,
+   "all_answers_512": 17325,
+   "events": [
+    49,
+    113
+   ],
+   "peaks": [
+    0.16682117421240933,
+    0.003936902410206788,
+    7.9691216579997075,
+    0.9030024288261851
+   ]
+  },
+  {
+   "episode": 140,
+   "id": "cylinder_tray_horizontal/epo_1",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3236,
+   "total_tokens": 16293,
+   "max_answer": 146,
+   "last_with_512": 16689,
+   "all_answers_512": 24833,
+   "events": [
+    94,
+    165
+   ],
+   "peaks": [
+    0.19763641483837055,
+    0.003440426036184093,
+    7.7761558626354725,
+    0.29600768586105886
+   ]
+  },
+  {
+   "episode": 141,
+   "id": "cylinder_tray_horizontal/epo_2",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3224,
+   "total_tokens": 16272,
+   "max_answer": 152,
+   "last_with_512": 16664,
+   "all_answers_512": 24824,
+   "events": [
+    96,
+    150
+   ],
+   "peaks": [
+    0.29267393177870826,
+    0.002301976807101808,
+    7.913974981006701,
+    0.23920794235716197
+   ]
+  },
+  {
+   "episode": 142,
+   "id": "cylinder_tray_horizontal/epo_3",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3814,
+   "total_tokens": 19105,
+   "max_answer": 154,
+   "last_with_512": 19505,
+   "all_answers_512": 29115,
+   "events": [
+    104,
+    165
+   ],
+   "peaks": [
+    0.4271180883653652,
+    0.00484223222418166,
+    7.793516536198536,
+    0.3351635625978732
+   ]
+  },
+  {
+   "episode": 143,
+   "id": "cylinder_tray_horizontal/epo_4",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2781,
+   "total_tokens": 14168,
+   "max_answer": 149,
+   "last_with_512": 14574,
+   "all_answers_512": 21627,
+   "events": [
+    89,
+    145
+   ],
+   "peaks": [
+    0.14720495429745797,
+    0.0025469494470108027,
+    7.786025943958832,
+    0.35299431731597447
+   ]
+  },
+  {
+   "episode": 144,
+   "id": "cylinder_tray_horizontal/epo_5",
+   "turns": 29,
+   "images": 58,
+   "assistant_tokens": 4011,
+   "total_tokens": 20354,
+   "max_answer": 160,
+   "last_with_512": 20758,
+   "all_answers_512": 31191,
+   "events": [
+    91,
+    166
+   ],
+   "peaks": [
+    0.40229154973839953,
+    0.002572910662312343,
+    7.871283249890071,
+    0.20123785486792675
+   ]
+  },
+  {
+   "episode": 145,
+   "id": "cylinder_tray_horizontal/epo_6",
+   "turns": 36,
+   "images": 72,
+   "assistant_tokens": 4982,
+   "total_tokens": 25284,
+   "max_answer": 151,
+   "last_with_512": 25687,
+   "all_answers_512": 38734,
+   "events": [
+    120,
+    215
+   ],
+   "peaks": [
+    0.33063984707433114,
+    0.0035385680935548385,
+    7.871550037953136,
+    0.16107353763436846
+   ]
+  },
+  {
+   "episode": 146,
+   "id": "cylinder_tray_horizontal/epo_7",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 3093,
+   "total_tokens": 15591,
+   "max_answer": 154,
+   "last_with_512": 15991,
+   "all_answers_512": 23762,
+   "events": [
+    79,
+    132
+   ],
+   "peaks": [
+    0.302926501451034,
+    0.002426038659552532,
+    7.953804121299443,
+    0.5551368196056528
+   ]
+  },
+  {
+   "episode": 147,
+   "id": "cylinder_tray_horizontal/epo_8",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2804,
+   "total_tokens": 14193,
+   "max_answer": 161,
+   "last_with_512": 14589,
+   "all_answers_512": 21629,
+   "events": [
+    73,
+    124
+   ],
+   "peaks": [
+    0.39804386592960755,
+    0.0029898153194468113,
+    7.919583322372456,
+    0.155074532293203
+   ]
+  },
+  {
+   "episode": 148,
+   "id": "cylinder_tray_horizontal/epo_9",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2961,
+   "total_tokens": 14877,
+   "max_answer": 154,
+   "last_with_512": 15273,
+   "all_answers_512": 22668,
+   "events": [
+    74,
+    139
+   ],
+   "peaks": [
+    0.1867983642110511,
+    0.0019360281212679358,
+    7.790462117230273,
+    0.22310261025876368
+   ]
+  },
+  {
+   "episode": 149,
+   "id": "cylinder_tray_horizontal/epo_10",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2528,
+   "total_tokens": 12791,
+   "max_answer": 153,
+   "last_with_512": 13187,
+   "all_answers_512": 19479,
+   "events": [
+    76,
+    128
+   ],
+   "peaks": [
+    0.16819312783974094,
+    0.002738068301325509,
+    7.895847009662738,
+    0.44308918818965404
+   ]
+  },
+  {
+   "episode": 150,
+   "id": "cylinder_tray_horizontal/epo_11",
+   "turns": 14,
+   "images": 28,
+   "assistant_tokens": 1893,
+   "total_tokens": 9913,
+   "max_answer": 154,
+   "last_with_512": 10309,
+   "all_answers_512": 15188,
+   "events": [
+    81,
+    127
+   ],
+   "peaks": [
+    0.2554139965468771,
+    0.0022563906539766086,
+    7.856678687588032,
+    0.5630695366371493
+   ]
+  },
+  {
+   "episode": 151,
+   "id": "cylinder_tray_horizontal/epo_12",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2830,
+   "total_tokens": 14221,
+   "max_answer": 153,
+   "last_with_512": 14613,
+   "all_answers_512": 21631,
+   "events": [
+    79,
+    130
+   ],
+   "peaks": [
+    0.26805756968532235,
+    0.0020400662937781863,
+    7.457680604584777,
+    0.28916601211644977
+   ]
+  },
+  {
+   "episode": 152,
+   "id": "cylinder_tray_horizontal/epo_13",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2404,
+   "total_tokens": 12113,
+   "max_answer": 157,
+   "last_with_512": 12505,
+   "all_answers_512": 18413,
+   "events": [
+    61,
+    120
+   ],
+   "peaks": [
+    0.3940524216323461,
+    0.002489135920106749,
+    7.872921948044446,
+    0.3000320256923269
+   ]
+  },
+  {
+   "episode": 153,
+   "id": "cylinder_tray_horizontal/epo_14",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 2118,
+   "total_tokens": 10716,
+   "max_answer": 152,
+   "last_with_512": 11112,
+   "all_answers_512": 16278,
+   "events": [
+    68,
+    115
+   ],
+   "peaks": [
+    0.32016607979894457,
+    0.0016806042761018521,
+    7.801525491850936,
+    0.6140263310858902
+   ]
+  },
+  {
+   "episode": 154,
+   "id": "cylinder_tray_horizontal/epo_15",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2354,
+   "total_tokens": 12063,
+   "max_answer": 152,
+   "last_with_512": 12463,
+   "all_answers_512": 18413,
+   "events": [
+    36,
+    90
+   ],
+   "peaks": [
+    0.19197532336279335,
+    0.002817808538904525,
+    7.669087299020657,
+    0.06611280946834905
+   ]
+  },
+  {
+   "episode": 155,
+   "id": "cylinder_tray_horizontal/epo_16",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2880,
+   "total_tokens": 14780,
+   "max_answer": 148,
+   "last_with_512": 15180,
+   "all_answers_512": 22652,
+   "events": [
+    87,
+    139
+   ],
+   "peaks": [
+    0.27252039717613646,
+    0.0032114946351676195,
+    7.969956085198965,
+    0.5401133895055856
+   ]
+  },
+  {
+   "episode": 156,
+   "id": "cylinder_tray_horizontal/epo_17",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2832,
+   "total_tokens": 14198,
+   "max_answer": 147,
+   "last_with_512": 14590,
+   "all_answers_512": 21606,
+   "events": [
+    60,
+    114
+   ],
+   "peaks": [
+    0.1794487901042776,
+    0.0023075528403205675,
+    7.983132217369321,
+    0.13903079328766085
+   ]
+  },
+  {
+   "episode": 157,
+   "id": "cylinder_tray_horizontal/epo_18",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2943,
+   "total_tokens": 14862,
+   "max_answer": 154,
+   "last_with_512": 15262,
+   "all_answers_512": 22671,
+   "events": [
+    53,
+    122
+   ],
+   "peaks": [
+    0.19984442364989286,
+    0.0028629554096524204,
+    7.951282915353973,
+    0.3711151313732445
+   ]
+  },
+  {
+   "episode": 158,
+   "id": "cylinder_tray_horizontal/epo_19",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 3084,
+   "total_tokens": 15536,
+   "max_answer": 158,
+   "last_with_512": 15928,
+   "all_answers_512": 23716,
+   "events": [
+    72,
+    128
+   ],
+   "peaks": [
+    0.443321800262934,
+    0.0027047901589639014,
+    7.716074131318336,
+    0.2030850810952134
+   ]
+  },
+  {
+   "episode": 159,
+   "id": "cylinder_tray_horizontal/epo_20",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2502,
+   "total_tokens": 12733,
+   "max_answer": 153,
+   "last_with_512": 13133,
+   "all_answers_512": 19447,
+   "events": [
+    79,
+    124
+   ],
+   "peaks": [
+    0.19859274804760446,
+    0.001512547363913139,
+    7.76768305223636,
+    0.438036906806673
+   ]
+  },
+  {
+   "episode": 160,
+   "id": "cylinder_tray_vertical/epo_1",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2902,
+   "total_tokens": 14773,
+   "max_answer": 152,
+   "last_with_512": 15186,
+   "all_answers_512": 22623,
+   "events": [
+    59,
+    117
+   ],
+   "peaks": [
+    0.2960077505890535,
+    0.0026728533750206927,
+    7.590401833895225,
+    0.015435775826306284
+   ]
+  },
+  {
+   "episode": 161,
+   "id": "cylinder_tray_vertical/epo_2",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2328,
+   "total_tokens": 11941,
+   "max_answer": 147,
+   "last_with_512": 12337,
+   "all_answers_512": 18317,
+   "events": [
+    35,
+    84
+   ],
+   "peaks": [
+    0.20095501097855295,
+    0.002874907406815227,
+    7.770579128996759,
+    0.01445633283690693
+   ]
+  },
+  {
+   "episode": 162,
+   "id": "cylinder_tray_vertical/epo_3",
+   "turns": 29,
+   "images": 58,
+   "assistant_tokens": 3955,
+   "total_tokens": 20136,
+   "max_answer": 152,
+   "last_with_512": 20535,
+   "all_answers_512": 31029,
+   "events": [
+    63,
+    149
+   ],
+   "peaks": [
+    0.27624461959926205,
+    0.0018542508332798778,
+    7.852012480886668,
+    0.01595291530129194
+   ]
+  },
+  {
+   "episode": 163,
+   "id": "cylinder_tray_vertical/epo_4",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3772,
+   "total_tokens": 18901,
+   "max_answer": 151,
+   "last_with_512": 19297,
+   "all_answers_512": 28953,
+   "events": [
+    100,
+    178
+   ],
+   "peaks": [
+    0.4320840189394214,
+    0.0026161664193152475,
+    7.891343358389623,
+    0.028102384227945466
+   ]
+  },
+  {
+   "episode": 164,
+   "id": "cylinder_tray_vertical/epo_5",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3397,
+   "total_tokens": 16898,
+   "max_answer": 154,
+   "last_with_512": 17290,
+   "all_answers_512": 25789,
+   "events": [
+    64,
+    136
+   ],
+   "peaks": [
+    0.1724699688514371,
+    0.0027464224314238885,
+    7.6523068417307964,
+    0.013039204361087813
+   ]
+  },
+  {
+   "episode": 165,
+   "id": "cylinder_tray_vertical/epo_6",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3730,
+   "total_tokens": 18923,
+   "max_answer": 152,
+   "last_with_512": 19326,
+   "all_answers_512": 29017,
+   "events": [
+    81,
+    145
+   ],
+   "peaks": [
+    0.20109885160086313,
+    0.0038940305445037474,
+    7.921704362067543,
+    0.015741412512121567
+   ]
+  },
+  {
+   "episode": 166,
+   "id": "cylinder_tray_vertical/epo_7",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3172,
+   "total_tokens": 16135,
+   "max_answer": 150,
+   "last_with_512": 16522,
+   "all_answers_512": 24739,
+   "events": [
+    71,
+    138
+   ],
+   "peaks": [
+    0.33949968675649034,
+    0.002797669522842123,
+    7.723483669951013,
+    0.016610899845032466
+   ]
+  },
+  {
+   "episode": 167,
+   "id": "cylinder_tray_vertical/epo_8",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2821,
+   "total_tokens": 14108,
+   "max_answer": 152,
+   "last_with_512": 14508,
+   "all_answers_512": 21527,
+   "events": [
+    79,
+    132
+   ],
+   "peaks": [
+    0.1600485479703796,
+    0.0026768846715620426,
+    7.623614628245578,
+    0.01603358811241829
+   ]
+  },
+  {
+   "episode": 168,
+   "id": "cylinder_tray_vertical/epo_9",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2763,
+   "total_tokens": 14034,
+   "max_answer": 152,
+   "last_with_512": 14430,
+   "all_answers_512": 21511,
+   "events": [
+    65,
+    121
+   ],
+   "peaks": [
+    0.33817434008072067,
+    0.0029675450199386994,
+    7.976828943884906,
+    0.012999988461500842
+   ]
+  },
+  {
+   "episode": 169,
+   "id": "cylinder_tray_vertical/epo_10",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3193,
+   "total_tokens": 16150,
+   "max_answer": 151,
+   "last_with_512": 16542,
+   "all_answers_512": 24733,
+   "events": [
+    69,
+    140
+   ],
+   "peaks": [
+    0.1269205591128075,
+    0.004659235656813654,
+    7.923988894489946,
+    0.01772002815780818
+   ]
+  },
+  {
+   "episode": 170,
+   "id": "cylinder_tray_vertical/epo_11",
+   "turns": 14,
+   "images": 28,
+   "assistant_tokens": 1938,
+   "total_tokens": 9896,
+   "max_answer": 147,
+   "last_with_512": 10292,
+   "all_answers_512": 15126,
+   "events": [
+    51,
+    107
+   ],
+   "peaks": [
+    0.23340445177525623,
+    0.001357760302452822,
+    7.917442768975347,
+    0.02314718364503099
+   ]
+  },
+  {
+   "episode": 171,
+   "id": "cylinder_tray_vertical/epo_12",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2694,
+   "total_tokens": 13463,
+   "max_answer": 160,
+   "last_with_512": 13863,
+   "all_answers_512": 20497,
+   "events": [
+    57,
+    123
+   ],
+   "peaks": [
+    0.12173574177842758,
+    0.0017883830040091185,
+    7.966015315074408,
+    0.013037470005142725
+   ]
+  },
+  {
+   "episode": 172,
+   "id": "cylinder_tray_vertical/epo_13",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2407,
+   "total_tokens": 12077,
+   "max_answer": 152,
+   "last_with_512": 12473,
+   "all_answers_512": 18374,
+   "events": [
+    54,
+    114
+   ],
+   "peaks": [
+    0.31559713355981533,
+    0.002543163481365424,
+    7.824953673984276,
+    0.013038404270332577
+   ]
+  },
+  {
+   "episode": 173,
+   "id": "cylinder_tray_vertical/epo_14",
+   "turns": 13,
+   "images": 26,
+   "assistant_tokens": 1795,
+   "total_tokens": 9236,
+   "max_answer": 154,
+   "last_with_512": 9642,
+   "all_answers_512": 14097,
+   "events": [
+    48,
+    100
+   ],
+   "peaks": [
+    0.21487280097605693,
+    0.001753612729984223,
+    7.721657853077925,
+    0.015001140624430736
+   ]
+  },
+  {
+   "episode": 174,
+   "id": "cylinder_tray_vertical/epo_15",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 2095,
+   "total_tokens": 10616,
+   "max_answer": 152,
+   "last_with_512": 11017,
+   "all_answers_512": 16201,
+   "events": [
+    43,
+    96
+   ],
+   "peaks": [
+    0.365546837711904,
+    0.0015176486415634128,
+    7.520299196175641,
+    0.012206859415063217
+   ]
+  },
+  {
+   "episode": 175,
+   "id": "cylinder_tray_vertical/epo_16",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2824,
+   "total_tokens": 14039,
+   "max_answer": 153,
+   "last_with_512": 14431,
+   "all_answers_512": 21455,
+   "events": [
+    75,
+    134
+   ],
+   "peaks": [
+    0.2623668239311822,
+    0.0021721778908788,
+    7.5932930932501215,
+    0.013190338175910539
+   ]
+  },
+  {
+   "episode": 176,
+   "id": "cylinder_tray_vertical/epo_17",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2629,
+   "total_tokens": 13267,
+   "max_answer": 154,
+   "last_with_512": 13662,
+   "all_answers_512": 20366,
+   "events": [
+    68,
+    115
+   ],
+   "peaks": [
+    0.2190542077732113,
+    0.0018660399142644156,
+    7.616961336386052,
+    0.011226167831306038
+   ]
+  },
+  {
+   "episode": 177,
+   "id": "cylinder_tray_vertical/epo_18",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 2060,
+   "total_tokens": 10546,
+   "max_answer": 152,
+   "last_with_512": 10938,
+   "all_answers_512": 16166,
+   "events": [
+    49,
+    91
+   ],
+   "peaks": [
+    0.2876609249996349,
+    0.0028720289750635243,
+    7.7252119712018255,
+    0.01612451285051105
+   ]
+  },
+  {
+   "episode": 178,
+   "id": "cylinder_tray_vertical/epo_19",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2661,
+   "total_tokens": 13381,
+   "max_answer": 152,
+   "last_with_512": 13773,
+   "all_answers_512": 20448,
+   "events": [
+    51,
+    113
+   ],
+   "peaks": [
+    0.3369661198405798,
+    0.0018295341822545947,
+    7.767554312652083,
+    0.018464417692155212
+   ]
+  },
+  {
+   "episode": 179,
+   "id": "cylinder_tray_vertical/epo_20",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2803,
+   "total_tokens": 14092,
+   "max_answer": 154,
+   "last_with_512": 14492,
+   "all_answers_512": 21529,
+   "events": [
+    54,
+    136
+   ],
+   "peaks": [
+    0.18848633659231798,
+    0.0024142862541058087,
+    7.929609069809178,
+    0.012457853747634846
+   ]
+  },
+  {
+   "episode": 180,
+   "id": "cylinder_tray_vertical_stably/epo_1",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2794,
+   "total_tokens": 14592,
+   "max_answer": 146,
+   "last_with_512": 14975,
+   "all_answers_512": 22550,
+   "events": [
+    89,
+    149
+   ],
+   "peaks": [
+    0.2573820907229547,
+    0.0020974273602879074,
+    7.9001835421716615,
+    0.016765231423158517
+   ]
+  },
+  {
+   "episode": 181,
+   "id": "cylinder_tray_vertical_stably/epo_2",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2900,
+   "total_tokens": 15295,
+   "max_answer": 143,
+   "last_with_512": 15691,
+   "all_answers_512": 23659,
+   "events": [
+    53,
+    119
+   ],
+   "peaks": [
+    0.2804540726606259,
+    0.002858633765660509,
+    7.833690062799266,
+    0.01363560394085936
+   ]
+  },
+  {
+   "episode": 182,
+   "id": "cylinder_tray_vertical_stably/epo_3",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3506,
+   "total_tokens": 18105,
+   "max_answer": 149,
+   "last_with_512": 18498,
+   "all_answers_512": 27911,
+   "events": [
+    62,
+    140
+   ],
+   "peaks": [
+    0.2487063437192995,
+    0.0016773938353684345,
+    7.947112683232825,
+    0.01222506421383989
+   ]
+  },
+  {
+   "episode": 183,
+   "id": "cylinder_tray_vertical_stably/epo_4",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2262,
+   "total_tokens": 11966,
+   "max_answer": 143,
+   "last_with_512": 12369,
+   "all_answers_512": 18408,
+   "events": [
+    60,
+    102
+   ],
+   "peaks": [
+    0.18195166010929179,
+    0.0018595229425697006,
+    7.9198547966487345,
+    0.06416938280352441
+   ]
+  },
+  {
+   "episode": 184,
+   "id": "cylinder_tray_vertical_stably/epo_5",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2587,
+   "total_tokens": 13350,
+   "max_answer": 146,
+   "last_with_512": 13746,
+   "all_answers_512": 20491,
+   "events": [
+    69,
+    112
+   ],
+   "peaks": [
+    0.18710312122292289,
+    0.0024826324539199774,
+    7.952207240760263,
+    0.013727151508372896
+   ]
+  },
+  {
+   "episode": 185,
+   "id": "cylinder_tray_vertical_stably/epo_6",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3036,
+   "total_tokens": 15988,
+   "max_answer": 143,
+   "last_with_512": 16395,
+   "all_answers_512": 24728,
+   "events": [
+    52,
+    118
+   ],
+   "peaks": [
+    0.2934579710357849,
+    0.0023140137558912625,
+    7.9395213961548095,
+    0.013380326447789012
+   ]
+  },
+  {
+   "episode": 186,
+   "id": "cylinder_tray_vertical_stably/epo_7",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2679,
+   "total_tokens": 13933,
+   "max_answer": 143,
+   "last_with_512": 14329,
+   "all_answers_512": 21494,
+   "events": [
+    62,
+    98
+   ],
+   "peaks": [
+    0.22462209128661043,
+    0.0018106351577538615,
+    7.855819498944714,
+    0.014245580505280336
+   ]
+  },
+  {
+   "episode": 187,
+   "id": "cylinder_tray_vertical_stably/epo_8",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 2028,
+   "total_tokens": 10595,
+   "max_answer": 149,
+   "last_with_512": 10987,
+   "all_answers_512": 16247,
+   "events": [
+    43,
+    84
+   ],
+   "peaks": [
+    0.23824124125576784,
+    0.0027943707777119795,
+    7.8651319124347765,
+    0.014624084066466094
+   ]
+  },
+  {
+   "episode": 188,
+   "id": "cylinder_tray_vertical_stably/epo_9",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2435,
+   "total_tokens": 12645,
+   "max_answer": 149,
+   "last_with_512": 13037,
+   "all_answers_512": 19426,
+   "events": [
+    43,
+    89
+   ],
+   "peaks": [
+    0.16840939340860428,
+    0.0019048892022849474,
+    7.962135391966154,
+    0.015270089366575888
+   ]
+  },
+  {
+   "episode": 189,
+   "id": "cylinder_tray_vertical_stably/epo_10",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2699,
+   "total_tokens": 14011,
+   "max_answer": 148,
+   "last_with_512": 14408,
+   "all_answers_512": 21552,
+   "events": [
+    66,
+    112
+   ],
+   "peaks": [
+    0.15109564937745834,
+    0.002467858693021271,
+    7.773911499367612,
+    0.015684595914954597
+   ]
+  },
+  {
+   "episode": 190,
+   "id": "cylinder_tray_vertical_stably/epo_11",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 2038,
+   "total_tokens": 10572,
+   "max_answer": 147,
+   "last_with_512": 10972,
+   "all_answers_512": 16214,
+   "events": [
+    36,
+    75
+   ],
+   "peaks": [
+    0.21202497035816087,
+    0.0024548372701198727,
+    7.880793107295737,
+    0.013194007250849642
+   ]
+  },
+  {
+   "episode": 191,
+   "id": "cylinder_tray_vertical_stably/epo_12",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2269,
+   "total_tokens": 11902,
+   "max_answer": 146,
+   "last_with_512": 12295,
+   "all_answers_512": 18337,
+   "events": [
+    30,
+    80
+   ],
+   "peaks": [
+    0.22206472038707278,
+    0.0019294376500536814,
+    7.9254085068215865,
+    0.0148695981520333
+   ]
+  },
+  {
+   "episode": 192,
+   "id": "cylinder_tray_vertical_stably/epo_13",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2154,
+   "total_tokens": 11231,
+   "max_answer": 149,
+   "last_with_512": 11623,
+   "all_answers_512": 17269,
+   "events": [
+    32,
+    80
+   ],
+   "peaks": [
+    0.14103285457640305,
+    0.0010178485507051343,
+    7.920694414001845,
+    0.012688191509370962
+   ]
+  },
+  {
+   "episode": 193,
+   "id": "cylinder_tray_vertical_stably/epo_14",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2290,
+   "total_tokens": 11871,
+   "max_answer": 146,
+   "last_with_512": 12268,
+   "all_answers_512": 18285,
+   "events": [
+    37,
+    84
+   ],
+   "peaks": [
+    0.14322941764445124,
+    0.0019493892097757527,
+    7.733440372822432,
+    0.014455095123812338
+   ]
+  },
+  {
+   "episode": 194,
+   "id": "cylinder_tray_vertical_stably/epo_15",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2124,
+   "total_tokens": 11171,
+   "max_answer": 145,
+   "last_with_512": 11563,
+   "all_answers_512": 17239,
+   "events": [
+    38,
+    82
+   ],
+   "peaks": [
+    0.2333414668954411,
+    0.002056305266312419,
+    7.817474016586178,
+    0.015033295754754815
+   ]
+  },
+  {
+   "episode": 195,
+   "id": "cylinder_tray_vertical_stably/epo_16",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2808,
+   "total_tokens": 14608,
+   "max_answer": 146,
+   "last_with_512": 15000,
+   "all_answers_512": 22552,
+   "events": [
+    44,
+    106
+   ],
+   "peaks": [
+    0.2548508553713195,
+    0.0022755758390296354,
+    7.901126501961604,
+    0.012041594080518194
+   ]
+  },
+  {
+   "episode": 196,
+   "id": "cylinder_tray_vertical_stably/epo_17",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2582,
+   "total_tokens": 13237,
+   "max_answer": 149,
+   "last_with_512": 13629,
+   "all_answers_512": 20383,
+   "events": [
+    40,
+    92
+   ],
+   "peaks": [
+    0.1637056824507634,
+    0.001255712947157144,
+    7.965657537203064,
+    0.013270371374660717
+   ]
+  },
+  {
+   "episode": 197,
+   "id": "cylinder_tray_vertical_stably/epo_18",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 2067,
+   "total_tokens": 10579,
+   "max_answer": 146,
+   "last_with_512": 10971,
+   "all_answers_512": 16192,
+   "events": [
+    29,
+    67
+   ],
+   "peaks": [
+    0.19953562267272118,
+    0.002159434731825338,
+    7.951943158750567,
+    0.014071089928410468
+   ]
+  },
+  {
+   "episode": 198,
+   "id": "cylinder_tray_vertical_stably/epo_19",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2577,
+   "total_tokens": 13300,
+   "max_answer": 146,
+   "last_with_512": 13685,
+   "all_answers_512": 20451,
+   "events": [
+    42,
+    96
+   ],
+   "peaks": [
+    0.24326394645196128,
+    0.0017278262455480556,
+    7.9328053045565134,
+    0.01208663146095793
+   ]
+  },
+  {
+   "episode": 199,
+   "id": "cylinder_tray_vertical_stably/epo_20",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 2029,
+   "total_tokens": 10517,
+   "max_answer": 149,
+   "last_with_512": 10909,
+   "all_answers_512": 16168,
+   "events": [
+    35,
+    79
+   ],
+   "peaks": [
+    0.21274942568350982,
+    0.001738430038106611,
+    7.606654981001834,
+    0.016886182055574638
+   ]
+  },
+  {
+   "episode": 200,
+   "id": "cylindrical_bottle/epo_1",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2655,
+   "total_tokens": 14006,
+   "max_answer": 140,
+   "last_with_512": 14398,
+   "all_answers_512": 21591,
+   "events": [
+    73,
+    194
+   ],
+   "peaks": [
+    0.3020777391406563,
+    0.002368671592201639,
+    7.930384606057893,
+    0.5671410210556774
+   ]
+  },
+  {
+   "episode": 201,
+   "id": "cylindrical_bottle/epo_2",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3065,
+   "total_tokens": 16098,
+   "max_answer": 140,
+   "last_with_512": 16490,
+   "all_answers_512": 24809,
+   "events": [
+    71,
+    209
+   ],
+   "peaks": [
+    0.14237226147262827,
+    0.0026541658183859887,
+    7.963479139170267,
+    0.5705171421575321
+   ]
+  },
+  {
+   "episode": 202,
+   "id": "cylindrical_bottle/epo_3",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2333,
+   "total_tokens": 12565,
+   "max_answer": 143,
+   "last_with_512": 12963,
+   "all_answers_512": 19448,
+   "events": [
+    57,
+    168
+   ],
+   "peaks": [
+    0.2310593128674803,
+    0.001325617936786732,
+    7.914354048183592,
+    0.5116795357587822
+   ]
+  },
+  {
+   "episode": 203,
+   "id": "cylindrical_bottle/epo_4",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3557,
+   "total_tokens": 18283,
+   "max_answer": 146,
+   "last_with_512": 18681,
+   "all_answers_512": 28038,
+   "events": [
+    81,
+    202
+   ],
+   "peaks": [
+    0.17955509347868717,
+    0.002782377672735711,
+    7.986501111250156,
+    0.29259487221400915
+   ]
+  },
+  {
+   "episode": 204,
+   "id": "cylindrical_bottle/epo_5",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2696,
+   "total_tokens": 14047,
+   "max_answer": 143,
+   "last_with_512": 14439,
+   "all_answers_512": 21591,
+   "events": [
+    57,
+    180
+   ],
+   "peaks": [
+    0.26592985562463306,
+    0.0047371409046226345,
+    7.893598672342041,
+    0.7494586508643193
+   ]
+  },
+  {
+   "episode": 205,
+   "id": "cylindrical_bottle/epo_6",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3109,
+   "total_tokens": 16134,
+   "max_answer": 146,
+   "last_with_512": 16534,
+   "all_answers_512": 24801,
+   "events": [
+    60,
+    181
+   ],
+   "peaks": [
+    0.2458400664697887,
+    0.001965140558875568,
+    7.8815861347827685,
+    0.4681070298580053
+   ]
+  },
+  {
+   "episode": 206,
+   "id": "cylindrical_bottle/epo_7",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2954,
+   "total_tokens": 15471,
+   "max_answer": 142,
+   "last_with_512": 15870,
+   "all_answers_512": 23781,
+   "events": [
+    81,
+    199
+   ],
+   "peaks": [
+    0.1864981890696011,
+    0.003947664125170188,
+    7.930214372890557,
+    0.5732141288871201
+   ]
+  },
+  {
+   "episode": 207,
+   "id": "cylindrical_bottle/epo_8",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3111,
+   "total_tokens": 16166,
+   "max_answer": 145,
+   "last_with_512": 16565,
+   "all_answers_512": 24831,
+   "events": [
+    80,
+    216
+   ],
+   "peaks": [
+    0.272496730704028,
+    0.0025003374243865134,
+    7.954024138761461,
+    0.5945762317109915
+   ]
+  },
+  {
+   "episode": 208,
+   "id": "cylindrical_bottle/epo_9",
+   "turns": 29,
+   "images": 58,
+   "assistant_tokens": 3960,
+   "total_tokens": 20359,
+   "max_answer": 146,
+   "last_with_512": 20756,
+   "all_answers_512": 31247,
+   "events": [
+    99,
+    214
+   ],
+   "peaks": [
+    0.24002938396700743,
+    0.0028690765055706855,
+    7.960803979498554,
+    0.3561268970796368
+   ]
+  },
+  {
+   "episode": 209,
+   "id": "cylindrical_bottle/epo_10",
+   "turns": 28,
+   "images": 56,
+   "assistant_tokens": 3776,
+   "total_tokens": 19556,
+   "max_answer": 146,
+   "last_with_512": 19953,
+   "all_answers_512": 30116,
+   "events": [
+    66,
+    179
+   ],
+   "peaks": [
+    0.24557237425615563,
+    0.026968504955196256,
+    7.953068590173229,
+    0.4731919609416682
+   ]
+  },
+  {
+   "episode": 210,
+   "id": "cylindrical_bottle/epo_11",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2068,
+   "total_tokens": 11149,
+   "max_answer": 140,
+   "last_with_512": 11547,
+   "all_answers_512": 17273,
+   "events": [
+    52,
+    168
+   ],
+   "peaks": [
+    0.2426397636109503,
+    0.0022367281029070994,
+    7.9726407168516,
+    0.8635993839211341
+   ]
+  },
+  {
+   "episode": 211,
+   "id": "cylindrical_bottle/epo_12",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2198,
+   "total_tokens": 11834,
+   "max_answer": 143,
+   "last_with_512": 12233,
+   "all_answers_512": 18340,
+   "events": [
+    46,
+    170
+   ],
+   "peaks": [
+    0.2793783524241137,
+    0.002259723757972951,
+    7.8412754064629056,
+    0.8274247569571994
+   ]
+  },
+  {
+   "episode": 212,
+   "id": "cylindrical_bottle/epo_13",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2242,
+   "total_tokens": 11935,
+   "max_answer": 143,
+   "last_with_512": 12327,
+   "all_answers_512": 18397,
+   "events": [
+    71,
+    179
+   ],
+   "peaks": [
+    0.14038201510140164,
+    0.0029607531468492368,
+    7.956714145927327,
+    0.5715703373021012
+   ]
+  },
+  {
+   "episode": 213,
+   "id": "cylindrical_bottle/epo_14",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2544,
+   "total_tokens": 13349,
+   "max_answer": 145,
+   "last_with_512": 13746,
+   "all_answers_512": 20533,
+   "events": [
+    56,
+    162
+   ],
+   "peaks": [
+    0.1791468636596838,
+    0.004622945204095302,
+    7.96133154692103,
+    0.8618390531289774
+   ]
+  },
+  {
+   "episode": 214,
+   "id": "cylindrical_bottle/epo_15",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2053,
+   "total_tokens": 11186,
+   "max_answer": 146,
+   "last_with_512": 11580,
+   "all_answers_512": 17325,
+   "events": [
+    77,
+    222
+   ],
+   "peaks": [
+    0.28032702381487107,
+    0.0020023102816812306,
+    7.920404030098465,
+    1.547000513552848
+   ]
+  },
+  {
+   "episode": 215,
+   "id": "cylindrical_bottle/epo_16",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3085,
+   "total_tokens": 16054,
+   "max_answer": 146,
+   "last_with_512": 16448,
+   "all_answers_512": 24745,
+   "events": [
+    59,
+    175
+   ],
+   "peaks": [
+    0.23264540381070004,
+    0.01163149731951608,
+    7.881478287732572,
+    0.620877355406969
+   ]
+  },
+  {
+   "episode": 216,
+   "id": "cylindrical_bottle/epo_17",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2919,
+   "total_tokens": 15392,
+   "max_answer": 143,
+   "last_with_512": 15787,
+   "all_answers_512": 23737,
+   "events": [
+    79,
+    200
+   ],
+   "peaks": [
+    0.2521713560282522,
+    0.002296777304354072,
+    7.952446164545851,
+    1.1087054711704594
+   ]
+  },
+  {
+   "episode": 217,
+   "id": "cylindrical_bottle/epo_18",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3270,
+   "total_tokens": 16861,
+   "max_answer": 143,
+   "last_with_512": 17253,
+   "all_answers_512": 25879,
+   "events": [
+    62,
+    179
+   ],
+   "peaks": [
+    0.2466701273474584,
+    0.0037460432871527743,
+    7.874782536679979,
+    0.7797070725558253
+   ]
+  },
+  {
+   "episode": 218,
+   "id": "cylindrical_bottle/epo_19",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2742,
+   "total_tokens": 14663,
+   "max_answer": 140,
+   "last_with_512": 15055,
+   "all_answers_512": 22673,
+   "events": [
+    71,
+    169
+   ],
+   "peaks": [
+    0.13788984273643112,
+    0.001754809151708928,
+    7.948333158593693,
+    0.6277936664429059
+   ]
+  },
+  {
+   "episode": 219,
+   "id": "cylindrical_bottle/epo_20",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2396,
+   "total_tokens": 12625,
+   "max_answer": 143,
+   "last_with_512": 13024,
+   "all_answers_512": 19445,
+   "events": [
+    61,
+    158
+   ],
+   "peaks": [
+    0.19939083621013368,
+    0.0024530393706086785,
+    7.9115169215517716,
+    0.6233282936764163
+   ]
+  },
+  {
+   "episode": 220,
+   "id": "handle_lid/epo_1",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3172,
+   "total_tokens": 16709,
+   "max_answer": 142,
+   "last_with_512": 17108,
+   "all_answers_512": 25825,
+   "events": [
+    70,
+    155
+   ],
+   "peaks": [
+    0.23171160105672658,
+    0.002825091966286727,
+    7.816450601136045,
+    0.01847525248749799
+   ]
+  },
+  {
+   "episode": 221,
+   "id": "handle_lid/epo_2",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3291,
+   "total_tokens": 17431,
+   "max_answer": 140,
+   "last_with_512": 17830,
+   "all_answers_512": 26940,
+   "events": [
+    66,
+    168
+   ],
+   "peaks": [
+    0.18345408122161608,
+    0.0035685646437114064,
+    7.958140486319653,
+    0.14799281617069046
+   ]
+  },
+  {
+   "episode": 222,
+   "id": "handle_lid/epo_3",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3425,
+   "total_tokens": 18122,
+   "max_answer": 140,
+   "last_with_512": 18522,
+   "all_answers_512": 28009,
+   "events": [
+    101,
+    207
+   ],
+   "peaks": [
+    0.20483384394055051,
+    0.0019078711083754692,
+    7.980181702191999,
+    0.32098163015473163
+   ]
+  },
+  {
+   "episode": 223,
+   "id": "handle_lid/epo_4",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2638,
+   "total_tokens": 13997,
+   "max_answer": 140,
+   "last_with_512": 14393,
+   "all_answers_512": 21599,
+   "events": [
+    48,
+    134
+   ],
+   "peaks": [
+    0.1544991274254571,
+    0.0019354338270631628,
+    7.962430533448941,
+    0.24612028664965765
+   ]
+  },
+  {
+   "episode": 224,
+   "id": "handle_lid/epo_5",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2475,
+   "total_tokens": 13283,
+   "max_answer": 140,
+   "last_with_512": 13686,
+   "all_answers_512": 20536,
+   "events": [
+    48,
+    140
+   ],
+   "peaks": [
+    0.21392920408392585,
+    0.0014833700980909723,
+    7.983013215572174,
+    0.2710954068409423
+   ]
+  },
+  {
+   "episode": 225,
+   "id": "handle_lid/epo_6",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2880,
+   "total_tokens": 15390,
+   "max_answer": 140,
+   "last_with_512": 15793,
+   "all_answers_512": 23774,
+   "events": [
+    61,
+    148
+   ],
+   "peaks": [
+    0.1773487667600342,
+    0.002796079244121306,
+    7.833096450318991,
+    0.39813356017722434
+   ]
+  },
+  {
+   "episode": 226,
+   "id": "handle_lid/epo_7",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3309,
+   "total_tokens": 17486,
+   "max_answer": 140,
+   "last_with_512": 17882,
+   "all_answers_512": 26977,
+   "events": [
+    85,
+    174
+   ],
+   "peaks": [
+    0.19430967348748887,
+    0.003725828514564592,
+    7.890025348501741,
+    0.2992334938217136
+   ]
+  },
+  {
+   "episode": 227,
+   "id": "handle_lid/epo_8",
+   "turns": 29,
+   "images": 58,
+   "assistant_tokens": 3797,
+   "total_tokens": 20140,
+   "max_answer": 149,
+   "last_with_512": 20536,
+   "all_answers_512": 31191,
+   "events": [
+    72,
+    188
+   ],
+   "peaks": [
+    0.3169582944662548,
+    0.0017479161837402877,
+    7.990131413187148,
+    0.32099392847089625
+   ]
+  },
+  {
+   "episode": 228,
+   "id": "handle_lid/epo_9",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2888,
+   "total_tokens": 15378,
+   "max_answer": 142,
+   "last_with_512": 15774,
+   "all_answers_512": 23754,
+   "events": [
+    62,
+    160
+   ],
+   "peaks": [
+    0.29205542174726207,
+    0.003377397698159683,
+    7.861621970051727,
+    0.3290775207808899
+   ]
+  },
+  {
+   "episode": 229,
+   "id": "handle_lid/epo_10",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2651,
+   "total_tokens": 14046,
+   "max_answer": 142,
+   "last_with_512": 14442,
+   "all_answers_512": 21635,
+   "events": [
+    52,
+    122
+   ],
+   "peaks": [
+    0.2284875416542435,
+    0.001693996421136167,
+    7.949849055170797,
+    0.21814615819998118
+   ]
+  },
+  {
+   "episode": 230,
+   "id": "handle_lid/epo_11",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2261,
+   "total_tokens": 11947,
+   "max_answer": 140,
+   "last_with_512": 12346,
+   "all_answers_512": 18390,
+   "events": [
+    58,
+    140
+   ],
+   "peaks": [
+    0.13418598236345144,
+    0.0013302768911269871,
+    7.862219788329503,
+    0.4640702873926369
+   ]
+  },
+  {
+   "episode": 231,
+   "id": "handle_lid/epo_12",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2376,
+   "total_tokens": 13077,
+   "max_answer": 133,
+   "last_with_512": 13473,
+   "all_answers_512": 20429,
+   "events": [
+    28,
+    113
+   ],
+   "peaks": [
+    0.14860532508461108,
+    0.0023066245163689404,
+    7.886228502903019,
+    0.01910497002525609
+   ]
+  },
+  {
+   "episode": 232,
+   "id": "handle_lid/epo_13",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2648,
+   "total_tokens": 14016,
+   "max_answer": 148,
+   "last_with_512": 14412,
+   "all_answers_512": 21608,
+   "events": [
+    46,
+    132
+   ],
+   "peaks": [
+    0.25330737116735863,
+    0.003846695237794876,
+    7.85079613797225,
+    0.24500000000000005
+   ]
+  },
+  {
+   "episode": 233,
+   "id": "handle_lid/epo_14",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2794,
+   "total_tokens": 14709,
+   "max_answer": 140,
+   "last_with_512": 15105,
+   "all_answers_512": 22667,
+   "events": [
+    52,
+    132
+   ],
+   "peaks": [
+    0.24621459709274063,
+    0.0018227658766873866,
+    7.83337092189563,
+    0.3860072661379062
+   ]
+  },
+  {
+   "episode": 234,
+   "id": "handle_lid/epo_15",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2338,
+   "total_tokens": 12600,
+   "max_answer": 149,
+   "last_with_512": 12996,
+   "all_answers_512": 19478,
+   "events": [
+    44,
+    125
+   ],
+   "peaks": [
+    0.3201370490048659,
+    0.0018453880396645203,
+    7.980250622630846,
+    0.39005461526330115
+   ]
+  },
+  {
+   "episode": 235,
+   "id": "handle_lid/epo_16",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3002,
+   "total_tokens": 16047,
+   "max_answer": 141,
+   "last_with_512": 16446,
+   "all_answers_512": 24821,
+   "events": [
+    68,
+    156
+   ],
+   "peaks": [
+    0.14695167350286625,
+    0.0033508215796624902,
+    7.9037902300099026,
+    0.4480975999221712
+   ]
+  },
+  {
+   "episode": 236,
+   "id": "handle_lid/epo_17",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2599,
+   "total_tokens": 13903,
+   "max_answer": 142,
+   "last_with_512": 14295,
+   "all_answers_512": 21544,
+   "events": [
+    45,
+    120
+   ],
+   "peaks": [
+    0.326776894099711,
+    0.002496555403840255,
+    7.6890116399963935,
+    0.06935253076849608
+   ]
+  },
+  {
+   "episode": 237,
+   "id": "handle_lid/epo_18",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2888,
+   "total_tokens": 15374,
+   "max_answer": 142,
+   "last_with_512": 15774,
+   "all_answers_512": 23750,
+   "events": [
+    49,
+    121
+   ],
+   "peaks": [
+    0.1846164431150492,
+    0.0027101345036163434,
+    7.887743657092311,
+    0.19502300239498824
+   ]
+  },
+  {
+   "episode": 238,
+   "id": "handle_lid/epo_19",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2766,
+   "total_tokens": 14709,
+   "max_answer": 142,
+   "last_with_512": 15105,
+   "all_answers_512": 22695,
+   "events": [
+    45,
+    129
+   ],
+   "peaks": [
+    0.23103138697807812,
+    0.002894015532770279,
+    7.936000252016121,
+    0.40414067630547196
+   ]
+  },
+  {
+   "episode": 239,
+   "id": "handle_lid/epo_20",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2117,
+   "total_tokens": 11250,
+   "max_answer": 140,
+   "last_with_512": 11657,
+   "all_answers_512": 17325,
+   "events": [
+    37,
+    105
+   ],
+   "peaks": [
+    0.17487411210949086,
+    0.001494091714749699,
+    7.813795492588733,
+    0.18513500559789206
+   ]
+  },
+  {
+   "episode": 240,
+   "id": "knob/epo_1",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 1864,
+   "total_tokens": 10400,
+   "max_answer": 136,
+   "last_with_512": 10796,
+   "all_answers_512": 16216,
+   "events": [
+    73,
+    121
+   ],
+   "peaks": [
+    0.24506818910138486,
+    0.0022389511030334926,
+    7.733692520394123,
+    1.3790124939282462
+   ]
+  },
+  {
+   "episode": 241,
+   "id": "knob/epo_2",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2000,
+   "total_tokens": 11120,
+   "max_answer": 136,
+   "last_with_512": 11523,
+   "all_answers_512": 17312,
+   "events": [
+    72,
+    117
+   ],
+   "peaks": [
+    0.13564917584241554,
+    0.0018603139624812305,
+    7.8547565207331544,
+    1.323002090755541
+   ]
+  },
+  {
+   "episode": 242,
+   "id": "knob/epo_3",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2023,
+   "total_tokens": 11127,
+   "max_answer": 137,
+   "last_with_512": 11527,
+   "all_answers_512": 17296,
+   "events": [
+    76,
+    121
+   ],
+   "peaks": [
+    0.2973556909727737,
+    0.002389769788036932,
+    7.8535915350876255,
+    1.260015224850293
+   ]
+  },
+  {
+   "episode": 243,
+   "id": "knob/epo_4",
+   "turns": 13,
+   "images": 26,
+   "assistant_tokens": 1634,
+   "total_tokens": 9082,
+   "max_answer": 137,
+   "last_with_512": 9485,
+   "all_answers_512": 14104,
+   "events": [
+    70,
+    111
+   ],
+   "peaks": [
+    0.2300822104755158,
+    0.0022791522180373365,
+    7.88835217266572,
+    0.9620003211190259
+   ]
+  },
+  {
+   "episode": 244,
+   "id": "knob/epo_5",
+   "turns": 11,
+   "images": 22,
+   "assistant_tokens": 1374,
+   "total_tokens": 7719,
+   "max_answer": 137,
+   "last_with_512": 8126,
+   "all_answers_512": 11977,
+   "events": [
+    46,
+    87
+   ],
+   "peaks": [
+    0.10630636319741259,
+    0.0012237558059431015,
+    7.801852344155201,
+    1.2240111819626511
+   ]
+  },
+  {
+   "episode": 245,
+   "id": "knob/epo_6",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2567,
+   "total_tokens": 13906,
+   "max_answer": 137,
+   "last_with_512": 14302,
+   "all_answers_512": 21579,
+   "events": [
+    74,
+    110
+   ],
+   "peaks": [
+    0.2804317954446683,
+    0.002357541355107262,
+    7.992033533463183,
+    0.8550196844799263
+   ]
+  },
+  {
+   "episode": 246,
+   "id": "knob/epo_7",
+   "turns": 12,
+   "images": 24,
+   "assistant_tokens": 1491,
+   "total_tokens": 8381,
+   "max_answer": 139,
+   "last_with_512": 8784,
+   "all_answers_512": 13034,
+   "events": [
+    47,
+    85
+   ],
+   "peaks": [
+    0.0926363906710052,
+    0.002051046931369572,
+    7.699675317829967,
+    1.0830305068570931
+   ]
+  },
+  {
+   "episode": 247,
+   "id": "knob/epo_8",
+   "turns": 14,
+   "images": 28,
+   "assistant_tokens": 1824,
+   "total_tokens": 9824,
+   "max_answer": 140,
+   "last_with_512": 10216,
+   "all_answers_512": 15168,
+   "events": [
+    54,
+    90
+   ],
+   "peaks": [
+    0.20699058334177312,
+    0.002610170021709593,
+    7.660665767412124,
+    0.7949943858352904
+   ]
+  },
+  {
+   "episode": 248,
+   "id": "knob/epo_9",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2093,
+   "total_tokens": 11243,
+   "max_answer": 140,
+   "last_with_512": 11639,
+   "all_answers_512": 17342,
+   "events": [
+    94,
+    128
+   ],
+   "peaks": [
+    0.1253218336874819,
+    0.0028576652011512724,
+    7.638363699117763,
+    0.673059926733052
+   ]
+  },
+  {
+   "episode": 249,
+   "id": "knob/epo_10",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2041,
+   "total_tokens": 11176,
+   "max_answer": 140,
+   "last_with_512": 11575,
+   "all_answers_512": 17327,
+   "events": [
+    46,
+    83
+   ],
+   "peaks": [
+    0.2868500620802433,
+    0.0016126307585890521,
+    6.357208506884134,
+    0.9430169648319031
+   ]
+  },
+  {
+   "episode": 250,
+   "id": "knob/epo_11",
+   "turns": 9,
+   "images": 18,
+   "assistant_tokens": 1078,
+   "total_tokens": 6308,
+   "max_answer": 135,
+   "last_with_512": 6708,
+   "all_answers_512": 9838,
+   "events": [
+    27,
+    63
+   ],
+   "peaks": [
+    0.19533617537690212,
+    0.0012674625351857243,
+    7.7266292780228545,
+    0.7490000000000002
+   ]
+  },
+  {
+   "episode": 251,
+   "id": "knob/epo_12",
+   "turns": 11,
+   "images": 22,
+   "assistant_tokens": 1343,
+   "total_tokens": 7691,
+   "max_answer": 139,
+   "last_with_512": 8093,
+   "all_answers_512": 11980,
+   "events": [
+    34,
+    83
+   ],
+   "peaks": [
+    0.08195393721575932,
+    0.0022689187361813763,
+    7.91,
+    1.3360697892918478
+   ]
+  },
+  {
+   "episode": 252,
+   "id": "knob/epo_13",
+   "turns": 11,
+   "images": 22,
+   "assistant_tokens": 1390,
+   "total_tokens": 7719,
+   "max_answer": 140,
+   "last_with_512": 8125,
+   "all_answers_512": 11961,
+   "events": [
+    38,
+    75
+   ],
+   "peaks": [
+    0.2639069679007926,
+    0.00156054989047453,
+    7.347006193001338,
+    0.9730965891534407
+   ]
+  },
+  {
+   "episode": 253,
+   "id": "knob/epo_14",
+   "turns": 13,
+   "images": 26,
+   "assistant_tokens": 1641,
+   "total_tokens": 9052,
+   "max_answer": 140,
+   "last_with_512": 9452,
+   "all_answers_512": 14067,
+   "events": [
+    38,
+    78
+   ],
+   "peaks": [
+    0.2234984430849318,
+    0.002197403678015242,
+    7.930378301190934,
+    0.814048855463196
+   ]
+  },
+  {
+   "episode": 254,
+   "id": "knob/epo_15",
+   "turns": 9,
+   "images": 18,
+   "assistant_tokens": 1129,
+   "total_tokens": 6338,
+   "max_answer": 139,
+   "last_with_512": 6733,
+   "all_answers_512": 9817,
+   "events": [
+    31,
+    76
+   ],
+   "peaks": [
+    0.206965643537604,
+    0.001274895181686539,
+    7.46306907377923,
+    1.5530688774441426
+   ]
+  },
+  {
+   "episode": 255,
+   "id": "knob/epo_16",
+   "turns": 11,
+   "images": 22,
+   "assistant_tokens": 1425,
+   "total_tokens": 7761,
+   "max_answer": 140,
+   "last_with_512": 8157,
+   "all_answers_512": 11968,
+   "events": [
+    37,
+    72
+   ],
+   "peaks": [
+    0.1589149401475573,
+    0.0013563978022310388,
+    7.926417854239077,
+    0.8300491010453529
+   ]
+  },
+  {
+   "episode": 256,
+   "id": "knob/epo_17",
+   "turns": 13,
+   "images": 26,
+   "assistant_tokens": 1545,
+   "total_tokens": 8912,
+   "max_answer": 137,
+   "last_with_512": 9316,
+   "all_answers_512": 14023,
+   "events": [
+    54,
+    90
+   ],
+   "peaks": [
+    0.1187017038955856,
+    0.002943402425969082,
+    7.682063524861012,
+    0.9220356135941443
+   ]
+  },
+  {
+   "episode": 257,
+   "id": "knob/epo_18",
+   "turns": 12,
+   "images": 24,
+   "assistant_tokens": 1533,
+   "total_tokens": 8428,
+   "max_answer": 137,
+   "last_with_512": 8827,
+   "all_answers_512": 13039,
+   "events": [
+    48,
+    83
+   ],
+   "peaks": [
+    0.3233149715432754,
+    0.0025856151289375675,
+    6.962190747171469,
+    0.8790576146070862
+   ]
+  },
+  {
+   "episode": 258,
+   "id": "knob/epo_19",
+   "turns": 14,
+   "images": 28,
+   "assistant_tokens": 1667,
+   "total_tokens": 9577,
+   "max_answer": 129,
+   "last_with_512": 9973,
+   "all_answers_512": 15078,
+   "events": [
+    40,
+    76
+   ],
+   "peaks": [
+    0.2305226451679455,
+    0.001609884259478208,
+    7.884243781111794,
+    0.7840565670760565
+   ]
+  },
+  {
+   "episode": 259,
+   "id": "knob/epo_20",
+   "turns": 14,
+   "images": 28,
+   "assistant_tokens": 1793,
+   "total_tokens": 9780,
+   "max_answer": 137,
+   "last_with_512": 10183,
+   "all_answers_512": 15155,
+   "events": [
+    53,
+    90
+   ],
+   "peaks": [
+    0.1328111061012947,
+    0.0027041366971383147,
+    7.624139295684462,
+    0.9089935980323331
+   ]
+  },
+  {
+   "episode": 260,
+   "id": "pear_pot/epo_1",
+   "turns": 66,
+   "images": 132,
+   "assistant_tokens": 9021,
+   "total_tokens": 45991,
+   "max_answer": 152,
+   "last_with_512": 46391,
+   "all_answers_512": 70762,
+   "events": [
+    57,
+    122,
+    221,
+    289,
+    346,
+    437
+   ],
+   "peaks": [
+    0.2663389496620963,
+    0.006480271169082598,
+    7.914164516864684,
+    0.31597240751486144
+   ]
+  },
+  {
+   "episode": 261,
+   "id": "pear_pot/epo_2",
+   "turns": 48,
+   "images": 96,
+   "assistant_tokens": 6624,
+   "total_tokens": 33487,
+   "max_answer": 160,
+   "last_with_512": 33893,
+   "all_answers_512": 51439,
+   "events": [
+    32,
+    88,
+    183,
+    237,
+    291,
+    351
+   ],
+   "peaks": [
+    0.1915479300780906,
+    0.003041151152280042,
+    7.932880939482198,
+    1.083166246338567
+   ]
+  },
+  {
+   "episode": 262,
+   "id": "pear_pot/epo_3",
+   "turns": 54,
+   "images": 108,
+   "assistant_tokens": 7493,
+   "total_tokens": 37747,
+   "max_answer": 152,
+   "last_with_512": 38147,
+   "all_answers_512": 57902,
+   "events": [
+    33,
+    75,
+    160,
+    217,
+    269,
+    318
+   ],
+   "peaks": [
+    0.3254883064002794,
+    0.0022061313390842404,
+    7.919633829919159,
+    0.4410848996290629
+   ]
+  },
+  {
+   "episode": 263,
+   "id": "pear_pot/epo_4",
+   "turns": 60,
+   "images": 120,
+   "assistant_tokens": 8242,
+   "total_tokens": 41817,
+   "max_answer": 157,
+   "last_with_512": 42216,
+   "all_answers_512": 64295,
+   "events": [
+    43,
+    85,
+    146,
+    224,
+    281,
+    329
+   ],
+   "peaks": [
+    0.3648530336848732,
+    0.005129407191022358,
+    7.900848055746926,
+    0.5340056465851049
+   ]
+  },
+  {
+   "episode": 264,
+   "id": "pear_pot/epo_5",
+   "turns": 52,
+   "images": 104,
+   "assistant_tokens": 7233,
+   "total_tokens": 36339,
+   "max_answer": 157,
+   "last_with_512": 36735,
+   "all_answers_512": 55730,
+   "events": [
+    38,
+    82,
+    136,
+    195,
+    243,
+    295
+   ],
+   "peaks": [
+    0.5718032285724308,
+    0.0029816474842359387,
+    7.78692493863913,
+    0.1550820491681771
+   ]
+  },
+  {
+   "episode": 265,
+   "id": "pear_pot/epo_6",
+   "turns": 54,
+   "images": 108,
+   "assistant_tokens": 7541,
+   "total_tokens": 37718,
+   "max_answer": 158,
+   "last_with_512": 38118,
+   "all_answers_512": 57825,
+   "events": [
+    42,
+    92,
+    144,
+    185,
+    235,
+    278
+   ],
+   "peaks": [
+    0.43467951228627555,
+    0.0033960697601171145,
+    7.882442514855405,
+    0.5421750335423868
+   ]
+  },
+  {
+   "episode": 266,
+   "id": "pear_pot/epo_7",
+   "turns": 55,
+   "images": 110,
+   "assistant_tokens": 7559,
+   "total_tokens": 38304,
+   "max_answer": 158,
+   "last_with_512": 38707,
+   "all_answers_512": 58905,
+   "events": [
+    40,
+    79,
+    131,
+    187,
+    229,
+    281
+   ],
+   "peaks": [
+    0.4945872511599045,
+    0.0030667639447218534,
+    7.6983309879479735,
+    0.7350027152536163
+   ]
+  },
+  {
+   "episode": 267,
+   "id": "pear_pot/epo_8",
+   "turns": 59,
+   "images": 118,
+   "assistant_tokens": 8177,
+   "total_tokens": 41153,
+   "max_answer": 154,
+   "last_with_512": 41549,
+   "all_answers_512": 63184,
+   "events": [
+    48,
+    105,
+    158,
+    206,
+    255,
+    311
+   ],
+   "peaks": [
+    0.37008746925076846,
+    0.0060791040737915355,
+    7.947383217135054,
+    0.4130174526812983
+   ]
+  },
+  {
+   "episode": 268,
+   "id": "pear_pot/epo_9",
+   "turns": 65,
+   "images": 130,
+   "assistant_tokens": 9070,
+   "total_tokens": 45464,
+   "max_answer": 157,
+   "last_with_512": 45864,
+   "all_answers_512": 69674,
+   "events": [
+    57,
+    101,
+    178,
+    237,
+    299,
+    355
+   ],
+   "peaks": [
+    0.8713058580068339,
+    0.003196483705822957,
+    7.954853864151118,
+    0.6980058605036388
+   ]
+  },
+  {
+   "episode": 269,
+   "id": "pear_pot/epo_10",
+   "turns": 63,
+   "images": 126,
+   "assistant_tokens": 8727,
+   "total_tokens": 43884,
+   "max_answer": 154,
+   "last_with_512": 44280,
+   "all_answers_512": 67413,
+   "events": [
+    38,
+    92,
+    143,
+    196,
+    264,
+    325
+   ],
+   "peaks": [
+    0.4126759166171472,
+    0.004907393914696077,
+    7.937575196494204,
+    0.09302148739180711
+   ]
+  },
+  {
+   "episode": 270,
+   "id": "pear_pot/epo_11",
+   "turns": 62,
+   "images": 124,
+   "assistant_tokens": 8604,
+   "total_tokens": 43326,
+   "max_answer": 160,
+   "last_with_512": 43733,
+   "all_answers_512": 66466,
+   "events": [
+    53,
+    103,
+    163,
+    233,
+    290,
+    346
+   ],
+   "peaks": [
+    0.3934196600177274,
+    0.004082289526996595,
+    7.935968749938471,
+    0.38712840111809566
+   ]
+  },
+  {
+   "episode": 271,
+   "id": "pear_pot/epo_12",
+   "turns": 55,
+   "images": 110,
+   "assistant_tokens": 7718,
+   "total_tokens": 38510,
+   "max_answer": 160,
+   "last_with_512": 38906,
+   "all_answers_512": 58952,
+   "events": [
+    54,
+    101,
+    150,
+    188,
+    237,
+    288
+   ],
+   "peaks": [
+    0.554450634011141,
+    0.0030759618485706533,
+    7.976032848477995,
+    0.5330550819964908
+   ]
+  },
+  {
+   "episode": 272,
+   "id": "pear_pot/epo_13",
+   "turns": 49,
+   "images": 98,
+   "assistant_tokens": 6787,
+   "total_tokens": 34095,
+   "max_answer": 153,
+   "last_with_512": 34491,
+   "all_answers_512": 52396,
+   "events": [
+    44,
+    81,
+    133,
+    206,
+    254,
+    310
+   ],
+   "peaks": [
+    0.5794992864527385,
+    0.004443371558688459,
+    7.963121247350187,
+    0.017117239954683
+   ]
+  },
+  {
+   "episode": 273,
+   "id": "pear_pot/epo_14",
+   "turns": 59,
+   "images": 118,
+   "assistant_tokens": 8181,
+   "total_tokens": 41110,
+   "max_answer": 161,
+   "last_with_512": 41509,
+   "all_answers_512": 63137,
+   "events": [
+    50,
+    100,
+    157,
+    218,
+    270,
+    316
+   ],
+   "peaks": [
+    0.47099342003675543,
+    0.004186551636335479,
+    7.908090793611314,
+    0.39501078036643
+   ]
+  },
+  {
+   "episode": 274,
+   "id": "pear_pot/epo_15",
+   "turns": 60,
+   "images": 120,
+   "assistant_tokens": 8319,
+   "total_tokens": 41696,
+   "max_answer": 154,
+   "last_with_512": 42109,
+   "all_answers_512": 64097,
+   "events": [
+    40,
+    79,
+    138,
+    225,
+    269,
+    324
+   ],
+   "peaks": [
+    0.5291130093331876,
+    0.0029913879257927986,
+    7.9626691504796305,
+    0.030986318715736164
+   ]
+  },
+  {
+   "episode": 275,
+   "id": "pear_pot/epo_16",
+   "turns": 66,
+   "images": 132,
+   "assistant_tokens": 9038,
+   "total_tokens": 46015,
+   "max_answer": 160,
+   "last_with_512": 46414,
+   "all_answers_512": 70769,
+   "events": [
+    63,
+    108,
+    157,
+    207,
+    251,
+    322
+   ],
+   "peaks": [
+    0.3906520970704761,
+    0.0056841896299128815,
+    7.955036140709856,
+    0.7000876069843655
+   ]
+  },
+  {
+   "episode": 276,
+   "id": "pear_pot/epo_17",
+   "turns": 61,
+   "images": 122,
+   "assistant_tokens": 8379,
+   "total_tokens": 42493,
+   "max_answer": 160,
+   "last_with_512": 42885,
+   "all_answers_512": 65346,
+   "events": [
+    62,
+    100,
+    138,
+    194,
+    235,
+    288
+   ],
+   "peaks": [
+    0.4529806016953484,
+    0.005794710216958938,
+    7.953338921484486,
+    0.06309074262875056
+   ]
+  },
+  {
+   "episode": 277,
+   "id": "pear_pot/epo_18",
+   "turns": 63,
+   "images": 126,
+   "assistant_tokens": 8614,
+   "total_tokens": 43932,
+   "max_answer": 158,
+   "last_with_512": 44328,
+   "all_answers_512": 67574,
+   "events": [
+    53,
+    100,
+    159,
+    227,
+    276,
+    326
+   ],
+   "peaks": [
+    0.40311372697703496,
+    0.004434776497107036,
+    7.840943820739953,
+    0.04510256773674786
+   ]
+  },
+  {
+   "episode": 278,
+   "id": "pear_pot/epo_19",
+   "turns": 61,
+   "images": 122,
+   "assistant_tokens": 8273,
+   "total_tokens": 42445,
+   "max_answer": 153,
+   "last_with_512": 42845,
+   "all_answers_512": 65404,
+   "events": [
+    39,
+    79,
+    137,
+    205,
+    256,
+    305
+   ],
+   "peaks": [
+    0.30109223586167544,
+    0.0055662565222147535,
+    7.849025417209451,
+    0.5210100702052091
+   ]
+  },
+  {
+   "episode": 279,
+   "id": "pear_pot/epo_20",
+   "turns": 58,
+   "images": 116,
+   "assistant_tokens": 8054,
+   "total_tokens": 40333,
+   "max_answer": 161,
+   "last_with_512": 40729,
+   "all_answers_512": 61975,
+   "events": [
+    44,
+    91,
+    139,
+    184,
+    232,
+    279
+   ],
+   "peaks": [
+    0.25872541448931147,
+    0.004889742563712713,
+    7.913096738951193,
+    0.017721341742926375
+   ]
+  },
+  {
+   "episode": 280,
+   "id": "rectangular_bottle/epo_1",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2794,
+   "total_tokens": 14668,
+   "max_answer": 140,
+   "last_with_512": 15063,
+   "all_answers_512": 22626,
+   "events": [
+    64,
+    175
+   ],
+   "peaks": [
+    0.19055742600708434,
+    0.0028311054250902993,
+    7.7957744964820535,
+    0.4710446128835961
+   ]
+  },
+  {
+   "episode": 281,
+   "id": "rectangular_bottle/epo_2",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3372,
+   "total_tokens": 17526,
+   "max_answer": 146,
+   "last_with_512": 17918,
+   "all_answers_512": 26954,
+   "events": [
+    75,
+    185
+   ],
+   "peaks": [
+    0.26959166872836526,
+    0.002712344791108455,
+    7.97128596902658,
+    0.3045263655558663
+   ]
+  },
+  {
+   "episode": 282,
+   "id": "rectangular_bottle/epo_3",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3219,
+   "total_tokens": 16792,
+   "max_answer": 140,
+   "last_with_512": 17184,
+   "all_answers_512": 25861,
+   "events": [
+    58,
+    179
+   ],
+   "peaks": [
+    0.1649957883301696,
+    0.002839312861667274,
+    7.968368716368489,
+    0.5577569544265412
+   ]
+  },
+  {
+   "episode": 283,
+   "id": "rectangular_bottle/epo_4",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3024,
+   "total_tokens": 16065,
+   "max_answer": 140,
+   "last_with_512": 16458,
+   "all_answers_512": 24817,
+   "events": [
+    75,
+    186
+   ],
+   "peaks": [
+    0.19765121988320916,
+    0.0026536684416666985,
+    7.9784898320421505,
+    0.29626336030519385
+   ]
+  },
+  {
+   "episode": 284,
+   "id": "rectangular_bottle/epo_5",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2643,
+   "total_tokens": 13991,
+   "max_answer": 140,
+   "last_with_512": 14386,
+   "all_answers_512": 21588,
+   "events": [
+    80,
+    173
+   ],
+   "peaks": [
+    0.3753708307916717,
+    0.0009614039686322727,
+    7.77414303958964,
+    0.5178800668233541
+   ]
+  },
+  {
+   "episode": 285,
+   "id": "rectangular_bottle/epo_6",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3126,
+   "total_tokens": 16719,
+   "max_answer": 138,
+   "last_with_512": 17116,
+   "all_answers_512": 25881,
+   "events": [
+    69,
+    174
+   ],
+   "peaks": [
+    0.29606609786734556,
+    0.002952483657224872,
+    7.9304476544517986,
+    0.37530515877568144
+   ]
+  },
+  {
+   "episode": 286,
+   "id": "rectangular_bottle/epo_7",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2923,
+   "total_tokens": 15383,
+   "max_answer": 140,
+   "last_with_512": 15775,
+   "all_answers_512": 23724,
+   "events": [
+    64,
+    164
+   ],
+   "peaks": [
+    0.1864863822920487,
+    0.0023497908246369204,
+    7.890278829040201,
+    0.3851563845052302
+   ]
+  },
+  {
+   "episode": 287,
+   "id": "rectangular_bottle/epo_8",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3139,
+   "total_tokens": 16649,
+   "max_answer": 140,
+   "last_with_512": 17041,
+   "all_answers_512": 25798,
+   "events": [
+    57,
+    167
+   ],
+   "peaks": [
+    0.43164849562020186,
+    0.002014609347304107,
+    7.929924337596164,
+    0.46418974720405665
+   ]
+  },
+  {
+   "episode": 288,
+   "id": "rectangular_bottle/epo_9",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2644,
+   "total_tokens": 14011,
+   "max_answer": 140,
+   "last_with_512": 14403,
+   "all_answers_512": 21607,
+   "events": [
+    64,
+    169
+   ],
+   "peaks": [
+    0.21434988903519525,
+    0.002054404383649015,
+    7.950867877156555,
+    0.5655969832441369
+   ]
+  },
+  {
+   "episode": 289,
+   "id": "rectangular_bottle/epo_10",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2776,
+   "total_tokens": 14701,
+   "max_answer": 140,
+   "last_with_512": 15093,
+   "all_answers_512": 22677,
+   "events": [
+    62,
+    161
+   ],
+   "peaks": [
+    0.34316022850087985,
+    0.0025702498435182944,
+    7.904542997542616,
+    0.3614429602626849
+   ]
+  },
+  {
+   "episode": 290,
+   "id": "rectangular_bottle/epo_11",
+   "turns": 15,
+   "images": 30,
+   "assistant_tokens": 1929,
+   "total_tokens": 10470,
+   "max_answer": 140,
+   "last_with_512": 10863,
+   "all_answers_512": 16221,
+   "events": [
+    35,
+    139
+   ],
+   "peaks": [
+    0.2589653508049374,
+    0.002113045003352745,
+    7.964044198772381,
+    0.8265781140856585
+   ]
+  },
+  {
+   "episode": 291,
+   "id": "rectangular_bottle/epo_12",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2369,
+   "total_tokens": 12626,
+   "max_answer": 140,
+   "last_with_512": 13020,
+   "all_answers_512": 19473,
+   "events": [
+    72,
+    177
+   ],
+   "peaks": [
+    0.12458590676844446,
+    0.0015353957548500997,
+    7.970602235715941,
+    0.7717890666827503
+   ]
+  },
+  {
+   "episode": 292,
+   "id": "rectangular_bottle/epo_13",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2481,
+   "total_tokens": 13314,
+   "max_answer": 140,
+   "last_with_512": 13710,
+   "all_answers_512": 20561,
+   "events": [
+    56,
+    179
+   ],
+   "peaks": [
+    0.29104535437018214,
+    0.0017025226852263478,
+    7.860998664291961,
+    0.8264267560897695
+   ]
+  },
+  {
+   "episode": 293,
+   "id": "rectangular_bottle/epo_14",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2082,
+   "total_tokens": 11206,
+   "max_answer": 140,
+   "last_with_512": 11598,
+   "all_answers_512": 17316,
+   "events": [
+    59,
+    156
+   ],
+   "peaks": [
+    0.1992442501304146,
+    0.0017441039043597805,
+    7.721567198438409,
+    0.8792406669729899
+   ]
+  },
+  {
+   "episode": 294,
+   "id": "rectangular_bottle/epo_15",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2233,
+   "total_tokens": 11927,
+   "max_answer": 140,
+   "last_with_512": 12319,
+   "all_answers_512": 18398,
+   "events": [
+    47,
+    157
+   ],
+   "peaks": [
+    0.13322276746594988,
+    0.0012648550075189794,
+    7.9847980563067456,
+    0.8255432343484653
+   ]
+  },
+  {
+   "episode": 295,
+   "id": "rectangular_bottle/epo_16",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2811,
+   "total_tokens": 15281,
+   "max_answer": 137,
+   "last_with_512": 15676,
+   "all_answers_512": 23734,
+   "events": [
+    77,
+    170
+   ],
+   "peaks": [
+    0.3521786499796769,
+    0.002200948089506086,
+    7.947955712005449,
+    0.6500835762123898
+   ]
+  },
+  {
+   "episode": 296,
+   "id": "rectangular_bottle/epo_17",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2743,
+   "total_tokens": 14668,
+   "max_answer": 140,
+   "last_with_512": 15060,
+   "all_answers_512": 22677,
+   "events": [
+    57,
+    180
+   ],
+   "peaks": [
+    0.2920714850923893,
+    0.003249051278899675,
+    7.856742327453538,
+    0.7815213592766027
+   ]
+  },
+  {
+   "episode": 297,
+   "id": "rectangular_bottle/epo_18",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2419,
+   "total_tokens": 12683,
+   "max_answer": 140,
+   "last_with_512": 13075,
+   "all_answers_512": 19480,
+   "events": [
+    46,
+    151
+   ],
+   "peaks": [
+    0.22561221400514303,
+    0.002474551440970651,
+    7.842767368728974,
+    0.7144399920674018
+   ]
+  },
+  {
+   "episode": 298,
+   "id": "rectangular_bottle/epo_19",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2182,
+   "total_tokens": 11890,
+   "max_answer": 135,
+   "last_with_512": 12282,
+   "all_answers_512": 18412,
+   "events": [
+    37,
+    136
+   ],
+   "peaks": [
+    0.25660441438697956,
+    0.0014080844520260839,
+    7.955432106428917,
+    0.8968383765128098
+   ]
+  },
+  {
+   "episode": 299,
+   "id": "rectangular_bottle/epo_20",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2133,
+   "total_tokens": 11266,
+   "max_answer": 140,
+   "last_with_512": 11658,
+   "all_answers_512": 17325,
+   "events": [
+    34,
+    139
+   ],
+   "peaks": [
+    0.11378438685902775,
+    0.0018102102940993658,
+    7.862753970460987,
+    0.7132118617414012
+   ]
+  },
+  {
+   "episode": 300,
+   "id": "rectangular_box/epo_1",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3354,
+   "total_tokens": 18012,
+   "max_answer": 140,
+   "last_with_512": 18416,
+   "all_answers_512": 27970,
+   "events": [
+    70,
+    171
+   ],
+   "peaks": [
+    0.37519124636984613,
+    0.003067833461695481,
+    7.957977129899282,
+    0.07300684595212432
+   ]
+  },
+  {
+   "episode": 301,
+   "id": "rectangular_box/epo_2",
+   "turns": 29,
+   "images": 58,
+   "assistant_tokens": 3859,
+   "total_tokens": 20272,
+   "max_answer": 141,
+   "last_with_512": 20685,
+   "all_answers_512": 31261,
+   "events": [
+    94,
+    198
+   ],
+   "peaks": [
+    0.428617112282293,
+    0.004681574562655304,
+    7.860413475129663,
+    0.32609480699608295
+   ]
+  },
+  {
+   "episode": 302,
+   "id": "rectangular_box/epo_3",
+   "turns": 29,
+   "images": 58,
+   "assistant_tokens": 3787,
+   "total_tokens": 20188,
+   "max_answer": 140,
+   "last_with_512": 20601,
+   "all_answers_512": 31249,
+   "events": [
+    77,
+    205
+   ],
+   "peaks": [
+    0.3157777390478574,
+    0.0025911412454562226,
+    7.956531907810086,
+    0.7740045403008649
+   ]
+  },
+  {
+   "episode": 303,
+   "id": "rectangular_box/epo_4",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2904,
+   "total_tokens": 15382,
+   "max_answer": 142,
+   "last_with_512": 15792,
+   "all_answers_512": 23742,
+   "events": [
+    63,
+    154
+   ],
+   "peaks": [
+    0.20330184033522386,
+    0.0025996021005182217,
+    7.859707373687651,
+    0.31305248958012905
+   ]
+  },
+  {
+   "episode": 304,
+   "id": "rectangular_box/epo_5",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3030,
+   "total_tokens": 16022,
+   "max_answer": 141,
+   "last_with_512": 16418,
+   "all_answers_512": 24768,
+   "events": [
+    72,
+    174
+   ],
+   "peaks": [
+    0.20713967946563122,
+    0.0037713081897487824,
+    7.958222163272399,
+    0.2800003496525958
+   ]
+  },
+  {
+   "episode": 305,
+   "id": "rectangular_box/epo_6",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3337,
+   "total_tokens": 17519,
+   "max_answer": 141,
+   "last_with_512": 17929,
+   "all_answers_512": 26982,
+   "events": [
+    80,
+    161
+   ],
+   "peaks": [
+    0.36717242900403524,
+    0.002807933901806988,
+    7.989274059637711,
+    0.5500735805086461
+   ]
+  },
+  {
+   "episode": 306,
+   "id": "rectangular_box/epo_7",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2793,
+   "total_tokens": 14727,
+   "max_answer": 145,
+   "last_with_512": 15137,
+   "all_answers_512": 22686,
+   "events": [
+    60,
+    171
+   ],
+   "peaks": [
+    0.3603793237314603,
+    0.002539362830503848,
+    7.920826977027083,
+    0.24521510438132046
+   ]
+  },
+  {
+   "episode": 307,
+   "id": "rectangular_box/epo_8",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2935,
+   "total_tokens": 15418,
+   "max_answer": 140,
+   "last_with_512": 15825,
+   "all_answers_512": 23747,
+   "events": [
+    56,
+    130
+   ],
+   "peaks": [
+    0.12739161058505585,
+    0.0020875716459290506,
+    7.295484905062858,
+    0.2390749432155842
+   ]
+  },
+  {
+   "episode": 308,
+   "id": "rectangular_box/epo_9",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3377,
+   "total_tokens": 18068,
+   "max_answer": 142,
+   "last_with_512": 18481,
+   "all_answers_512": 28003,
+   "events": [
+    79,
+    192
+   ],
+   "peaks": [
+    0.228402661067465,
+    0.0014335407082018106,
+    7.864985696109053,
+    0.29500945939052453
+   ]
+  },
+  {
+   "episode": 309,
+   "id": "rectangular_box/epo_10",
+   "turns": 24,
+   "images": 48,
+   "assistant_tokens": 3238,
+   "total_tokens": 16828,
+   "max_answer": 142,
+   "last_with_512": 17234,
+   "all_answers_512": 25878,
+   "events": [
+    67,
+    160
+   ],
+   "peaks": [
+    0.1836824787252749,
+    0.002954174303005304,
+    7.804690897146409,
+    0.4780254525466039
+   ]
+  },
+  {
+   "episode": 310,
+   "id": "rectangular_box/epo_11",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 2114,
+   "total_tokens": 11230,
+   "max_answer": 140,
+   "last_with_512": 11632,
+   "all_answers_512": 17308,
+   "events": [
+    60,
+    145
+   ],
+   "peaks": [
+    0.2605668146529077,
+    0.0023638157903708395,
+    7.7692020182255535,
+    0.4501155782597757
+   ]
+  },
+  {
+   "episode": 311,
+   "id": "rectangular_box/epo_12",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2656,
+   "total_tokens": 14018,
+   "max_answer": 140,
+   "last_with_512": 14418,
+   "all_answers_512": 21602,
+   "events": [
+    66,
+    147
+   ],
+   "peaks": [
+    0.3153939098390595,
+    0.002639394554710868,
+    7.932130861250335,
+    0.5120445106676207
+   ]
+  },
+  {
+   "episode": 312,
+   "id": "rectangular_box/epo_13",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2521,
+   "total_tokens": 13343,
+   "max_answer": 140,
+   "last_with_512": 13756,
+   "all_answers_512": 20550,
+   "events": [
+    45,
+    127
+   ],
+   "peaks": [
+    0.22432829901396206,
+    0.0034301087467450233,
+    7.783803697421974,
+    0.3900050630068857
+   ]
+  },
+  {
+   "episode": 313,
+   "id": "rectangular_box/epo_14",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2514,
+   "total_tokens": 13349,
+   "max_answer": 141,
+   "last_with_512": 13752,
+   "all_answers_512": 20563,
+   "events": [
+    54,
+    135
+   ],
+   "peaks": [
+    0.2988451920967436,
+    0.004161734992004845,
+    7.910278124061125,
+    0.6279972034320414
+   ]
+  },
+  {
+   "episode": 314,
+   "id": "rectangular_box/epo_15",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3606,
+   "total_tokens": 18870,
+   "max_answer": 140,
+   "last_with_512": 19273,
+   "all_answers_512": 29088,
+   "events": [
+    78,
+    194
+   ],
+   "peaks": [
+    0.3384130102068425,
+    0.0017640749117566966,
+    7.929306400940754,
+    0.2590058329558378
+   ]
+  },
+  {
+   "episode": 315,
+   "id": "rectangular_box/epo_16",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2587,
+   "total_tokens": 13917,
+   "max_answer": 140,
+   "last_with_512": 14316,
+   "all_answers_512": 21570,
+   "events": [
+    56,
+    129
+   ],
+   "peaks": [
+    0.2346877494587403,
+    0.0015590873175802648,
+    7.810742602339421,
+    0.624006353083021
+   ]
+  },
+  {
+   "episode": 316,
+   "id": "rectangular_box/epo_17",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2645,
+   "total_tokens": 13985,
+   "max_answer": 140,
+   "last_with_512": 14385,
+   "all_answers_512": 21580,
+   "events": [
+    61,
+    159
+   ],
+   "peaks": [
+    0.3379246231339304,
+    0.002394572748236092,
+    7.986920558012328,
+    0.386
+   ]
+  },
+  {
+   "episode": 317,
+   "id": "rectangular_box/epo_18",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 2983,
+   "total_tokens": 16009,
+   "max_answer": 137,
+   "last_with_512": 16405,
+   "all_answers_512": 24802,
+   "events": [
+    47,
+    136
+   ],
+   "peaks": [
+    0.19353407385176094,
+    0.0030785757511637814,
+    7.8994366887772465,
+    0.3040400144213407
+   ]
+  },
+  {
+   "episode": 318,
+   "id": "rectangular_box/epo_19",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3271,
+   "total_tokens": 17436,
+   "max_answer": 142,
+   "last_with_512": 17849,
+   "all_answers_512": 26965,
+   "events": [
+    54,
+    157
+   ],
+   "peaks": [
+    0.20327594017071401,
+    0.003044328307906334,
+    7.730439832247582,
+    0.3920113320501602
+   ]
+  },
+  {
+   "episode": 319,
+   "id": "rectangular_box/epo_20",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2778,
+   "total_tokens": 14696,
+   "max_answer": 140,
+   "last_with_512": 15102,
+   "all_answers_512": 22670,
+   "events": [
+    76,
+    176
+   ],
+   "peaks": [
+    0.1944934140103747,
+    0.0030779157551700594,
+    7.545952557497296,
+    0.4689940776845232
+   ]
+  },
+  {
+   "episode": 320,
+   "id": "rectangular_target/epo_1",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2152,
+   "total_tokens": 11811,
+   "max_answer": 137,
+   "last_with_512": 12221,
+   "all_answers_512": 18363,
+   "events": [
+    41,
+    139
+   ],
+   "peaks": [
+    0.12209311080423214,
+    0.002662126314847514,
+    7.702746263508879,
+    0.08429238848213834
+   ]
+  },
+  {
+   "episode": 321,
+   "id": "rectangular_target/epo_2",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3311,
+   "total_tokens": 18048,
+   "max_answer": 137,
+   "last_with_512": 18455,
+   "all_answers_512": 28049,
+   "events": [
+    73,
+    187
+   ],
+   "peaks": [
+    0.2693534420591252,
+    0.003956555827982972,
+    7.92631692528125,
+    0.314043302620955
+   ]
+  },
+  {
+   "episode": 322,
+   "id": "rectangular_target/epo_3",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3374,
+   "total_tokens": 18664,
+   "max_answer": 136,
+   "last_with_512": 19074,
+   "all_answers_512": 29114,
+   "events": [
+    68,
+    176
+   ],
+   "peaks": [
+    0.2541430994563625,
+    0.0035898042342343626,
+    7.59227897274593,
+    0.39098687221896516
+   ]
+  },
+  {
+   "episode": 323,
+   "id": "rectangular_target/epo_4",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3456,
+   "total_tokens": 18734,
+   "max_answer": 140,
+   "last_with_512": 19137,
+   "all_answers_512": 29102,
+   "events": [
+    80,
+    169
+   ],
+   "peaks": [
+    0.27281065856470677,
+    0.0033373016081113377,
+    7.929546014747626,
+    0.29098495848704375
+   ]
+  },
+  {
+   "episode": 324,
+   "id": "rectangular_target/epo_5",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3415,
+   "total_tokens": 18107,
+   "max_answer": 140,
+   "last_with_512": 18503,
+   "all_answers_512": 28004,
+   "events": [
+    84,
+    188
+   ],
+   "peaks": [
+    0.3365831301288366,
+    0.0034802425592133767,
+    7.9723145948965195,
+    0.2252902605617043
+   ]
+  },
+  {
+   "episode": 325,
+   "id": "rectangular_target/epo_6",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 3826,
+   "total_tokens": 20753,
+   "max_answer": 137,
+   "last_with_512": 21163,
+   "all_answers_512": 32287,
+   "events": [
+    95,
+    197
+   ],
+   "peaks": [
+    0.33977400820828957,
+    0.0024381458479052734,
+    7.925332800583204,
+    0.20412571106617058
+   ]
+  },
+  {
+   "episode": 326,
+   "id": "rectangular_target/epo_7",
+   "turns": 34,
+   "images": 68,
+   "assistant_tokens": 4347,
+   "total_tokens": 23494,
+   "max_answer": 140,
+   "last_with_512": 23904,
+   "all_answers_512": 36555,
+   "events": [
+    74,
+    217
+   ],
+   "peaks": [
+    0.3205548060490696,
+    0.0020045777582939368,
+    7.790051347712672,
+    0.2581233127734716
+   ]
+  },
+  {
+   "episode": 327,
+   "id": "rectangular_target/epo_8",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 2924,
+   "total_tokens": 15992,
+   "max_answer": 134,
+   "last_with_512": 16402,
+   "all_answers_512": 24844,
+   "events": [
+    90,
+    184
+   ],
+   "peaks": [
+    0.24805377799715214,
+    0.0023910306400242816,
+    7.956689009883442,
+    0.22901956386917127
+   ]
+  },
+  {
+   "episode": 328,
+   "id": "rectangular_target/epo_9",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3399,
+   "total_tokens": 18677,
+   "max_answer": 137,
+   "last_with_512": 19087,
+   "all_answers_512": 29102,
+   "events": [
+    82,
+    201
+   ],
+   "peaks": [
+    0.29738075152154375,
+    0.002756192761886211,
+    7.981816835783692,
+    0.2600741917294236
+   ]
+  },
+  {
+   "episode": 329,
+   "id": "rectangular_target/epo_10",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2810,
+   "total_tokens": 15307,
+   "max_answer": 140,
+   "last_with_512": 15707,
+   "all_answers_512": 23761,
+   "events": [
+    65,
+    166
+   ],
+   "peaks": [
+    0.2212684103220537,
+    0.0034249855603781885,
+    7.951333221542161,
+    0.31809976384815186
+   ]
+  },
+  {
+   "episode": 330,
+   "id": "rectangular_target/epo_11",
+   "turns": 16,
+   "images": 32,
+   "assistant_tokens": 1957,
+   "total_tokens": 11022,
+   "max_answer": 140,
+   "last_with_512": 11425,
+   "all_answers_512": 17257,
+   "events": [
+    36,
+    101
+   ],
+   "peaks": [
+    0.2289432359000442,
+    0.0019647048135208694,
+    7.9733180044445735,
+    0.019646863564239156
+   ]
+  },
+  {
+   "episode": 331,
+   "id": "rectangular_target/epo_12",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2369,
+   "total_tokens": 13199,
+   "max_answer": 140,
+   "last_with_512": 13612,
+   "all_answers_512": 20558,
+   "events": [
+    44,
+    134
+   ],
+   "peaks": [
+    0.26697119540240666,
+    0.002034389952966645,
+    7.712463938327361,
+    0.23314179672376412
+   ]
+  },
+  {
+   "episode": 332,
+   "id": "rectangular_target/epo_13",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3220,
+   "total_tokens": 17414,
+   "max_answer": 142,
+   "last_with_512": 17817,
+   "all_answers_512": 26994,
+   "events": [
+    59,
+    157
+   ],
+   "peaks": [
+    0.14468863052486758,
+    0.0034928823078738077,
+    7.936397167480973,
+    0.20420635982005383
+   ]
+  },
+  {
+   "episode": 333,
+   "id": "rectangular_target/epo_14",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2550,
+   "total_tokens": 13901,
+   "max_answer": 140,
+   "last_with_512": 14308,
+   "all_answers_512": 21591,
+   "events": [
+    42,
+    148
+   ],
+   "peaks": [
+    0.27921138993153605,
+    0.0032849281836411495,
+    7.654972240315441,
+    0.3320075472125108
+   ]
+  },
+  {
+   "episode": 334,
+   "id": "rectangular_target/epo_15",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2581,
+   "total_tokens": 13968,
+   "max_answer": 143,
+   "last_with_512": 14371,
+   "all_answers_512": 21627,
+   "events": [
+    52,
+    136
+   ],
+   "peaks": [
+    0.23379083325418504,
+    0.0025633595997763305,
+    7.861151315170063,
+    0.2111873893502428
+   ]
+  },
+  {
+   "episode": 335,
+   "id": "rectangular_target/epo_16",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2549,
+   "total_tokens": 13835,
+   "max_answer": 140,
+   "last_with_512": 14241,
+   "all_answers_512": 21526,
+   "events": [
+    45,
+    121
+   ],
+   "peaks": [
+    0.17219617214069816,
+    0.0028026791142906774,
+    7.941372677314675,
+    0.03338299595477684
+   ]
+  },
+  {
+   "episode": 336,
+   "id": "rectangular_target/epo_17",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3352,
+   "total_tokens": 18082,
+   "max_answer": 137,
+   "last_with_512": 18489,
+   "all_answers_512": 28042,
+   "events": [
+    57,
+    145
+   ],
+   "peaks": [
+    0.3621015087342934,
+    0.004188536288607816,
+    7.763047082170763,
+    0.14113262319829212
+   ]
+  },
+  {
+   "episode": 337,
+   "id": "rectangular_target/epo_18",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2818,
+   "total_tokens": 15320,
+   "max_answer": 137,
+   "last_with_512": 15723,
+   "all_answers_512": 23766,
+   "events": [
+    64,
+    135
+   ],
+   "peaks": [
+    0.2891050972928832,
+    0.0031072941194059734,
+    7.739030947088921,
+    0.3390402599540126
+   ]
+  },
+  {
+   "episode": 338,
+   "id": "rectangular_target/epo_19",
+   "turns": 26,
+   "images": 52,
+   "assistant_tokens": 3306,
+   "total_tokens": 18021,
+   "max_answer": 136,
+   "last_with_512": 18420,
+   "all_answers_512": 28027,
+   "events": [
+    59,
+    158
+   ],
+   "peaks": [
+    0.1981047352270417,
+    0.004166222656747302,
+    7.755269176501871,
+    0.3670860275716666
+   ]
+  },
+  {
+   "episode": 339,
+   "id": "rectangular_target/epo_20",
+   "turns": 32,
+   "images": 64,
+   "assistant_tokens": 3950,
+   "total_tokens": 22013,
+   "max_answer": 134,
+   "last_with_512": 22423,
+   "all_answers_512": 34447,
+   "events": [
+    73,
+    200
+   ],
+   "peaks": [
+    0.5016799116008399,
+    0.0017308321279569745,
+    7.972320866598383,
+    0.20815952059854015
+   ]
+  },
+  {
+   "episode": 340,
+   "id": "rectangular_tray/epo_1",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3177,
+   "total_tokens": 16107,
+   "max_answer": 153,
+   "last_with_512": 16503,
+   "all_answers_512": 24706,
+   "events": [
+    61,
+    125
+   ],
+   "peaks": [
+    0.2921447690558138,
+    0.002378308417461685,
+    7.815190336773635,
+    0.01074112617101443
+   ]
+  },
+  {
+   "episode": 341,
+   "id": "rectangular_tray/epo_2",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3148,
+   "total_tokens": 16164,
+   "max_answer": 154,
+   "last_with_512": 16567,
+   "all_answers_512": 24792,
+   "events": [
+    78,
+    135
+   ],
+   "peaks": [
+    0.3297050718739423,
+    0.0023711188291625934,
+    7.7604445748938895,
+    0.29201001583257913
+   ]
+  },
+  {
+   "episode": 342,
+   "id": "rectangular_tray/epo_3",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3176,
+   "total_tokens": 16260,
+   "max_answer": 152,
+   "last_with_512": 16652,
+   "all_answers_512": 24860,
+   "events": [
+    75,
+    137
+   ],
+   "peaks": [
+    0.23706576042576954,
+    0.0021094032346237234,
+    7.960653239527522,
+    0.2810925550203363
+   ]
+  },
+  {
+   "episode": 343,
+   "id": "rectangular_tray/epo_4",
+   "turns": 25,
+   "images": 50,
+   "assistant_tokens": 3447,
+   "total_tokens": 17607,
+   "max_answer": 153,
+   "last_with_512": 17999,
+   "all_answers_512": 26960,
+   "events": [
+    68,
+    147
+   ],
+   "peaks": [
+    0.41195836031848426,
+    0.003213027238480722,
+    7.91832052900108,
+    0.17401350343493127
+   ]
+  },
+  {
+   "episode": 344,
+   "id": "rectangular_tray/epo_5",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2583,
+   "total_tokens": 13415,
+   "max_answer": 154,
+   "last_with_512": 13817,
+   "all_answers_512": 20560,
+   "events": [
+    72,
+    126
+   ],
+   "peaks": [
+    0.19842221311721608,
+    0.0014980860269348494,
+    7.905118594935813,
+    0.19599318506202687
+   ]
+  },
+  {
+   "episode": 345,
+   "id": "rectangular_tray/epo_6",
+   "turns": 23,
+   "images": 46,
+   "assistant_tokens": 3134,
+   "total_tokens": 16159,
+   "max_answer": 154,
+   "last_with_512": 16565,
+   "all_answers_512": 24801,
+   "events": [
+    104,
+    161
+   ],
+   "peaks": [
+    0.28192846281872774,
+    0.0022640850895328424,
+    7.755443249744011,
+    0.11404013323884454
+   ]
+  },
+  {
+   "episode": 346,
+   "id": "rectangular_tray/epo_7",
+   "turns": 21,
+   "images": 42,
+   "assistant_tokens": 2884,
+   "total_tokens": 14810,
+   "max_answer": 161,
+   "last_with_512": 15223,
+   "all_answers_512": 22678,
+   "events": [
+    61,
+    143
+   ],
+   "peaks": [
+    0.2629886738116803,
+    0.0022270758911977742,
+    7.852763844660044,
+    0.1210353590786646
+   ]
+  },
+  {
+   "episode": 347,
+   "id": "rectangular_tray/epo_8",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2982,
+   "total_tokens": 15470,
+   "max_answer": 153,
+   "last_with_512": 15866,
+   "all_answers_512": 23752,
+   "events": [
+    79,
+    150
+   ],
+   "peaks": [
+    0.2368009118831151,
+    0.0017665336040385436,
+    7.905978750287661,
+    0.25909134572083525
+   ]
+  },
+  {
+   "episode": 348,
+   "id": "rectangular_tray/epo_9",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 3073,
+   "total_tokens": 15546,
+   "max_answer": 154,
+   "last_with_512": 15938,
+   "all_answers_512": 23737,
+   "events": [
+    65,
+    133
+   ],
+   "peaks": [
+    0.44587730960620403,
+    0.001542537073376667,
+    7.959572852860887,
+    0.13502011006261433
+   ]
+  },
+  {
+   "episode": 349,
+   "id": "rectangular_tray/epo_10",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2802,
+   "total_tokens": 14150,
+   "max_answer": 161,
+   "last_with_512": 14538,
+   "all_answers_512": 21588,
+   "events": [
+    62,
+    131
+   ],
+   "peaks": [
+    0.3785288400306237,
+    0.002859315881113535,
+    7.933057418171129,
+    0.23804675874715947
+   ]
+  },
+  {
+   "episode": 350,
+   "id": "rectangular_tray/epo_11",
+   "turns": 13,
+   "images": 26,
+   "assistant_tokens": 1750,
+   "total_tokens": 9160,
+   "max_answer": 154,
+   "last_with_512": 9563,
+   "all_answers_512": 14066,
+   "events": [
+    52,
+    98
+   ],
+   "peaks": [
+    0.23102053962343091,
+    0.0020983133464287586,
+    7.7933368976324875,
+    0.016062239717698715
+   ]
+  },
+  {
+   "episode": 351,
+   "id": "rectangular_tray/epo_12",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2384,
+   "total_tokens": 12061,
+   "max_answer": 153,
+   "last_with_512": 12453,
+   "all_answers_512": 18381,
+   "events": [
+    44,
+    95
+   ],
+   "peaks": [
+    0.18847547670185952,
+    0.0016427937478198187,
+    7.949830186865628,
+    0.25619064731524005
+   ]
+  },
+  {
+   "episode": 352,
+   "id": "rectangular_tray/epo_13",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2779,
+   "total_tokens": 14164,
+   "max_answer": 161,
+   "last_with_512": 14560,
+   "all_answers_512": 21625,
+   "events": [
+    53,
+    117
+   ],
+   "peaks": [
+    0.22050280817858545,
+    0.002223379261027315,
+    7.6881792382852225,
+    0.25103528158440586
+   ]
+  },
+  {
+   "episode": 353,
+   "id": "rectangular_tray/epo_14",
+   "turns": 22,
+   "images": 44,
+   "assistant_tokens": 2993,
+   "total_tokens": 15466,
+   "max_answer": 160,
+   "last_with_512": 15858,
+   "all_answers_512": 23737,
+   "events": [
+    54,
+    103
+   ],
+   "peaks": [
+    0.23731051231371778,
+    0.0025495682599462003,
+    7.49024699192223,
+    0.26122451769821337
+   ]
+  },
+  {
+   "episode": 354,
+   "id": "rectangular_tray/epo_15",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2593,
+   "total_tokens": 13421,
+   "max_answer": 154,
+   "last_with_512": 13817,
+   "all_answers_512": 20556,
+   "events": [
+    70,
+    118
+   ],
+   "peaks": [
+    0.15174657299029953,
+    0.00202749919679542,
+    7.680052083156726,
+    0.32621146388016997
+   ]
+  },
+  {
+   "episode": 355,
+   "id": "rectangular_tray/epo_16",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2774,
+   "total_tokens": 14138,
+   "max_answer": 153,
+   "last_with_512": 14541,
+   "all_answers_512": 21604,
+   "events": [
+    66,
+    137
+   ],
+   "peaks": [
+    0.20762411795418634,
+    0.002053584444839336,
+    7.990775932285926,
+    0.20298946249816235
+   ]
+  },
+  {
+   "episode": 356,
+   "id": "rectangular_tray/epo_17",
+   "turns": 19,
+   "images": 38,
+   "assistant_tokens": 2541,
+   "total_tokens": 13246,
+   "max_answer": 154,
+   "last_with_512": 13638,
+   "all_answers_512": 20433,
+   "events": [
+    67,
+    117
+   ],
+   "peaks": [
+    0.2742250234242814,
+    0.002353573932808597,
+    7.910151705245609,
+    0.27300705874615205
+   ]
+  },
+  {
+   "episode": 357,
+   "id": "rectangular_tray/epo_18",
+   "turns": 20,
+   "images": 40,
+   "assistant_tokens": 2709,
+   "total_tokens": 14044,
+   "max_answer": 159,
+   "last_with_512": 14444,
+   "all_answers_512": 21575,
+   "events": [
+    70,
+    121
+   ],
+   "peaks": [
+    0.26962391067561847,
+    0.002408219644251917,
+    7.808527389975653,
+    0.22135637600944266
+   ]
+  },
+  {
+   "episode": 358,
+   "id": "rectangular_tray/epo_19",
+   "turns": 18,
+   "images": 36,
+   "assistant_tokens": 2511,
+   "total_tokens": 12761,
+   "max_answer": 151,
+   "last_with_512": 13161,
+   "all_answers_512": 19466,
+   "events": [
+    61,
+    117
+   ],
+   "peaks": [
+    0.20955886287870348,
+    0.0028693864262425315,
+    7.520983978177324,
+    0.23204054428937246
+   ]
+  },
+  {
+   "episode": 359,
+   "id": "rectangular_tray/epo_20",
+   "turns": 17,
+   "images": 34,
+   "assistant_tokens": 2359,
+   "total_tokens": 12051,
+   "max_answer": 154,
+   "last_with_512": 12443,
+   "all_answers_512": 18396,
+   "events": [
+    52,
+    117
+   ],
+   "peaks": [
+    0.1873390313361975,
+    0.0022116246004357815,
+    7.897600901539657,
+    0.04638927245427417
+   ]
+  },
+  {
+   "episode": 360,
+   "id": "whiteboard/epo_1",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 3836,
+   "total_tokens": 20758,
+   "max_answer": 140,
+   "last_with_512": 21171,
+   "all_answers_512": 32282,
+   "events": [
+    63,
+    230
+   ],
+   "peaks": [
+    0.15696999352870422,
+    0.002284769640332665,
+    7.907015871996211,
+    0.030140621397010396
+   ]
+  },
+  {
+   "episode": 361,
+   "id": "whiteboard/epo_2",
+   "turns": 31,
+   "images": 62,
+   "assistant_tokens": 4005,
+   "total_tokens": 21482,
+   "max_answer": 137,
+   "last_with_512": 21881,
+   "all_answers_512": 33349,
+   "events": [
+    54,
+    182
+   ],
+   "peaks": [
+    0.3579973723793201,
+    0.0047917808288623085,
+    7.754089243747458,
+    0.21302104578535833
+   ]
+  },
+  {
+   "episode": 362,
+   "id": "whiteboard/epo_3",
+   "turns": 36,
+   "images": 72,
+   "assistant_tokens": 4715,
+   "total_tokens": 25028,
+   "max_answer": 140,
+   "last_with_512": 25432,
+   "all_answers_512": 38745,
+   "events": [
+    69,
+    208
+   ],
+   "peaks": [
+    0.3277198569530752,
+    0.004280933094847209,
+    7.796621062999025,
+    0.3960311508490224
+   ]
+  },
+  {
+   "episode": 363,
+   "id": "whiteboard/epo_4",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 3896,
+   "total_tokens": 20810,
+   "max_answer": 139,
+   "last_with_512": 21206,
+   "all_answers_512": 32274,
+   "events": [
+    71,
+    224
+   ],
+   "peaks": [
+    0.323019162050728,
+    0.0026987834978592024,
+    7.94032744916732,
+    0.8379809270312294
+   ]
+  },
+  {
+   "episode": 364,
+   "id": "whiteboard/epo_5",
+   "turns": 36,
+   "images": 72,
+   "assistant_tokens": 4682,
+   "total_tokens": 24931,
+   "max_answer": 140,
+   "last_with_512": 25326,
+   "all_answers_512": 38681,
+   "events": [
+    83,
+    248
+   ],
+   "peaks": [
+    0.48630063278414165,
+    0.002749037575426712,
+    7.828639728586315,
+    0.4500362425752857
+   ]
+  },
+  {
+   "episode": 365,
+   "id": "whiteboard/epo_6",
+   "turns": 32,
+   "images": 64,
+   "assistant_tokens": 4202,
+   "total_tokens": 22246,
+   "max_answer": 140,
+   "last_with_512": 22638,
+   "all_answers_512": 34428,
+   "events": [
+    69,
+    226
+   ],
+   "peaks": [
+    0.3752962664300453,
+    0.0034566438176020444,
+    7.883926686620063,
+    0.23201043883802716
+   ]
+  },
+  {
+   "episode": 366,
+   "id": "whiteboard/epo_7",
+   "turns": 34,
+   "images": 68,
+   "assistant_tokens": 4426,
+   "total_tokens": 23598,
+   "max_answer": 140,
+   "last_with_512": 23994,
+   "all_answers_512": 36580,
+   "events": [
+    63,
+    198
+   ],
+   "peaks": [
+    0.2319040031796346,
+    0.002364005348483495,
+    7.666478983209959,
+    0.3101314269472959
+   ]
+  },
+  {
+   "episode": 367,
+   "id": "whiteboard/epo_8",
+   "turns": 28,
+   "images": 56,
+   "assistant_tokens": 3628,
+   "total_tokens": 19484,
+   "max_answer": 139,
+   "last_with_512": 19876,
+   "all_answers_512": 30192,
+   "events": [
+    70,
+    200
+   ],
+   "peaks": [
+    0.17423419412849742,
+    0.0035913879374982497,
+    7.980463645678741,
+    0.4700354292484542
+   ]
+  },
+  {
+   "episode": 368,
+   "id": "whiteboard/epo_9",
+   "turns": 33,
+   "images": 66,
+   "assistant_tokens": 4323,
+   "total_tokens": 22891,
+   "max_answer": 140,
+   "last_with_512": 23283,
+   "all_answers_512": 35464,
+   "events": [
+    92,
+    240
+   ],
+   "peaks": [
+    0.31583264454212834,
+    0.0020004340643666745,
+    7.983188586022504,
+    0.2840048877348301
+   ]
+  },
+  {
+   "episode": 369,
+   "id": "whiteboard/epo_10",
+   "turns": 40,
+   "images": 80,
+   "assistant_tokens": 5196,
+   "total_tokens": 27721,
+   "max_answer": 140,
+   "last_with_512": 28134,
+   "all_answers_512": 43005,
+   "events": [
+    74,
+    243
+   ],
+   "peaks": [
+    0.23763328724040853,
+    0.003216613452378266,
+    7.971035064532082,
+    0.2910533722239994
+   ]
+  },
+  {
+   "episode": 370,
+   "id": "whiteboard/epo_11",
+   "turns": 27,
+   "images": 54,
+   "assistant_tokens": 3506,
+   "total_tokens": 18763,
+   "max_answer": 142,
+   "last_with_512": 19155,
+   "all_answers_512": 29081,
+   "events": [
+    25,
+    170
+   ],
+   "peaks": [
+    0.22321841861917868,
+    0.0024174656866788203,
+    7.977430664067222,
+    0.10412001470704
+   ]
+  },
+  {
+   "episode": 371,
+   "id": "whiteboard/epo_12",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 3907,
+   "total_tokens": 20846,
+   "max_answer": 140,
+   "last_with_512": 21242,
+   "all_answers_512": 32299,
+   "events": [
+    59,
+    206
+   ],
+   "peaks": [
+    0.23308963403067015,
+    0.0025007882488942827,
+    7.777641030543901,
+    0.49998995353322334
+   ]
+  },
+  {
+   "episode": 372,
+   "id": "whiteboard/epo_14",
+   "turns": 33,
+   "images": 66,
+   "assistant_tokens": 4298,
+   "total_tokens": 22910,
+   "max_answer": 140,
+   "last_with_512": 23306,
+   "all_answers_512": 35508,
+   "events": [
+    63,
+    219
+   ],
+   "peaks": [
+    0.28830193925076625,
+    0.003602260142408427,
+    7.9065732147372145,
+    0.3833685792884053
+   ]
+  },
+  {
+   "episode": 373,
+   "id": "whiteboard/epo_15",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 3894,
+   "total_tokens": 20819,
+   "max_answer": 140,
+   "last_with_512": 21206,
+   "all_answers_512": 32285,
+   "events": [
+    98,
+    226
+   ],
+   "peaks": [
+    0.4109478613466517,
+    0.002756509848286681,
+    7.870228713322125,
+    0.7452155957103611
+   ]
+  },
+  {
+   "episode": 374,
+   "id": "whiteboard/epo_16",
+   "turns": 37,
+   "images": 74,
+   "assistant_tokens": 4728,
+   "total_tokens": 25476,
+   "max_answer": 136,
+   "last_with_512": 25868,
+   "all_answers_512": 39692,
+   "events": [
+    64,
+    272
+   ],
+   "peaks": [
+    0.25509022536304676,
+    0.004079853037553218,
+    7.920006313128796,
+    0.5240993055489007
+   ]
+  },
+  {
+   "episode": 375,
+   "id": "whiteboard/epo_17",
+   "turns": 31,
+   "images": 62,
+   "assistant_tokens": 4076,
+   "total_tokens": 21537,
+   "max_answer": 140,
+   "last_with_512": 21933,
+   "all_answers_512": 33333,
+   "events": [
+    81,
+    212
+   ],
+   "peaks": [
+    0.3081062491303821,
+    0.0019220214785538293,
+    7.957706956152634,
+    0.22407665971218188
+   ]
+  },
+  {
+   "episode": 376,
+   "id": "whiteboard/epo_18",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 3906,
+   "total_tokens": 20837,
+   "max_answer": 137,
+   "last_with_512": 21232,
+   "all_answers_512": 32291,
+   "events": [
+    72,
+    210
+   ],
+   "peaks": [
+    0.33528162176674314,
+    0.00512811372585532,
+    7.966065528226592,
+    0.47905091042707737
+   ]
+  },
+  {
+   "episode": 377,
+   "id": "whiteboard/epo_19",
+   "turns": 31,
+   "images": 62,
+   "assistant_tokens": 4028,
+   "total_tokens": 21500,
+   "max_answer": 140,
+   "last_with_512": 21883,
+   "all_answers_512": 33344,
+   "events": [
+    62,
+    178
+   ],
+   "peaks": [
+    0.3523037782380596,
+    0.0022828961567441003,
+    7.96254984285813,
+    0.3080038158575407
+   ]
+  },
+  {
+   "episode": 378,
+   "id": "whiteboard/epo_21",
+   "turns": 30,
+   "images": 60,
+   "assistant_tokens": 3937,
+   "total_tokens": 20888,
+   "max_answer": 140,
+   "last_with_512": 21298,
+   "all_answers_512": 32311,
+   "events": [
+    70,
+    222
+   ],
+   "peaks": [
+    0.2298116160072779,
+    0.002023875749378004,
+    7.8941180634697865,
+    0.2031484589602369
+   ]
+  },
+  {
+   "episode": 379,
+   "id": "whiteboard/epo_22",
+   "turns": 36,
+   "images": 72,
+   "assistant_tokens": 4752,
+   "total_tokens": 25020,
+   "max_answer": 142,
+   "last_with_512": 25415,
+   "all_answers_512": 38700,
+   "events": [
+    90,
+    274
+   ],
+   "peaks": [
+    0.41168702696253906,
+    0.003384630700313072,
+    7.953791548689217,
+    0.24519148650741
+   ]
+  }
+ ]
+}

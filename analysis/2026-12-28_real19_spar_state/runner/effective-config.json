@@ -1,0 +1,25 @@
+{
+ "experiment": "TaskTol_real_1228_19x20_SPAR_state_v6_tol_6733_full_8xA800_bs16_800",
+ "kind": "spar",
+ "batch": 16,
+ "microbatch_per_gpu": 1,
+ "gradient_accumulation_steps": 2,
+ "expected_device_count": 8,
+ "seed": 42,
+ "model": "SPAR-9B-CoSFT",
+ "fsdp_devices": 8,
+ "num_train_steps": 800,
+ "save_interval": 100,
+ "sampling_percent": [
+  67,
+  33
+ ],
+ "optimizer": "AdamW FP32, clip 1, wd 0, betas 0.9/0.999",
+ "lr_schedule": {
+  "language": 2e-06,
+  "vision": 5e-07,
+  "warmup": 67,
+  "decay": "cosine",
+  "minimum_ratio": 0.1
+ }
+}

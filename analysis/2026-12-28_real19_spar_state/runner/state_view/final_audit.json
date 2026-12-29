@@ -1,0 +1,2285 @@
+{
+ "labels_sha256": "25dd531a595c81a551a8ffb700f32cbc672630bc832a51703bfbd47122c9ea72",
+ "receipts": [
+  {
+   "episode": 0,
+   "path": "data/chunk-000/episode_000000.parquet",
+   "bytes": 11133078,
+   "sha256": "49e2d7b0e13737dd32a398b746971c02c07de25b18718634777c009572a410b3"
+  },
+  {
+   "episode": 1,
+   "path": "data/chunk-000/episode_000001.parquet",
+   "bytes": 11873066,
+   "sha256": "636faf33f5be53fdc8300bfeefe7b10ad082a1a361ee0477279cfd1e8d02ad94"
+  },
+  {
+   "episode": 2,
+   "path": "data/chunk-000/episode_000002.parquet",
+   "bytes": 11610208,
+   "sha256": "ed76dc4bae87a3b8eaf860ea2acddfdd0be1c6d22447e7ef287df827b6c0a9c9"
+  },
+  {
+   "episode": 3,
+   "path": "data/chunk-000/episode_000003.parquet",
+   "bytes": 11894758,
+   "sha256": "9785deefe3de067bba67c9dddaedf232955884c2276584e19c08fb434268d0ce"
+  },
+  {
+   "episode": 4,
+   "path": "data/chunk-000/episode_000004.parquet",
+   "bytes": 11941380,
+   "sha256": "ef4b5c2813c7e0d2a5b8c45823fb068d7dc3686d654b2a64deef4ec4d46e8738"
+  },
+  {
+   "episode": 5,
+   "path": "data/chunk-000/episode_000005.parquet",
+   "bytes": 9878876,
+   "sha256": "933e95d26f472cd8b5ceb319a200457b8fd501cbc9a97ae75501459165c6dce9"
+  },
+  {
+   "episode": 6,
+   "path": "data/chunk-000/episode_000006.parquet",
+   "bytes": 9232754,
+   "sha256": "6d7005eb6f826d47898538900225ed6b2843d46847d03064830358e512f5c519"
+  },
+  {
+   "episode": 7,
+   "path": "data/chunk-000/episode_000007.parquet",
+   "bytes": 10750820,
+   "sha256": "e2e6ca4e2d16f4d6e3fba89e8fca44fb2748121e51580ead20e463332c345a55"
+  },
+  {
+   "episode": 8,
+   "path": "data/chunk-000/episode_000008.parquet",
+   "bytes": 10619208,
+   "sha256": "d0a083d1e08571c44f1c72b5fc860931438d2aabaa0c85533c1b3bbbbd5d05a6"
+  },
+  {
+   "episode": 9,
+   "path": "data/chunk-000/episode_000009.parquet",
+   "bytes": 9915254,
+   "sha256": "89dec928b4b64839891e380a1ff7d80de8584e6cd86ff4496d61d87a587ec5eb"
+  },
+  {
+   "episode": 10,
+   "path": "data/chunk-000/episode_000010.parquet",
+   "bytes": 11029090,
+   "sha256": "cb60409a288b11bbca5337e5f78803d73ec203e7b260ba3e6ec5640ece8effda"
+  },
+  {
+   "episode": 11,
+   "path": "data/chunk-000/episode_000011.parquet",
+   "bytes": 10688314,
+   "sha256": "71449a949ef13ea38db43a8668e57dd00a540c5e79c26b008d0f4e6130d2dc26"
+  },
+  {
+   "episode": 12,
+   "path": "data/chunk-000/episode_000012.parquet",
+   "bytes": 11697470,
+   "sha256": "d4dad2a9c3e9054182cc0b3de883e2111e14c27a3e6b5853c9ef6c3e68fc7914"
+  },
+  {
+   "episode": 13,
+   "path": "data/chunk-000/episode_000013.parquet",
+   "bytes": 12069150,
+   "sha256": "f6abe6282b729f9fa0a4b64a82b49f0bb3b4442054878eab8a79efae0fd9f4b0"
+  },
+  {
+   "episode": 14,
+   "path": "data/chunk-000/episode_000014.parquet",
+   "bytes": 10572772,
+   "sha256": "dfb863ebdc4f382fb60cd553a31d445050f25ed772d8c8e2da9cbe3fca5aa6af"
+  },
+  {
+   "episode": 15,
+   "path": "data/chunk-000/episode_000015.parquet",
+   "bytes": 10190518,
+   "sha256": "a0ffed2690b0aafa72be5db433a1d5aa714d391f13385a9e2ead28f71a1cf909"
+  },
+  {
+   "episode": 16,
+   "path": "data/chunk-000/episode_000016.parquet",
+   "bytes": 8817876,
+   "sha256": "2f8ba5e76a5396c124524e7f320f6198a4e78e27165f8b8f49d05e90e5ff73c8"
+  },
+  {
+   "episode": 17,
+   "path": "data/chunk-000/episode_000017.parquet",
+   "bytes": 8763536,
+   "sha256": "07726efbb58b44d2a5e019e31dab73d6651f289151ff3fc204ae496539e5851a"
+  },
+  {
+   "episode": 18,
+   "path": "data/chunk-000/episode_000018.parquet",
+   "bytes": 10006374,
+   "sha256": "69d63beb0fbe00efe74efc7629b3ffb4e5fd0e1c302f6f2869d51c3e8ac9181e"
+  },
+  {
+   "episode": 19,
+   "path": "data/chunk-000/episode_000019.parquet",
+   "bytes": 9250664,
+   "sha256": "ceb9a8f392cd19a5bf4524ea32ec5a3d594cda743c018daec18f10d7d1944a84"
+  },
+  {
+   "episode": 20,
+   "path": "data/chunk-000/episode_000020.parquet",
+   "bytes": 7167544,
+   "sha256": "eb0d6d324f51d4a105bb50dbd1442aa0b430c2b8513143e19917c4fde0fa2d31"
+  },
+  {
+   "episode": 21,
+   "path": "data/chunk-000/episode_000021.parquet",
+   "bytes": 5976552,
+   "sha256": "b1e9cd986c4070f517372a23310d0f5e905563bc4ac278e50c99a6092879c820"
+  },
+  {
+   "episode": 22,
+   "path": "data/chunk-000/episode_000022.parquet",
+   "bytes": 6241170,
+   "sha256": "48c8d9d918843902ec1035cfe6dd47069d40fa89fc1e8f3f56f45644c7b69233"
+  },
+  {
+   "episode": 23,
+   "path": "data/chunk-000/episode_000023.parquet",
+   "bytes": 7039572,
+   "sha256": "3ba303f49c53e864e28be9c718a1c1f867973d8a75e40e67273729eeaa60da68"
+  },
+  {
+   "episode": 24,
+   "path": "data/chunk-000/episode_000024.parquet",
+   "bytes": 5291708,
+   "sha256": "25c378689fd6d63a4b63f4d2cb2e05087d0ea47d600ade35a17f1dce6e7e62de"
+  },
+  {
+   "episode": 25,
+   "path": "data/chunk-000/episode_000025.parquet",
+   "bytes": 6915566,
+   "sha256": "6ed48bad23fed46cfa51b3c97e9ce8bac68d9ec1d8e4516ef45a6081c2cd916c"
+  },
+  {
+   "episode": 26,
+   "path": "data/chunk-000/episode_000026.parquet",
+   "bytes": 6345244,
+   "sha256": "2354ef4d1d363c4eccdc98015da7812d5c391d4328f2942cd12ff8c3396faa69"
+  },
+  {
+   "episode": 27,
+   "path": "data/chunk-000/episode_000027.parquet",
+   "bytes": 6208582,
+   "sha256": "22ff7bd67e547cac724d68ec095a39d86b194292e8e33b231ea876c025addf87"
+  },
+  {
+   "episode": 28,
+   "path": "data/chunk-000/episode_000028.parquet",
+   "bytes": 5145232,
+   "sha256": "a9141a4e175ae14885c5efb68ad419626c21e4d9ef23f6361c0d614eb73807bc"
+  },
+  {
+   "episode": 29,
+   "path": "data/chunk-000/episode_000029.parquet",
+   "bytes": 5281992,
+   "sha256": "2d912b9dc13659bb9b357dfccb3c5874484354a93f5d7bf73844cb0331f9d270"
+  },
+  {
+   "episode": 30,
+   "path": "data/chunk-000/episode_000030.parquet",
+   "bytes": 5789604,
+   "sha256": "7adbebf9398c8bc933c5883945950ad5908312412719e540ac4328b28d6fd7d1"
+  },
+  {
+   "episode": 31,
+   "path": "data/chunk-000/episode_000031.parquet",
+   "bytes": 6434096,
+   "sha256": "dafcf5ba9e53f6395796bd3c4d18eaa6f2c7fb8e0ed2038a0e52091194595cfc"
+  },
+  {
+   "episode": 32,
+   "path": "data/chunk-000/episode_000032.parquet",
+   "bytes": 5290362,
+   "sha256": "8f15a09bd3aede52642f464dfe1daa2e64158c191454e8226e52f68bbbfb83e2"
+  },
+  {
+   "episode": 33,
+   "path": "data/chunk-000/episode_000033.parquet",
+   "bytes": 5607214,
+   "sha256": "a220cd4500eda516c6d154427d2e324ef9681578f239e97d52d614b15f8eadaf"
+  },
+  {
+   "episode": 34,
+   "path": "data/chunk-000/episode_000034.parquet",
+   "bytes": 6137544,
+   "sha256": "b53ac6422d9ce7c12c4d2e956affcc775d6765e7147d75136c859dd6392f9105"
+  },
+  {
+   "episode": 35,
+   "path": "data/chunk-000/episode_000035.parquet",
+   "bytes": 5986646,
+   "sha256": "ad6b3acb7cc6ff4aad2789125ca3aedb9c86fd515523188ee0ab153d50fdaa6c"
+  },
+  {
+   "episode": 36,
+   "path": "data/chunk-000/episode_000036.parquet",
+   "bytes": 7109232,
+   "sha256": "aaf2d28b51dc59839be60bf91b53cdff436cbd19ab04007594711ad236c7a3fa"
+  },
+  {
+   "episode": 37,
+   "path": "data/chunk-000/episode_000037.parquet",
+   "bytes": 5083102,
+   "sha256": "a891e4c83abc0cfd1a262031226d6b92434e9917beefef1fc256fdb578b7b314"
+  },
+  {
+   "episode": 38,
+   "path": "data/chunk-000/episode_000038.parquet",
+   "bytes": 7105372,
+   "sha256": "3a9f492485dfdce5660ad3a52c20571be7a3fb7b189638fbd1057d2036009415"
+  },
+  {
+   "episode": 39,
+   "path": "data/chunk-000/episode_000039.parquet",
+   "bytes": 5709272,
+   "sha256": "a20d7f6dc9fc7baf584524998d53fea61ac675e50c0bffbdb7e7f0117949f76f"
+  },
+  {
+   "episode": 40,
+   "path": "data/chunk-000/episode_000040.parquet",
+   "bytes": 4094194,
+   "sha256": "d5b7e80d58fb2200f36b57bfa0836c24c6bc5419f47d8ac0f7f2532e757c33cf"
+  },
+  {
+   "episode": 41,
+   "path": "data/chunk-000/episode_000041.parquet",
+   "bytes": 5500162,
+   "sha256": "d5fd8c720c5485a6c01d1f07674b1ac2cb38015f68bfb75611d4bf382ef83f5f"
+  },
+  {
+   "episode": 42,
+   "path": "data/chunk-000/episode_000042.parquet",
+   "bytes": 5755032,
+   "sha256": "63cfa48179dc4c71479d0cf3750475d2b0641290d5c5e3fa2da50d44b969e557"
+  },
+  {
+   "episode": 43,
+   "path": "data/chunk-000/episode_000043.parquet",
+   "bytes": 3971064,
+   "sha256": "81c68926838db821d9ea7b57d3cd11015262d3446792a4612334ad8494e64de3"
+  },
+  {
+   "episode": 44,
+   "path": "data/chunk-000/episode_000044.parquet",
+   "bytes": 4495304,
+   "sha256": "b66316391460ad58be04e6a3a74c17f66c3e5123dcc9793ac52d511e2c7a1c6b"
+  },
+  {
+   "episode": 45,
+   "path": "data/chunk-000/episode_000045.parquet",
+   "bytes": 4796710,
+   "sha256": "dd29a3ae859157d6f39f9a4f1700032090fd895a1c9c98d654e16388f06a2bb6"
+  },
+  {
+   "episode": 46,
+   "path": "data/chunk-000/episode_000046.parquet",
+   "bytes": 5084776,
+   "sha256": "bfb3a69e894d672275b5ad5963b8910c7f0b3382185d49f72fc751c1e50fd365"
+  },
+  {
+   "episode": 47,
+   "path": "data/chunk-000/episode_000047.parquet",
+   "bytes": 5061412,
+   "sha256": "c57bdd155401cfbba5770eaa0fcab49e9c8b0a2a975649d9690cdb816f110006"
+  },
+  {
+   "episode": 48,
+   "path": "data/chunk-000/episode_000048.parquet",
+   "bytes": 4530804,
+   "sha256": "69b6ab7a76046059a3b0069478d830d696e9fee43f89ca4a1aec0de14d7f8f53"
+  },
+  {
+   "episode": 49,
+   "path": "data/chunk-000/episode_000049.parquet",
+   "bytes": 5417818,
+   "sha256": "4f5540094817605617d20681fadfc34c1041dbcdb5d2e77a4a65a8c787856c37"
+  },
+  {
+   "episode": 50,
+   "path": "data/chunk-000/episode_000050.parquet",
+   "bytes": 3306486,
+   "sha256": "232e45bd2651fd01a6988c9751c1dda633bda452fa15b256c7822c2e2dd522d9"
+  },
+  {
+   "episode": 51,
+   "path": "data/chunk-000/episode_000051.parquet",
+   "bytes": 3495920,
+   "sha256": "873ee5dd324a3537885a9767aaebf3f25c3e5f23300325fb27eb37404e525d3d"
+  },
+  {
+   "episode": 52,
+   "path": "data/chunk-000/episode_000052.parquet",
+   "bytes": 3859498,
+   "sha256": "2a0bbb390e55baa868d60f79660851ec117f3ebb83cf217ce202aaec124681ec"
+  },
+  {
+   "episode": 53,
+   "path": "data/chunk-000/episode_000053.parquet",
+   "bytes": 4552508,
+   "sha256": "a5f816b9a1adc9c9d80ed07e3ac8940d6e276a267c870727d55a052438c171cc"
+  },
+  {
+   "episode": 54,
+   "path": "data/chunk-000/episode_000054.parquet",
+   "bytes": 4306956,
+   "sha256": "f495f075939ecf7cbbf42abdd8372d21ef78ba95e60dda815c4c59c9ecaaaa49"
+  },
+  {
+   "episode": 55,
+   "path": "data/chunk-000/episode_000055.parquet",
+   "bytes": 4508578,
+   "sha256": "6e17a453835c5a2861bf5ffa6279239301dbdbea410bc7b980ae7dfcc357a92e"
+  },
+  {
+   "episode": 56,
+   "path": "data/chunk-000/episode_000056.parquet",
+   "bytes": 4503792,
+   "sha256": "7b5dc2f7bf6d2a986d984b28518d6670dfb99bf3656ba42baf24a4c483b18709"
+  },
+  {
+   "episode": 57,
+   "path": "data/chunk-000/episode_000057.parquet",
+   "bytes": 5188836,
+   "sha256": "2f3da4a80640deb990ac8e8f34d3f0b5b9328bdcd59b45d170ead88db19af281"
+  },
+  {
+   "episode": 58,
+   "path": "data/chunk-000/episode_000058.parquet",
+   "bytes": 6069066,
+   "sha256": "6a2dceef08c43a922e5e74d97a0007e6e8434552311524c6cc1c8fb6749d5ac2"
+  },
+  {
+   "episode": 59,
+   "path": "data/chunk-000/episode_000059.parquet",
+   "bytes": 4579938,
+   "sha256": "1e9ce15265170aa9380ea026f07e94a16540b0023760ac2291fbdc3571f716ac"
+  },
+  {
+   "episode": 60,
+   "path": "data/chunk-000/episode_000060.parquet",
+   "bytes": 7818492,
+   "sha256": "6606e8c2fa01d73ab9dc4ea454be2e1de38f0ae8a507ea02cde7826ab18a8ee5"
+  },
+  {
+   "episode": 61,
+   "path": "data/chunk-000/episode_000061.parquet",
+   "bytes": 10259114,
+   "sha256": "6c23adc1068ea0816b6eabe909ec4b356602c9b5a313535e21bd7fede2ec18da"
+  },
+  {
+   "episode": 62,
+   "path": "data/chunk-000/episode_000062.parquet",
+   "bytes": 11942326,
+   "sha256": "10f1745c7846ed0454a336402ab7aa1cea3c3b61e516041cf2e7f0b29e65de5f"
+  },
+  {
+   "episode": 63,
+   "path": "data/chunk-000/episode_000063.parquet",
+   "bytes": 13376128,
+   "sha256": "c73257f20d7aafc995c1ae0ec46d35d68c0fb111f6f7a368004858134a9103f4"
+  },
+  {
+   "episode": 64,
+   "path": "data/chunk-000/episode_000064.parquet",
+   "bytes": 11547142,
+   "sha256": "1c2b8a5e5a0c01887be5b4927adfd38eaafef6e7358aa0c78fd63ba8eebb7782"
+  },
+  {
+   "episode": 65,
+   "path": "data/chunk-000/episode_000065.parquet",
+   "bytes": 12602812,
+   "sha256": "8191413c9cf75b4d539fa7dfc4970457bb602c1cb9af93b1aa6649926d1ff78e"
+  },
+  {
+   "episode": 66,
+   "path": "data/chunk-000/episode_000066.parquet",
+   "bytes": 12792154,
+   "sha256": "586bec2e2c9963059f16195836c475d0ba926c05f1fadc881e8003bcaff86b9e"
+  },
+  {
+   "episode": 67,
+   "path": "data/chunk-000/episode_000067.parquet",
+   "bytes": 10736520,
+   "sha256": "d27e86dd7c0dc6f2049f9b5343da4edf8b7a1e83fbfd2b426f9d4c7b26de939e"
+  },
+  {
+   "episode": 68,
+   "path": "data/chunk-000/episode_000068.parquet",
+   "bytes": 11217966,
+   "sha256": "7b85830f1bb932ee1b5417e7d61c5c31c0d418f8f0b3205c9b874ad438dcfb93"
+  },
+  {
+   "episode": 69,
+   "path": "data/chunk-000/episode_000069.parquet",
+   "bytes": 10277304,
+   "sha256": "55422cf7b900d0301f45ddc38e4aa199fb8ac45e55663b7db3c4575bf41efb71"
+  },
+  {
+   "episode": 70,
+   "path": "data/chunk-000/episode_000070.parquet",
+   "bytes": 11682758,
+   "sha256": "682188a1d70744bd9e248665cbe4de7b8cc21c4eb27590be11735f0a40975828"
+  },
+  {
+   "episode": 71,
+   "path": "data/chunk-000/episode_000071.parquet",
+   "bytes": 10930826,
+   "sha256": "f851f83318c80086a1b80eb2dce421982fde9dd67d9eb7ffd12f39de0057b305"
+  },
+  {
+   "episode": 72,
+   "path": "data/chunk-000/episode_000072.parquet",
+   "bytes": 10949644,
+   "sha256": "72378ead28940e3fba74cc932a91aa9e322292f204e3deeee6197b3a8baf704b"
+  },
+  {
+   "episode": 73,
+   "path": "data/chunk-000/episode_000073.parquet",
+   "bytes": 10716954,
+   "sha256": "0fd217d3ba0ac527a6f92aebab160aae2d58f89e3782c652f05f0b162ce28c5e"
+  },
+  {
+   "episode": 74,
+   "path": "data/chunk-000/episode_000074.parquet",
+   "bytes": 12353114,
+   "sha256": "d32c9e27ae7345b40fe898a4b5ab2586b8c628b1a1849b304795383b0be36706"
+  },
+  {
+   "episode": 75,
+   "path": "data/chunk-000/episode_000075.parquet",
+   "bytes": 11071084,
+   "sha256": "8361172ef879c6105389f4f1091e26f34413a5cd90c5022ac3c91859365eb4d9"
+  },
+  {
+   "episode": 76,
+   "path": "data/chunk-000/episode_000076.parquet",
+   "bytes": 12125442,
+   "sha256": "813f25bcf443f52d1751ef2b4c690c3f562cd9f0fb4d34b6cbd5c120ed33b727"
+  },
+  {
+   "episode": 77,
+   "path": "data/chunk-000/episode_000077.parquet",
+   "bytes": 9596942,
+   "sha256": "914d066f059567d0e7317b86a04923fcb60bfb1171144b768c19b636619001e8"
+  },
+  {
+   "episode": 78,
+   "path": "data/chunk-000/episode_000078.parquet",
+   "bytes": 11113774,
+   "sha256": "8d314ae40ab249ab0eaa57cfae1a85066e9f89bb660f0db9dfc479b4e54ccfae"
+  },
+  {
+   "episode": 79,
+   "path": "data/chunk-000/episode_000079.parquet",
+   "bytes": 11833484,
+   "sha256": "7f270d161eb9b8645cb31d94720b0133c92e13413080a417f82530ed5d00c9a5"
+  },
+  {
+   "episode": 80,
+   "path": "data/chunk-000/episode_000080.parquet",
+   "bytes": 3054626,
+   "sha256": "6cb2f813a67cdd02bb335e9982d6e423d16784ce6e25abdebb80bd31a72f0df0"
+  },
+  {
+   "episode": 81,
+   "path": "data/chunk-000/episode_000081.parquet",
+   "bytes": 2626260,
+   "sha256": "82bfb1c4898da055526c72b41fe87704de4345c86960e45cd35472c4fc124e8f"
+  },
+  {
+   "episode": 82,
+   "path": "data/chunk-000/episode_000082.parquet",
+   "bytes": 2649642,
+   "sha256": "0f4644c8027472ccec23d57bfb5f7256a0392d6de5bc1b929e100d2eed19ac9a"
+  },
+  {
+   "episode": 83,
+   "path": "data/chunk-000/episode_000083.parquet",
+   "bytes": 3035530,
+   "sha256": "5f0d0e0fffa30fcdba9a5e34ab3cc0ee647b91b73f353317b133ade6c6192844"
+  },
+  {
+   "episode": 84,
+   "path": "data/chunk-000/episode_000084.parquet",
+   "bytes": 2600032,
+   "sha256": "3963b39f5378e0c43c0c0de450aad7f412e968d791e07126e630f4c197e442d1"
+  },
+  {
+   "episode": 85,
+   "path": "data/chunk-000/episode_000085.parquet",
+   "bytes": 2773414,
+   "sha256": "3b38d694695dfe9231d9fd192b65a250140bd295e2e6663df81c5b539e69916e"
+  },
+  {
+   "episode": 86,
+   "path": "data/chunk-000/episode_000086.parquet",
+   "bytes": 2393232,
+   "sha256": "d3d8d5d61f1d2eeb6bba9cede43c5c210c22ec8d354fa734d48df00357b2492d"
+  },
+  {
+   "episode": 87,
+   "path": "data/chunk-000/episode_000087.parquet",
+   "bytes": 3270750,
+   "sha256": "a49b1beaf316950f8e0d980cb84fc37ea3bdc0051415446539ba8e8b62e346bf"
+  },
+  {
+   "episode": 88,
+   "path": "data/chunk-000/episode_000088.parquet",
+   "bytes": 2492192,
+   "sha256": "2c1ecb0b3c77c0306fbe1d3bdc04b10896e4f14728d2bccefb197a4fd56694e4"
+  },
+  {
+   "episode": 89,
+   "path": "data/chunk-000/episode_000089.parquet",
+   "bytes": 2274010,
+   "sha256": "a3c00fec511e2148a6b62ea48c86524d443c056f66440d58b6161e867e822dd9"
+  },
+  {
+   "episode": 90,
+   "path": "data/chunk-000/episode_000090.parquet",
+   "bytes": 1524703,
+   "sha256": "06a25e061130b7e4a1c36637a795722fad5132250f2fff2a4eb66cb7efe22ad8"
+  },
+  {
+   "episode": 91,
+   "path": "data/chunk-000/episode_000091.parquet",
+   "bytes": 1469163,
+   "sha256": "c257e218a4ca8777a53f2d9a826714d977a1cfafb2a9d9165ea6e9d93fd6c717"
+  },
+  {
+   "episode": 92,
+   "path": "data/chunk-000/episode_000092.parquet",
+   "bytes": 1751767,
+   "sha256": "fa2ee8ea686fb4b74c8f3c75870ca8df6042c5480507cfd7ef46fd11a3eb194f"
+  },
+  {
+   "episode": 93,
+   "path": "data/chunk-000/episode_000093.parquet",
+   "bytes": 2049679,
+   "sha256": "f39be134efbf4967d0a7d811f17b7974a986cda54a24c3f2b2595e14d428fe60"
+  },
+  {
+   "episode": 94,
+   "path": "data/chunk-000/episode_000094.parquet",
+   "bytes": 1757767,
+   "sha256": "c7e5166a81cf587bbf94c59fc2d694459ec0ac2e6246fba5bb1c0d737840fb5c"
+  },
+  {
+   "episode": 95,
+   "path": "data/chunk-000/episode_000095.parquet",
+   "bytes": 3330734,
+   "sha256": "235bec33c02b46bfa58c843f886c042768d499f5fe9a6a76e93640e89910282f"
+  },
+  {
+   "episode": 96,
+   "path": "data/chunk-000/episode_000096.parquet",
+   "bytes": 2229752,
+   "sha256": "cacce7c9a75b2da8765fcfb2caf4c57c98c9bac05e53ddb3253dced1ab0773f9"
+  },
+  {
+   "episode": 97,
+   "path": "data/chunk-000/episode_000097.parquet",
+   "bytes": 2779780,
+   "sha256": "64f6f7a8b10666267badb0d287a1048477ca31b714d547c2c5fabccfd10fd3c0"
+  },
+  {
+   "episode": 98,
+   "path": "data/chunk-000/episode_000098.parquet",
+   "bytes": 2275450,
+   "sha256": "87280e209dc3ada0c0ecba81caf478b9351bd654c009f8cf11d87e0fea77e2f9"
+  },
+  {
+   "episode": 99,
+   "path": "data/chunk-000/episode_000099.parquet",
+   "bytes": 2244402,
+   "sha256": "fef7c89d8823c681caadf5c3eaa859563b2245b794173d3a0f70c72a6b9e74e4"
+  },
+  {
+   "episode": 100,
+   "path": "data/chunk-000/episode_000100.parquet",
+   "bytes": 5806906,
+   "sha256": "2fb20e11b7103e5a1abf5503e90d7847b29e8e1281dbc19b3dd994a37cb2c0c3"
+  },
+  {
+   "episode": 101,
+   "path": "data/chunk-000/episode_000101.parquet",
+   "bytes": 5916732,
+   "sha256": "b6e284ae6556280db8841717f91630c30e102608d389ca487a024505b5e64524"
+  },
+  {
+   "episode": 102,
+   "path": "data/chunk-000/episode_000102.parquet",
+   "bytes": 6481414,
+   "sha256": "6adb0a304ac45584d8c12a7c27b5b3fc855eedeb3cfbef8e68746ed6d5894303"
+  },
+  {
+   "episode": 103,
+   "path": "data/chunk-000/episode_000103.parquet",
+   "bytes": 6990332,
+   "sha256": "acf55919d07d13039e412872587c6dc4672ba25b42ad5aceae0b3a21defef112"
+  },
+  {
+   "episode": 104,
+   "path": "data/chunk-000/episode_000104.parquet",
+   "bytes": 5355288,
+   "sha256": "afbe70e7107d17ab5e79ce26c4d6e9fecbf300f84bb94c5db94d0193df67693f"
+  },
+  {
+   "episode": 105,
+   "path": "data/chunk-000/episode_000105.parquet",
+   "bytes": 6326650,
+   "sha256": "23aab86a52e4fd2f20aad105522bcf06f05220dc8b98ea78f24d9e3ee942cf2f"
+  },
+  {
+   "episode": 106,
+   "path": "data/chunk-000/episode_000106.parquet",
+   "bytes": 5539908,
+   "sha256": "e1cb2c9a3582c3e4e983640431aa8670c1d9cee846a008f6f42a1a5044578940"
+  },
+  {
+   "episode": 107,
+   "path": "data/chunk-000/episode_000107.parquet",
+   "bytes": 6004664,
+   "sha256": "03ade474b72fab83cebee1de3a6e8b424daf292a85796e31c6ee9b9d931014a6"
+  },
+  {
+   "episode": 108,
+   "path": "data/chunk-000/episode_000108.parquet",
+   "bytes": 4816968,
+   "sha256": "ea71a04c9bd4c81bea5999131ea9c4c6f7b7c5bdc85ca9bc2082d74195be4345"
+  },
+  {
+   "episode": 109,
+   "path": "data/chunk-000/episode_000109.parquet",
+   "bytes": 6344070,
+   "sha256": "5a6f7166f1438762328b180605e07f344116304a6aa5ccc0628bcbffcd764f98"
+  },
+  {
+   "episode": 110,
+   "path": "data/chunk-000/episode_000110.parquet",
+   "bytes": 4755012,
+   "sha256": "acdc3ba1b41abefd0fdd077b86e13adfd535c414331d2978f680f0fd4c4a0b7a"
+  },
+  {
+   "episode": 111,
+   "path": "data/chunk-000/episode_000111.parquet",
+   "bytes": 3579616,
+   "sha256": "7e1df8d77d5126a3688f14b5b259c736d3035a70f625b28760893ed599826648"
+  },
+  {
+   "episode": 112,
+   "path": "data/chunk-000/episode_000112.parquet",
+   "bytes": 5457300,
+   "sha256": "961108c9084ec484e4e176cb596355cf9cbfeac6702c9d01f68267be4377f8c2"
+  },
+  {
+   "episode": 113,
+   "path": "data/chunk-000/episode_000113.parquet",
+   "bytes": 4222012,
+   "sha256": "59ca1f58c6d5214034d2d0ef9c399f36c2db2e0d42aae4d58d84f793e046652c"
+  },
+  {
+   "episode": 114,
+   "path": "data/chunk-000/episode_000114.parquet",
+   "bytes": 4579424,
+   "sha256": "e8513d939f565ddb4d16aabbf2027ce7b1698d3c4e52e8a839adc23d3c308e45"
+  },
+  {
+   "episode": 115,
+   "path": "data/chunk-000/episode_000115.parquet",
+   "bytes": 5242280,
+   "sha256": "7de840331811df38213eb93a12fd0d90208b2e341591ff08ce0200b3a55ff549"
+  },
+  {
+   "episode": 116,
+   "path": "data/chunk-000/episode_000116.parquet",
+   "bytes": 6337840,
+   "sha256": "a33a15e4cf207bc6a3fdc48c5a760613f5a62e6ba304d2b1a4ad2dee0e1b7aad"
+  },
+  {
+   "episode": 117,
+   "path": "data/chunk-000/episode_000117.parquet",
+   "bytes": 6546572,
+   "sha256": "b97a860f7fe802067f7cf75c491c7c6f7217e8600ab522bd4648619ebac907ed"
+  },
+  {
+   "episode": 118,
+   "path": "data/chunk-000/episode_000118.parquet",
+   "bytes": 4585282,
+   "sha256": "5ae59220905bcf2d1013542580ceb080295795e5dc8921bae58cfe6860ac18f0"
+  },
+  {
+   "episode": 119,
+   "path": "data/chunk-000/episode_000119.parquet",
+   "bytes": 5927252,
+   "sha256": "968fefeaf20230f7cb26aab33ca86f63c5ed1db7425592d07708ef9985226dd1"
+  },
+  {
+   "episode": 120,
+   "path": "data/chunk-000/episode_000120.parquet",
+   "bytes": 6115444,
+   "sha256": "86889e6eafb9166daa4449ddffe8afb1a2f707c1bc12f945199a1b9b4c9ae6e4"
+  },
+  {
+   "episode": 121,
+   "path": "data/chunk-000/episode_000121.parquet",
+   "bytes": 5891540,
+   "sha256": "00dc64b72dfe5a1f67da3b50c1c37d4ca95781cf00df029679acf164e5f31005"
+  },
+  {
+   "episode": 122,
+   "path": "data/chunk-000/episode_000122.parquet",
+   "bytes": 5562614,
+   "sha256": "bce9425e6063367ef1dfd60cbb0a03e3cd35f1af54ee0ca8c92e5555fe2d3a40"
+  },
+  {
+   "episode": 123,
+   "path": "data/chunk-000/episode_000123.parquet",
+   "bytes": 6867684,
+   "sha256": "1c61c7c2e7b0a7f4de3e39beb95b876eddd2aa2b928c5a482581c13897b4a8e7"
+  },
+  {
+   "episode": 124,
+   "path": "data/chunk-000/episode_000124.parquet",
+   "bytes": 4972722,
+   "sha256": "2d976172f78f9119c1538f6380dd2c801d2cc8292cc7acb10e4c7938fb8deadc"
+  },
+  {
+   "episode": 125,
+   "path": "data/chunk-000/episode_000125.parquet",
+   "bytes": 8461936,
+   "sha256": "d8b2f1dc6f15dfd6dab2decc253594a3d2b9e1b981febb1ecd62281124a7f069"
+  },
+  {
+   "episode": 126,
+   "path": "data/chunk-000/episode_000126.parquet",
+   "bytes": 5870930,
+   "sha256": "12c9ab625b612d964151791224bd80593cbabb67f6100a902856ffda7c042ee5"
+  },
+  {
+   "episode": 127,
+   "path": "data/chunk-000/episode_000127.parquet",
+   "bytes": 5645174,
+   "sha256": "cec74054b763ed67043fd99689ecb628e33be716b8595c2506ffa2bc0da977e2"
+  },
+  {
+   "episode": 128,
+   "path": "data/chunk-000/episode_000128.parquet",
+   "bytes": 6234688,
+   "sha256": "00fe9671e836e4fe1fa9f052747191a7fe89968898d7c44bcffccad855398039"
+  },
+  {
+   "episode": 129,
+   "path": "data/chunk-000/episode_000129.parquet",
+   "bytes": 5114306,
+   "sha256": "21df36f3f0281b919d238a4d4c96209da95d4b960d27648fc258536687cae9b1"
+  },
+  {
+   "episode": 130,
+   "path": "data/chunk-000/episode_000130.parquet",
+   "bytes": 4951172,
+   "sha256": "c915f9cf5e2e04cc8af572fc4292f89d6577ae3a0b7613b63cd5e505658a2f62"
+  },
+  {
+   "episode": 131,
+   "path": "data/chunk-000/episode_000131.parquet",
+   "bytes": 4220816,
+   "sha256": "32492ab00f4260de4dad24d43d354b6b72c5e60c47309400dc4fc6cba1b9edc5"
+  },
+  {
+   "episode": 132,
+   "path": "data/chunk-000/episode_000132.parquet",
+   "bytes": 5263772,
+   "sha256": "b3a35e40c070ded3a6d5a9514083e42305ac186f49db2588f672062ff953a0bf"
+  },
+  {
+   "episode": 133,
+   "path": "data/chunk-000/episode_000133.parquet",
+   "bytes": 4477122,
+   "sha256": "703e3dc39e4a60a66c5afb1a3b07de11a231c3f26b0b43c6ea05e459983c7ade"
+  },
+  {
+   "episode": 134,
+   "path": "data/chunk-000/episode_000134.parquet",
+   "bytes": 4660750,
+   "sha256": "2a48745738f24c3182e8de95016a44c11595c7115273666f5c65a1112e1201be"
+  },
+  {
+   "episode": 135,
+   "path": "data/chunk-000/episode_000135.parquet",
+   "bytes": 4276856,
+   "sha256": "bfe610da71a0676a7a7a327ae651025e8b7d8c9a7a7be797c0a6daba34483c49"
+  },
+  {
+   "episode": 136,
+   "path": "data/chunk-000/episode_000136.parquet",
+   "bytes": 6002582,
+   "sha256": "76133fe2c1313eeb2684cfc20a617ce38e984256e7747c0a0e1049cdfcd9f8f8"
+  },
+  {
+   "episode": 137,
+   "path": "data/chunk-000/episode_000137.parquet",
+   "bytes": 6539956,
+   "sha256": "d0830da3ca4da640f1165318d7094e00501601889bbfc9d46a7922e1d8587ac8"
+  },
+  {
+   "episode": 138,
+   "path": "data/chunk-000/episode_000138.parquet",
+   "bytes": 5492286,
+   "sha256": "63e7c4ab5fce4b6070f116f302a2eb693254cbe24443c9f7a409af388bd6f1b1"
+  },
+  {
+   "episode": 139,
+   "path": "data/chunk-000/episode_000139.parquet",
+   "bytes": 4096712,
+   "sha256": "1d1967d8359d8144179fdfc809d9b0efcfc0b0775e89d22e3777f2f2d8ec4a1b"
+  },
+  {
+   "episode": 140,
+   "path": "data/chunk-000/episode_000140.parquet",
+   "bytes": 6032172,
+   "sha256": "6cf8a7faf781de6d1c4ff83122eb46e7776ac3e0b784cb0b05342050880df549"
+  },
+  {
+   "episode": 141,
+   "path": "data/chunk-000/episode_000141.parquet",
+   "bytes": 5935312,
+   "sha256": "a2a6d792d057c7bc5f616afac09101485c4523cb550c1fa8608aa5c986d05d0f"
+  },
+  {
+   "episode": 142,
+   "path": "data/chunk-000/episode_000142.parquet",
+   "bytes": 6368640,
+   "sha256": "837cf3ba466fcdf4a363f223f10b4b902f58cadb5fefa2d36485d02a40b879cd"
+  },
+  {
+   "episode": 143,
+   "path": "data/chunk-000/episode_000143.parquet",
+   "bytes": 5090508,
+   "sha256": "d636ba9a25a12f690ea5d0244664f3730e00857344156bd39c97c82e2802a95c"
+  },
+  {
+   "episode": 144,
+   "path": "data/chunk-000/episode_000144.parquet",
+   "bytes": 7653072,
+   "sha256": "b7bbc37859d56a63c4efbcbf0995e51b3ba9bdcee97b6559d42c258e00f8aee8"
+  },
+  {
+   "episode": 145,
+   "path": "data/chunk-000/episode_000145.parquet",
+   "bytes": 8758380,
+   "sha256": "4e3ef6e170a0df6fd028f5dfbb3ab3159de6c2a86b665749f2a3e45244c6db9a"
+  },
+  {
+   "episode": 146,
+   "path": "data/chunk-000/episode_000146.parquet",
+   "bytes": 5764790,
+   "sha256": "5023fe44ce95c78ed63aaaa2479ae7674fb92e9d8f53801d830e3494de9e4d3d"
+  },
+  {
+   "episode": 147,
+   "path": "data/chunk-000/episode_000147.parquet",
+   "bytes": 5063798,
+   "sha256": "19a1ee264e452e60a0aeb65cbcba4cc8aec35ce207c2605e48edd919d08b504a"
+  },
+  {
+   "episode": 148,
+   "path": "data/chunk-000/episode_000148.parquet",
+   "bytes": 5401046,
+   "sha256": "edde262110ef605cd8f2cb8833e468f2321446817fce6cea334b706b8a60ae25"
+  },
+  {
+   "episode": 149,
+   "path": "data/chunk-000/episode_000149.parquet",
+   "bytes": 4593472,
+   "sha256": "10bba04921ee679a47796730e7e2c37974bae6c947a89f415e53fe1117e584ca"
+  },
+  {
+   "episode": 150,
+   "path": "data/chunk-000/episode_000150.parquet",
+   "bytes": 3594540,
+   "sha256": "f7cb98437b2fd6dba53501b314a2ff0f25eba28e93e702d0bb713ac1a9f07c83"
+  },
+  {
+   "episode": 151,
+   "path": "data/chunk-000/episode_000151.parquet",
+   "bytes": 4411484,
+   "sha256": "07abbae30f2e5a46075343c50e5aa92153ea5ca8879c48d2e70fea580b03e2bd"
+  },
+  {
+   "episode": 152,
+   "path": "data/chunk-000/episode_000152.parquet",
+   "bytes": 3555974,
+   "sha256": "c8729d18e0c307d57c3a7b15a99033ee80df83980bc036c0bbd0554c5a55d4ea"
+  },
+  {
+   "episode": 153,
+   "path": "data/chunk-000/episode_000153.parquet",
+   "bytes": 3875368,
+   "sha256": "a8fcb60f02b29aa099bcf0ad9e8e0d15d296c7677f1342d61a552e7412eb2a0e"
+  },
+  {
+   "episode": 154,
+   "path": "data/chunk-000/episode_000154.parquet",
+   "bytes": 4167820,
+   "sha256": "aec243f45c859fa06cfaf0c4fe14ef66737be55552b162eea591dd9fad0b3696"
+  },
+  {
+   "episode": 155,
+   "path": "data/chunk-000/episode_000155.parquet",
+   "bytes": 5482950,
+   "sha256": "5f89fbe58ad441538c274c970881607bbcafda85b70df2721c35c9dd2181f8d3"
+  },
+  {
+   "episode": 156,
+   "path": "data/chunk-000/episode_000156.parquet",
+   "bytes": 5127446,
+   "sha256": "681b2abc1738a9dd8c293ae58f10025bd7d366f05bd5bc33476d4bc62e2f9813"
+  },
+  {
+   "episode": 157,
+   "path": "data/chunk-000/episode_000157.parquet",
+   "bytes": 5214330,
+   "sha256": "137322708f5a82f35213a0905697d9bd07bdf699c41533459e03f55ea606a426"
+  },
+  {
+   "episode": 158,
+   "path": "data/chunk-000/episode_000158.parquet",
+   "bytes": 5656172,
+   "sha256": "9ddac44f7f4cb92d83b9042f6c40c6182640a651b345e5d61f3f75ef9abd8a67"
+  },
+  {
+   "episode": 159,
+   "path": "data/chunk-000/episode_000159.parquet",
+   "bytes": 4618494,
+   "sha256": "a483c8ce2bb7cc398dce0ddaeb5c7ed79eaee5fcdafb029632f293e601d9a4b2"
+  },
+  {
+   "episode": 160,
+   "path": "data/chunk-000/episode_000160.parquet",
+   "bytes": 5268184,
+   "sha256": "ad8c17cd09a00d4a24f1cb65454bdece0a488cc9643628c92aaf729444c6da75"
+  },
+  {
+   "episode": 161,
+   "path": "data/chunk-000/episode_000161.parquet",
+   "bytes": 4252738,
+   "sha256": "4bb1145423a519425723bcb0d023182f84a2794bdbb185b9ef9d885653903519"
+  },
+  {
+   "episode": 162,
+   "path": "data/chunk-000/episode_000162.parquet",
+   "bytes": 7459456,
+   "sha256": "d5b00efd899ac93a37c85a52a7bdbf2c119f3c1e04d6013e7ca98ecad67052eb"
+  },
+  {
+   "episode": 163,
+   "path": "data/chunk-000/episode_000163.parquet",
+   "bytes": 6060462,
+   "sha256": "1aef912ee17654ec330b2d3598e5503eaef712f51baf203fbac9d64a9466c3b1"
+  },
+  {
+   "episode": 164,
+   "path": "data/chunk-000/episode_000164.parquet",
+   "bytes": 6173472,
+   "sha256": "4682de485cfb87d5760fa25f490d8a3e91dd776997e5593eb62ebbabba8ec62c"
+  },
+  {
+   "episode": 165,
+   "path": "data/chunk-000/episode_000165.parquet",
+   "bytes": 6894236,
+   "sha256": "1dc1f57ff04b749498f37be64d090ebe7a3917aa37f1ade107862d3da16ad721"
+  },
+  {
+   "episode": 166,
+   "path": "data/chunk-000/episode_000166.parquet",
+   "bytes": 6028068,
+   "sha256": "c6a2ac3b96476c48edd8250921e03e760ab5482f252d0c04d53306d4534d2a4c"
+  },
+  {
+   "episode": 167,
+   "path": "data/chunk-000/episode_000167.parquet",
+   "bytes": 5145580,
+   "sha256": "e597c60f4dba965da1debcb8dd57cd82668c90b6edbf8633ebddede6369736b4"
+  },
+  {
+   "episode": 168,
+   "path": "data/chunk-000/episode_000168.parquet",
+   "bytes": 5125168,
+   "sha256": "7c5b9c58449ea9aec8443ae88befbb6b0f2b0b31944ba145ed0369dfa7619dc0"
+  },
+  {
+   "episode": 169,
+   "path": "data/chunk-000/episode_000169.parquet",
+   "bytes": 5196452,
+   "sha256": "7c624e6fb7fa7585a7e68019c35ccadf082099d89a14df5fd7148688624ad6c9"
+  },
+  {
+   "episode": 170,
+   "path": "data/chunk-000/episode_000170.parquet",
+   "bytes": 3410790,
+   "sha256": "3f7008cd79ca38beb9b25f72655287ba1827c0c9bd838103d19d5863921861a5"
+  },
+  {
+   "episode": 171,
+   "path": "data/chunk-000/episode_000171.parquet",
+   "bytes": 4194934,
+   "sha256": "7b52a73e5a90b123831843f7c92857c7573ddfbf2e4089794ece2ac91f2cab2d"
+  },
+  {
+   "episode": 172,
+   "path": "data/chunk-000/episode_000172.parquet",
+   "bytes": 3732702,
+   "sha256": "48f695f7087568fc2fc8dde37a848dae6e7e269d2632028341d1c77e429101bf"
+  },
+  {
+   "episode": 173,
+   "path": "data/chunk-000/episode_000173.parquet",
+   "bytes": 3242816,
+   "sha256": "56d870b437a4168b82c662b1679dc0dc108764b5a6b00f2f4a700d6245ff0432"
+  },
+  {
+   "episode": 174,
+   "path": "data/chunk-000/episode_000174.parquet",
+   "bytes": 3638774,
+   "sha256": "f353e1f5cf7fb321482338b245703baf2996653d583a03ad1ee0983d5c7b27a9"
+  },
+  {
+   "episode": 175,
+   "path": "data/chunk-000/episode_000175.parquet",
+   "bytes": 5213312,
+   "sha256": "f765faf0c659ceb47c751e89fdd9f21b7e83547891c4a1a8cb9c80a55138b2fe"
+  },
+  {
+   "episode": 176,
+   "path": "data/chunk-000/episode_000176.parquet",
+   "bytes": 4807664,
+   "sha256": "ef973c4f8f20c8256af8e8b62b7b5488a66b888709052e79e0a0fa6a3404acd8"
+  },
+  {
+   "episode": 177,
+   "path": "data/chunk-000/episode_000177.parquet",
+   "bytes": 3664172,
+   "sha256": "a3cfb149c6c2b29bdbd702460e52c7b8b4428d6896337c36543188008a3d4c30"
+  },
+  {
+   "episode": 178,
+   "path": "data/chunk-000/episode_000178.parquet",
+   "bytes": 4673458,
+   "sha256": "47ac683dc80e914dbdd9b209fd1a6b76b33d6b7c4e0b6b31a70f20587b7aca38"
+  },
+  {
+   "episode": 179,
+   "path": "data/chunk-000/episode_000179.parquet",
+   "bytes": 4971738,
+   "sha256": "daed54ff0b302f160fa8e247f08d025d75b2ae4a33098d8c8d52b4ba5e356328"
+  },
+  {
+   "episode": 180,
+   "path": "data/chunk-000/episode_000180.parquet",
+   "bytes": 4797424,
+   "sha256": "8e7529bc1283e069027a19b4ac1ce80da4cfc624adc37f573c8ff9d4398d9f1e"
+  },
+  {
+   "episode": 181,
+   "path": "data/chunk-000/episode_000181.parquet",
+   "bytes": 5606086,
+   "sha256": "b06aa254910ce7e015fc2742ebb366b7bd1c5998cdad97bb56cfc17f67f3d6aa"
+  },
+  {
+   "episode": 182,
+   "path": "data/chunk-000/episode_000182.parquet",
+   "bytes": 5885920,
+   "sha256": "dfa9edc1bfa4731d27221ada1dd75560c6787427fd6855be4eaf362d68d44f5f"
+  },
+  {
+   "episode": 183,
+   "path": "data/chunk-000/episode_000183.parquet",
+   "bytes": 4290316,
+   "sha256": "4fe03fb0035389fb60894a44f27d74ff6a177a55baab1935d6d25f1a1c79f46b"
+  },
+  {
+   "episode": 184,
+   "path": "data/chunk-000/episode_000184.parquet",
+   "bytes": 4820164,
+   "sha256": "41ed6c38dcd852cbc0413cd8c1ab900b2fc6fdb61b3174416534253b7f5ee607"
+  },
+  {
+   "episode": 185,
+   "path": "data/chunk-000/episode_000185.parquet",
+   "bytes": 5875538,
+   "sha256": "9626259c889ee7bacdf4bb29cbb555acae750f2af7bf3a8d2d64a547437729d3"
+  },
+  {
+   "episode": 186,
+   "path": "data/chunk-000/episode_000186.parquet",
+   "bytes": 4993622,
+   "sha256": "842c4d3dfdbafdc2afe2152908cc6d76fb5c06c1c35e8e12db850c4e97bc0412"
+  },
+  {
+   "episode": 187,
+   "path": "data/chunk-000/episode_000187.parquet",
+   "bytes": 3661596,
+   "sha256": "833c19d9bc11604d9cca1df922de7aba295d6debcdea8f322d896e42fca4af96"
+  },
+  {
+   "episode": 188,
+   "path": "data/chunk-000/episode_000188.parquet",
+   "bytes": 4009084,
+   "sha256": "6eb2b09e31d482f4302ab67cff4d09320392ae982891ca3a3e14944d0a2e790d"
+  },
+  {
+   "episode": 189,
+   "path": "data/chunk-000/episode_000189.parquet",
+   "bytes": 4419252,
+   "sha256": "85913520fea17de7506c6aff3f73b471b42452fa1401395d1123090c2e95d723"
+  },
+  {
+   "episode": 190,
+   "path": "data/chunk-000/episode_000190.parquet",
+   "bytes": 3618588,
+   "sha256": "61083f507674bcd63691da6924a8ea5e475770f590ef7c388d561096ee1256f4"
+  },
+  {
+   "episode": 191,
+   "path": "data/chunk-000/episode_000191.parquet",
+   "bytes": 4191732,
+   "sha256": "cccf3fe1ece1ed413a7ec93954d71d519326215120d16be483e4bece364bd556"
+  },
+  {
+   "episode": 192,
+   "path": "data/chunk-000/episode_000192.parquet",
+   "bytes": 3894464,
+   "sha256": "d896618795a76a4e15d077f098f5ccc5d847565839e778311b2da7a3f6c2ec3f"
+  },
+  {
+   "episode": 193,
+   "path": "data/chunk-000/episode_000193.parquet",
+   "bytes": 4010406,
+   "sha256": "31aae0e698525ac2206dea5798bbce4ee5acc75790eb4d5199435f57f86fe62a"
+  },
+  {
+   "episode": 194,
+   "path": "data/chunk-000/episode_000194.parquet",
+   "bytes": 3900126,
+   "sha256": "4b2895eb1c5e4c724ca696a02e3dfd56a2fe3d643a25c1c23e5c70b47463c83f"
+  },
+  {
+   "episode": 195,
+   "path": "data/chunk-000/episode_000195.parquet",
+   "bytes": 5100798,
+   "sha256": "589c2f20e528c90b56f32cb43b15ee5892e0600795d47b2ccf9934bed0eb44af"
+  },
+  {
+   "episode": 196,
+   "path": "data/chunk-000/episode_000196.parquet",
+   "bytes": 4732792,
+   "sha256": "d8a4c9e31cc485e1b8b10945b525b361fe4417f653ad92976469d09799f1982d"
+  },
+  {
+   "episode": 197,
+   "path": "data/chunk-000/episode_000197.parquet",
+   "bytes": 3558082,
+   "sha256": "48fc9dd1e85842a36490104e13381a6745902f848c82c0e46469efded4d0ac2b"
+  },
+  {
+   "episode": 198,
+   "path": "data/chunk-000/episode_000198.parquet",
+   "bytes": 4626592,
+   "sha256": "1797ae87116c8677f04d5c08a9426f9498f0fc8ee894c1dcd029f151825b25c7"
+  },
+  {
+   "episode": 199,
+   "path": "data/chunk-000/episode_000199.parquet",
+   "bytes": 3493440,
+   "sha256": "bfeb7a5c76f352b51ed32266a01160554c4731aeaffd17790bddc9399660fe63"
+  },
+  {
+   "episode": 200,
+   "path": "data/chunk-000/episode_000200.parquet",
+   "bytes": 5347676,
+   "sha256": "c31682915dc149f091f699d8cd80f161b5a8e3ca51bdeec5f5e4cdc385fb95ea"
+  },
+  {
+   "episode": 201,
+   "path": "data/chunk-000/episode_000201.parquet",
+   "bytes": 6163340,
+   "sha256": "42a40b5aa8cd9cc5842ad695a2f59109da00a1107b95795bd65799df010daf24"
+  },
+  {
+   "episode": 202,
+   "path": "data/chunk-000/episode_000202.parquet",
+   "bytes": 4899302,
+   "sha256": "d6979c8b83692a6b74e08b49bf97690ac119402e4fb51126f86f684f18fe2f7d"
+  },
+  {
+   "episode": 203,
+   "path": "data/chunk-000/episode_000203.parquet",
+   "bytes": 6672228,
+   "sha256": "29002814e9ce3afefb1f1afbdbf7ba8f35309161c7e4d0d1a1a15d8a9502eedb"
+  },
+  {
+   "episode": 204,
+   "path": "data/chunk-000/episode_000204.parquet",
+   "bytes": 5831084,
+   "sha256": "a83fc50f76e7d2e96fda1c04d7c4c13956fea87376e94377114861705dcbd620"
+  },
+  {
+   "episode": 205,
+   "path": "data/chunk-000/episode_000205.parquet",
+   "bytes": 5525206,
+   "sha256": "071577ddd2ff2bc5e3e896fd8f154a3a338a643898647778b1fbbfc2cb1be6a7"
+  },
+  {
+   "episode": 206,
+   "path": "data/chunk-000/episode_000206.parquet",
+   "bytes": 5225766,
+   "sha256": "1375cb3b500a495c52009e26ba66f69a7a2773d6497c04cc5f151dd4e5522f0d"
+  },
+  {
+   "episode": 207,
+   "path": "data/chunk-000/episode_000207.parquet",
+   "bytes": 6120158,
+   "sha256": "6bbd0787fa0e32fd29eb5d00e020c4ea5a8104e71639597e7e4608310cc60bf0"
+  },
+  {
+   "episode": 208,
+   "path": "data/chunk-000/episode_000208.parquet",
+   "bytes": 8076276,
+   "sha256": "507c40dc4faa07615d1933bb94b6a35a4ef04ec615efe617770a332ef3568bf3"
+  },
+  {
+   "episode": 209,
+   "path": "data/chunk-000/episode_000209.parquet",
+   "bytes": 7881568,
+   "sha256": "6b5d987e3826af1d343d4a1154cb113bd29418bfec64fc7104290e42e087208f"
+  },
+  {
+   "episode": 210,
+   "path": "data/chunk-000/episode_000210.parquet",
+   "bytes": 4395346,
+   "sha256": "3f09e7d51b17f962efec422ee26a5318c096b7131cd0293eb57d4fdf090624a4"
+  },
+  {
+   "episode": 211,
+   "path": "data/chunk-000/episode_000211.parquet",
+   "bytes": 5088520,
+   "sha256": "6116062df98c3f2c441a1ef299dbc923f3475b6d2214ff536a080f9822301c13"
+  },
+  {
+   "episode": 212,
+   "path": "data/chunk-000/episode_000212.parquet",
+   "bytes": 4614748,
+   "sha256": "4e05d078c1abed650be8e05c86300d01143ad171a53a49320644cfc6cfe17825"
+  },
+  {
+   "episode": 213,
+   "path": "data/chunk-000/episode_000213.parquet",
+   "bytes": 5423560,
+   "sha256": "e635439326a9b161ebba200a7a0b52ffdbc809ed67a14afb843811f94dcbba3c"
+  },
+  {
+   "episode": 214,
+   "path": "data/chunk-000/episode_000214.parquet",
+   "bytes": 4332108,
+   "sha256": "6b6ad863ac441eb0d2310f2db1f58bd0621a9aa74de6a21ac34c809218b2bba6"
+  },
+  {
+   "episode": 215,
+   "path": "data/chunk-000/episode_000215.parquet",
+   "bytes": 6392292,
+   "sha256": "0f10a593f776708cc114ddf0bc236949a479db5e18923f7a27df8fc4e7351793"
+  },
+  {
+   "episode": 216,
+   "path": "data/chunk-000/episode_000216.parquet",
+   "bytes": 5365726,
+   "sha256": "753410752571e263f84d8d20787343e15e6c6434dc3fab772fe0be010ab8e739"
+  },
+  {
+   "episode": 217,
+   "path": "data/chunk-000/episode_000217.parquet",
+   "bytes": 6796400,
+   "sha256": "ac9993034a1e5b31eba589e14e3d5b948cfbfd4ed2ee574f1876e76348c238bc"
+  },
+  {
+   "episode": 218,
+   "path": "data/chunk-000/episode_000218.parquet",
+   "bytes": 5533496,
+   "sha256": "9e12f7d7ca1807b0adbcacabbcc8254ceb01276a411c46f74b7c003edf194fa1"
+  },
+  {
+   "episode": 219,
+   "path": "data/chunk-000/episode_000219.parquet",
+   "bytes": 5212880,
+   "sha256": "5f838f1ead19130d18dc6290ffe9244c466bc38e38fc50a3a9992c2d1a569fe6"
+  },
+  {
+   "episode": 220,
+   "path": "data/chunk-000/episode_000220.parquet",
+   "bytes": 6728704,
+   "sha256": "c3d4705fce11f56824f403b2d3c30989f558f682500c08c97447187722d315ba"
+  },
+  {
+   "episode": 221,
+   "path": "data/chunk-000/episode_000221.parquet",
+   "bytes": 7193362,
+   "sha256": "0a10f6150eaa652af4cf9f3a72e5084c403998ba03101213450b4ad02c1c6e6a"
+  },
+  {
+   "episode": 222,
+   "path": "data/chunk-000/episode_000222.parquet",
+   "bytes": 7366362,
+   "sha256": "8c5c7ba7d8911c1b339ea84af4c8038d6a005b8b49b790c018d0e7b49635e184"
+  },
+  {
+   "episode": 223,
+   "path": "data/chunk-000/episode_000223.parquet",
+   "bytes": 5660842,
+   "sha256": "3317fdf609fb9f5fd1f00535c5c366a4a2de8744b029272ef27c802711638fc4"
+  },
+  {
+   "episode": 224,
+   "path": "data/chunk-000/episode_000224.parquet",
+   "bytes": 5484186,
+   "sha256": "db660cdc9e87de90936b4367e8cb044655b77b86aaedb60c7d210498f2e9ccbb"
+  },
+  {
+   "episode": 225,
+   "path": "data/chunk-000/episode_000225.parquet",
+   "bytes": 5735806,
+   "sha256": "789d935b05df921213e88c86e8a1e8e0ff3b26f4539d5b51062d5be044b2a8c4"
+  },
+  {
+   "episode": 226,
+   "path": "data/chunk-000/episode_000226.parquet",
+   "bytes": 6544878,
+   "sha256": "0619b96ba3d0aa0c1ec10389fc0cc6a92f27c9b8d623c761c1edf0e304d36c50"
+  },
+  {
+   "episode": 227,
+   "path": "data/chunk-000/episode_000227.parquet",
+   "bytes": 8230136,
+   "sha256": "3a3ceb37eaff2cd752cb5225da0c9d8f1eeb3ff944c2f3ae7f4179cbe2624c05"
+  },
+  {
+   "episode": 228,
+   "path": "data/chunk-000/episode_000228.parquet",
+   "bytes": 6189554,
+   "sha256": "2cfff37961b3e97481f943f95bcc81ac66a556d846161f0146ca8a05c6ab3723"
+  },
+  {
+   "episode": 229,
+   "path": "data/chunk-000/episode_000229.parquet",
+   "bytes": 5334004,
+   "sha256": "c47f32eaa33c40b35f9d4cdfc3415340aaf31c5eb3acd9969f3173518fd03e85"
+  },
+  {
+   "episode": 230,
+   "path": "data/chunk-000/episode_000230.parquet",
+   "bytes": 4996474,
+   "sha256": "b4fd190f2c2318101be36a16105117de47c71e16c2ba8e9a88cf517bc8b3f02f"
+  },
+  {
+   "episode": 231,
+   "path": "data/chunk-000/episode_000231.parquet",
+   "bytes": 5493966,
+   "sha256": "a62e5e8b1f3dc8ea4d60a6653854833f022b6e1d0e003b96fd8f9fdbdfb9187f"
+  },
+  {
+   "episode": 232,
+   "path": "data/chunk-000/episode_000232.parquet",
+   "bytes": 5724378,
+   "sha256": "230c9ec824cb26bee504110eaba2675547dbd01c1139b081ce9e34c52a9e8738"
+  },
+  {
+   "episode": 233,
+   "path": "data/chunk-000/episode_000233.parquet",
+   "bytes": 6185642,
+   "sha256": "746382b9e54f7e407719567dbda008bd00675fef7f3df6fd4666a044c7e06ebc"
+  },
+  {
+   "episode": 234,
+   "path": "data/chunk-000/episode_000234.parquet",
+   "bytes": 5201288,
+   "sha256": "5562d17ed7e31e388c555efabebcfc082e77f33cdc3cd642cf9009efe4d1f3ee"
+  },
+  {
+   "episode": 235,
+   "path": "data/chunk-000/episode_000235.parquet",
+   "bytes": 6530090,
+   "sha256": "7de91048c387897d5d12f2fae77ed8d852db6d9f3bc54af2d0ca6232afd5314a"
+  },
+  {
+   "episode": 236,
+   "path": "data/chunk-000/episode_000236.parquet",
+   "bytes": 4991050,
+   "sha256": "61be69b8e7f73f7320f5b8dafeadb2720aed2b04ae2749c738295f3266d498aa"
+  },
+  {
+   "episode": 237,
+   "path": "data/chunk-000/episode_000237.parquet",
+   "bytes": 6118060,
+   "sha256": "0c00527edb34100bec258394b3f42fb970633e4acdf3e872efa993f0f414373b"
+  },
+  {
+   "episode": 238,
+   "path": "data/chunk-000/episode_000238.parquet",
+   "bytes": 5981502,
+   "sha256": "706801d7dbfbfeb32b9cdaaafe64a70d58a415960fb93b89d62b25f20bd3a2d3"
+  },
+  {
+   "episode": 239,
+   "path": "data/chunk-000/episode_000239.parquet",
+   "bytes": 4527722,
+   "sha256": "f69e7d01e7cf6d4d4baa9e00ca95864a7623b3657d107d6e992ebf8ed65d005e"
+  },
+  {
+   "episode": 240,
+   "path": "data/chunk-000/episode_000240.parquet",
+   "bytes": 4079230,
+   "sha256": "11c4fb692c855ee751f0e0ec0d03078a8141f19738700bed48889b5818a9c54e"
+  },
+  {
+   "episode": 241,
+   "path": "data/chunk-000/episode_000241.parquet",
+   "bytes": 4164078,
+   "sha256": "3ba221ccd56651c594d8008dff32ffcfc48950ec77688467630f003e681b4ec1"
+  },
+  {
+   "episode": 242,
+   "path": "data/chunk-000/episode_000242.parquet",
+   "bytes": 4203082,
+   "sha256": "a38c22b1a773510112a91f05ef22c5e46e0f4dc6ae0c986fafe85ee3488b67ab"
+  },
+  {
+   "episode": 243,
+   "path": "data/chunk-000/episode_000243.parquet",
+   "bytes": 3370144,
+   "sha256": "6c844e4441c371b3bdbfc02f2b36a1164378ad25403fc443cbb6c12e8fb78ceb"
+  },
+  {
+   "episode": 244,
+   "path": "data/chunk-000/episode_000244.parquet",
+   "bytes": 2871166,
+   "sha256": "1f410fbbee9e642022efe41a05891f72fa78821d69e410ee4797e57241bde990"
+  },
+  {
+   "episode": 245,
+   "path": "data/chunk-000/episode_000245.parquet",
+   "bytes": 4225622,
+   "sha256": "b743afd78724387460ea128e21b5924592c9a5bad1d79b6ec5b08f9359916e30"
+  },
+  {
+   "episode": 246,
+   "path": "data/chunk-000/episode_000246.parquet",
+   "bytes": 3137250,
+   "sha256": "f96750d75ab50e861430979a66ae603cf7e6a04401293b6ded36e5b9231dd9ed"
+  },
+  {
+   "episode": 247,
+   "path": "data/chunk-000/episode_000247.parquet",
+   "bytes": 3594714,
+   "sha256": "8460faf1a559278396e8d58d755b30aed3ce0bb6f3882a39b2ec96b518b4f470"
+  },
+  {
+   "episode": 248,
+   "path": "data/chunk-000/episode_000248.parquet",
+   "bytes": 3401924,
+   "sha256": "24219a1cb349115342efcd3da55e43d56daaf528a0fc4975d25e7169094fa7d3"
+  },
+  {
+   "episode": 249,
+   "path": "data/chunk-000/episode_000249.parquet",
+   "bytes": 3300182,
+   "sha256": "3c826aee767efc4a39f8a1bf62fd5573ca0b2279184793d77426f63036529663"
+  },
+  {
+   "episode": 250,
+   "path": "data/chunk-000/episode_000250.parquet",
+   "bytes": 1862577,
+   "sha256": "0631e223d5370ea160a4513fe0333c167dd028af3cb90e25a5b8d994f111d010"
+  },
+  {
+   "episode": 251,
+   "path": "data/chunk-000/episode_000251.parquet",
+   "bytes": 2859516,
+   "sha256": "af8eda98ba45bb2fa9f37e77601966d258cea25c35752402dea753d9a132c992"
+  },
+  {
+   "episode": 252,
+   "path": "data/chunk-000/episode_000252.parquet",
+   "bytes": 2774914,
+   "sha256": "1164954e3a2a412176be8d59276c90b0a6980b6ebc8db68ff27bca59a0c2bdea"
+  },
+  {
+   "episode": 253,
+   "path": "data/chunk-000/episode_000253.parquet",
+   "bytes": 3356816,
+   "sha256": "4caa4909b627a7e8b17b282ce1dc2e2460da4f08e214afb8c7c450c9e23ffe8f"
+  },
+  {
+   "episode": 254,
+   "path": "data/chunk-000/episode_000254.parquet",
+   "bytes": 2240046,
+   "sha256": "dd4c2182035ddb3bbc6dc8f00934f42b47b66896eabe3872558ea249f505cdc7"
+  },
+  {
+   "episode": 255,
+   "path": "data/chunk-000/episode_000255.parquet",
+   "bytes": 2654630,
+   "sha256": "1cb4c90b1ed3c60ef2265c01703b3960e175051e053a750efe3d6aaa0795b709"
+  },
+  {
+   "episode": 256,
+   "path": "data/chunk-000/episode_000256.parquet",
+   "bytes": 3309006,
+   "sha256": "c3c7d5812243c92c636addacc3e6e2317c397569bb18b5a36f32db093ab1b54b"
+  },
+  {
+   "episode": 257,
+   "path": "data/chunk-000/episode_000257.parquet",
+   "bytes": 2866290,
+   "sha256": "9c64b7c07a33b3149519ecdc6a8065e94ea28253ee685710ccbb1fbcafd7da3f"
+  },
+  {
+   "episode": 258,
+   "path": "data/chunk-000/episode_000258.parquet",
+   "bytes": 3389338,
+   "sha256": "d6d77d3d5b809b9b71d62f96abc676a73e080c21c11720ecf10aa77d5ef5f61d"
+  },
+  {
+   "episode": 259,
+   "path": "data/chunk-000/episode_000259.parquet",
+   "bytes": 3510322,
+   "sha256": "cf7cff255ede5a822656b22f89789d103c33b302451e77c24e9b708977502a8d"
+  },
+  {
+   "episode": 260,
+   "path": "data/chunk-000/episode_000260.parquet",
+   "bytes": 18201364,
+   "sha256": "4168f037cdaf81ffe0eadad1e0231605653de900df3ca4fd34b58f7e7560fb6b"
+  },
+  {
+   "episode": 261,
+   "path": "data/chunk-000/episode_000261.parquet",
+   "bytes": 12763398,
+   "sha256": "457d2dec1884671beb6732619bfb895bc2427578982177acd9da59925072073d"
+  },
+  {
+   "episode": 262,
+   "path": "data/chunk-000/episode_000262.parquet",
+   "bytes": 13287258,
+   "sha256": "d4eb214372c6de19d9c9ec974a194f0af017bfd4c703a6e1033991f700574a11"
+  },
+  {
+   "episode": 263,
+   "path": "data/chunk-000/episode_000263.parquet",
+   "bytes": 15963610,
+   "sha256": "c88d4f9cadbd6dbe411fd76873c3fc723bd9314186b9085e59e899ad253ab0be"
+  },
+  {
+   "episode": 264,
+   "path": "data/chunk-000/episode_000264.parquet",
+   "bytes": 13698358,
+   "sha256": "4d319b8920850b4bc2bb92ccd0fedcceb437c7c1e742d123b5d4812c91f7cad8"
+  },
+  {
+   "episode": 265,
+   "path": "data/chunk-000/episode_000265.parquet",
+   "bytes": 14262732,
+   "sha256": "5653153e8cba539078aef5775845083be51261da3a7fec57a609e626b36b8cbc"
+  },
+  {
+   "episode": 266,
+   "path": "data/chunk-000/episode_000266.parquet",
+   "bytes": 14335472,
+   "sha256": "6ccf626aeb862f206adb8c48eed7c11637ecc0b30fff75e25f065c789f1e5ef8"
+  },
+  {
+   "episode": 267,
+   "path": "data/chunk-000/episode_000267.parquet",
+   "bytes": 15680220,
+   "sha256": "7346e924c7465d2fd06d52d28118132ec6c2fdf3ee59cdde2eea8f40c9937185"
+  },
+  {
+   "episode": 268,
+   "path": "data/chunk-000/episode_000268.parquet",
+   "bytes": 17210212,
+   "sha256": "7ce69eeef12be68a0d925199b7fc2337a8027564bd8ed941a939a31d2ad7809c"
+  },
+  {
+   "episode": 269,
+   "path": "data/chunk-000/episode_000269.parquet",
+   "bytes": 16789390,
+   "sha256": "f72b858011f8067bf1adbbd1d8233b084aa64fdc9ad6c7a9271acefcc7977700"
+  },
+  {
+   "episode": 270,
+   "path": "data/chunk-000/episode_000270.parquet",
+   "bytes": 15370950,
+   "sha256": "bfdb52c7cbf7aa5c2672bc5cd21ea9d35b577b79d8a0a94898f1cbf143070f57"
+  },
+  {
+   "episode": 271,
+   "path": "data/chunk-000/episode_000271.parquet",
+   "bytes": 14446332,
+   "sha256": "b763d3386573a58ded4ebb51ed7803fdd298fa93956918c0c6bca2edb3bf29d4"
+  },
+  {
+   "episode": 272,
+   "path": "data/chunk-000/episode_000272.parquet",
+   "bytes": 12730440,
+   "sha256": "da12432726cebb87cc64d2c5321ce88f955d8b74e655e0dfefdb70ac4755ab73"
+  },
+  {
+   "episode": 273,
+   "path": "data/chunk-000/episode_000273.parquet",
+   "bytes": 15650420,
+   "sha256": "47ad2c617d8ffdd0252b75d54b780eee35628f4e96643598667bbc60b617e5bd"
+  },
+  {
+   "episode": 274,
+   "path": "data/chunk-000/episode_000274.parquet",
+   "bytes": 14783336,
+   "sha256": "06816278e1997a636f434dde96fffed8aeea0b217d90e40b9d0d113d16d4f37d"
+  },
+  {
+   "episode": 275,
+   "path": "data/chunk-000/episode_000275.parquet",
+   "bytes": 17281526,
+   "sha256": "162581f102a1c5dc334beaeed3092479ceced470c49049ce7ba8e8bc1b9656ef"
+  },
+  {
+   "episode": 276,
+   "path": "data/chunk-000/episode_000276.parquet",
+   "bytes": 16075272,
+   "sha256": "bc0e0f2ac39ebcea1b59fe27e818399aa5b392f897282bd2e58bf276d31ebdba"
+  },
+  {
+   "episode": 277,
+   "path": "data/chunk-000/episode_000277.parquet",
+   "bytes": 16551826,
+   "sha256": "ef09d98bac222b65a76b63eb5038372d2c2bc5720d3fd017aa09ce9832c5b4cd"
+  },
+  {
+   "episode": 278,
+   "path": "data/chunk-000/episode_000278.parquet",
+   "bytes": 14973786,
+   "sha256": "4fe7af46dd86685a018ff09d6c34dd97ddd229e086b4e756d7c12b9a1073eba2"
+  },
+  {
+   "episode": 279,
+   "path": "data/chunk-000/episode_000279.parquet",
+   "bytes": 15324758,
+   "sha256": "27b08b66435e9fe91b600f5c917a2210979b2219a16159fcd2ae7590e159c8d4"
+  },
+  {
+   "episode": 280,
+   "path": "data/chunk-000/episode_000280.parquet",
+   "bytes": 5766522,
+   "sha256": "062c404ef0110b7017b344e51543a7287a0f82a72ec10bcc27f827305722c70c"
+  },
+  {
+   "episode": 281,
+   "path": "data/chunk-000/episode_000281.parquet",
+   "bytes": 6724694,
+   "sha256": "c7bdfb07c5391447dceee556b1bfa8f28dd99fb4136b73ef063ed28cbde03373"
+  },
+  {
+   "episode": 282,
+   "path": "data/chunk-000/episode_000282.parquet",
+   "bytes": 6461398,
+   "sha256": "1f43c3901d5132d5c847db1140da11fd613e0d2dc7ea8745bbb35fa0f64def64"
+  },
+  {
+   "episode": 283,
+   "path": "data/chunk-000/episode_000283.parquet",
+   "bytes": 6092264,
+   "sha256": "37aac6ebba7b156a49e9a5cb78c0cfb782e072a8627b66d7d5eec9e0f458df0d"
+  },
+  {
+   "episode": 284,
+   "path": "data/chunk-000/episode_000284.parquet",
+   "bytes": 5436764,
+   "sha256": "4a026ddb5335f5fc378373c461dda742676f1d05fcd9122abaa14d653bf911f8"
+  },
+  {
+   "episode": 285,
+   "path": "data/chunk-000/episode_000285.parquet",
+   "bytes": 6474922,
+   "sha256": "bc1d73c556e392705fcd62e396fedb1a447adfa36dfa1bb852865dee7580c87d"
+  },
+  {
+   "episode": 286,
+   "path": "data/chunk-000/episode_000286.parquet",
+   "bytes": 6262556,
+   "sha256": "d16353a34ea1b3abb0c323562cde5e53d2e352f1c4d72443445dcffc9a573c9d"
+  },
+  {
+   "episode": 287,
+   "path": "data/chunk-000/episode_000287.parquet",
+   "bytes": 6677206,
+   "sha256": "afdadfad961479615d9f363c129ef723d8ba99afcbbdd73ced62d2f08da1eed7"
+  },
+  {
+   "episode": 288,
+   "path": "data/chunk-000/episode_000288.parquet",
+   "bytes": 5111604,
+   "sha256": "f8dbc080c2044496b8459f6f21f2a7b45bd1597d7ece40b13fcfedf77686ef69"
+  },
+  {
+   "episode": 289,
+   "path": "data/chunk-000/episode_000289.parquet",
+   "bytes": 5810666,
+   "sha256": "ed38b4e5730206e3e190eb36c176ce853da47a32effa5c131c8e134c2aa75ab5"
+  },
+  {
+   "episode": 290,
+   "path": "data/chunk-000/episode_000290.parquet",
+   "bytes": 4249460,
+   "sha256": "c810a0dab7c8578d4a4f33b19e7c5039b69d5cf2f309101b59627ea9ec57ee7a"
+  },
+  {
+   "episode": 291,
+   "path": "data/chunk-000/episode_000291.parquet",
+   "bytes": 5042786,
+   "sha256": "35b321ab3211638e266207ae5dd4f14760d2c2143c1d9f28e2c040a37f9c90f2"
+  },
+  {
+   "episode": 292,
+   "path": "data/chunk-000/episode_000292.parquet",
+   "bytes": 4874512,
+   "sha256": "83b61334406fdd08ec3602a2e6044bd64346dae77413acbd11fe2c02cbd0da43"
+  },
+  {
+   "episode": 293,
+   "path": "data/chunk-000/episode_000293.parquet",
+   "bytes": 4466818,
+   "sha256": "211ec77bceb283cf0978269536274f7ee2548a5acfcc9920684d2db44ee7041f"
+  },
+  {
+   "episode": 294,
+   "path": "data/chunk-000/episode_000294.parquet",
+   "bytes": 4660992,
+   "sha256": "92bef9f910b5da410a051a32d3837800be38ca976bbbc95efda46a543880cac6"
+  },
+  {
+   "episode": 295,
+   "path": "data/chunk-000/episode_000295.parquet",
+   "bytes": 5593098,
+   "sha256": "37ad3df16fc12fc2c50f95791d10e503c9f60e252b2075ae56aea864545e6a32"
+  },
+  {
+   "episode": 296,
+   "path": "data/chunk-000/episode_000296.parquet",
+   "bytes": 5696000,
+   "sha256": "e497283fa1b4202a0b0f97237772fa60ea8eb48076a4963c4888f0032d17fae8"
+  },
+  {
+   "episode": 297,
+   "path": "data/chunk-000/episode_000297.parquet",
+   "bytes": 4510150,
+   "sha256": "790cef0cf8b81185befa3f6bce478f0d7304ddd80fd4915450060a8f53fe6542"
+  },
+  {
+   "episode": 298,
+   "path": "data/chunk-000/episode_000298.parquet",
+   "bytes": 4693840,
+   "sha256": "55ebac6101b53b0f0e90fbeaa6c629e2d4b88e2b6854c11b0a87eaf0a8fedcce"
+  },
+  {
+   "episode": 299,
+   "path": "data/chunk-000/episode_000299.parquet",
+   "bytes": 4328342,
+   "sha256": "7f2f16040eabc0a7faa49255481ccc72350cf0473d8683d32c554dcfc4ecf2da"
+  },
+  {
+   "episode": 300,
+   "path": "data/chunk-000/episode_000300.parquet",
+   "bytes": 6854592,
+   "sha256": "ad664e4887eafb226c3d52dbb8380078dfd776b8dbea31c84d7bef39ac2c0d53"
+  },
+  {
+   "episode": 301,
+   "path": "data/chunk-000/episode_000301.parquet",
+   "bytes": 6345192,
+   "sha256": "53ae43e331246708ca16755543324389bfdfea5698bd193c1c57ce5907540b4e"
+  },
+  {
+   "episode": 302,
+   "path": "data/chunk-000/episode_000302.parquet",
+   "bytes": 7758676,
+   "sha256": "cdaa3b2d89438c16ab5c7fe1ee1e864e4a593d57c6eabb3dc70cf72578e91cd0"
+  },
+  {
+   "episode": 303,
+   "path": "data/chunk-000/episode_000303.parquet",
+   "bytes": 5727800,
+   "sha256": "47ef2fd9c5607a0bd88438ef8ddf79bd31afd1395d6f90a5bae9c254b81c276d"
+  },
+  {
+   "episode": 304,
+   "path": "data/chunk-000/episode_000304.parquet",
+   "bytes": 6060134,
+   "sha256": "7ecbb919286bb8b9d11069edf8ff1db5538c37e665bceb01230f7af8634421d4"
+  },
+  {
+   "episode": 305,
+   "path": "data/chunk-000/episode_000305.parquet",
+   "bytes": 5553894,
+   "sha256": "ecc2b4796abe48e777a2c09fa6ced485dca5403ea04a0cd94eeb7a8eaf2cbdd0"
+  },
+  {
+   "episode": 306,
+   "path": "data/chunk-000/episode_000306.parquet",
+   "bytes": 4502778,
+   "sha256": "e567332d4238d61c011a8687cf638d297a1a25b099440968f1f0334642d8a22a"
+  },
+  {
+   "episode": 307,
+   "path": "data/chunk-000/episode_000307.parquet",
+   "bytes": 5850168,
+   "sha256": "03315f447645c98f7608bd9e9f7e0b0b7d02443df8fc97e5cac72bc739aa200a"
+  },
+  {
+   "episode": 308,
+   "path": "data/chunk-000/episode_000308.parquet",
+   "bytes": 6652642,
+   "sha256": "6af8749a98169e09666bbc1f40afdb36639bf40578cf5c2e8d70513a0d6ddb12"
+  },
+  {
+   "episode": 309,
+   "path": "data/chunk-000/episode_000309.parquet",
+   "bytes": 6117052,
+   "sha256": "50a572cee0ffe4b8d64e30116267308567eb9a23571418cb21e124ea2f59b26c"
+  },
+  {
+   "episode": 310,
+   "path": "data/chunk-000/episode_000310.parquet",
+   "bytes": 3294168,
+   "sha256": "a5463462a28b4a61ae15db9c5d404a2e1f6b3799ccf9a742713e58a8dbd2b0c6"
+  },
+  {
+   "episode": 311,
+   "path": "data/chunk-000/episode_000311.parquet",
+   "bytes": 5287182,
+   "sha256": "c639d1bf19a3cd8968915cfbb00828aab7f68ef27992179abfa92440fad1e22d"
+  },
+  {
+   "episode": 312,
+   "path": "data/chunk-000/episode_000312.parquet",
+   "bytes": 4772434,
+   "sha256": "eaf195910e8ed21d4fb0af237ce092449f587a9c6f0e4436e49c70ffcabb4e56"
+  },
+  {
+   "episode": 313,
+   "path": "data/chunk-000/episode_000313.parquet",
+   "bytes": 4761520,
+   "sha256": "de782b3c1b2ce1afaea58282c641bf6852f6c9c7a3a04b1846634be8139f7cd0"
+  },
+  {
+   "episode": 314,
+   "path": "data/chunk-000/episode_000314.parquet",
+   "bytes": 7059546,
+   "sha256": "0c33dd3313f248585210449dccae15930360315e8ae730f52c1f004f3809cc1e"
+  },
+  {
+   "episode": 315,
+   "path": "data/chunk-000/episode_000315.parquet",
+   "bytes": 5222930,
+   "sha256": "8ae3eb283bccfdc358c1887367a63d7e6fd1bc0d831fcd894b756350c0ba10b9"
+  },
+  {
+   "episode": 316,
+   "path": "data/chunk-000/episode_000316.parquet",
+   "bytes": 5136178,
+   "sha256": "0cc641797be22c8e61ac73d8f5ba68b1b9c62c161205066cac9b2727ab688f56"
+  },
+  {
+   "episode": 317,
+   "path": "data/chunk-000/episode_000317.parquet",
+   "bytes": 5894882,
+   "sha256": "1acd37e3b9a84fadbff9889fe1492e412563010dc046997868baaeabe929a9f2"
+  },
+  {
+   "episode": 318,
+   "path": "data/chunk-000/episode_000318.parquet",
+   "bytes": 6354658,
+   "sha256": "c29d8a8af37378916cab111642625e81e324c307c391e61f5f187fc74eb5c81b"
+  },
+  {
+   "episode": 319,
+   "path": "data/chunk-000/episode_000319.parquet",
+   "bytes": 5590708,
+   "sha256": "d607aab2398059fb65be9cfa002603e75cfdb29614ec36f1e5d6c3d843beffe9"
+  },
+  {
+   "episode": 320,
+   "path": "data/chunk-000/episode_000320.parquet",
+   "bytes": 3603884,
+   "sha256": "8b3e6248dca2db89613920952aa61d9b547ac4f2d9915da63d738c1d3e228f1a"
+  },
+  {
+   "episode": 321,
+   "path": "data/chunk-000/episode_000321.parquet",
+   "bytes": 6831500,
+   "sha256": "e81876de2c331276eb6cb8ab4529c91bf1548a40bbc608e8a89b9475e88dabe0"
+  },
+  {
+   "episode": 322,
+   "path": "data/chunk-000/episode_000322.parquet",
+   "bytes": 7054406,
+   "sha256": "7bc94adc2f5238447bee3d10fe6d1baac4619e526795208d2e806e597c1557c0"
+  },
+  {
+   "episode": 323,
+   "path": "data/chunk-000/episode_000323.parquet",
+   "bytes": 7139378,
+   "sha256": "4fb7b0d1f19cafc9d5be4af16458946fd6769f7013836e096667b9b1d45f04a3"
+  },
+  {
+   "episode": 324,
+   "path": "data/chunk-000/episode_000324.parquet",
+   "bytes": 5887230,
+   "sha256": "567ec0ffcfacc71ada5554ad390ccc1dbac7dfcbe4a4837edf47f4719cb7af40"
+  },
+  {
+   "episode": 325,
+   "path": "data/chunk-000/episode_000325.parquet",
+   "bytes": 7795270,
+   "sha256": "cb8b511a29202de286981f4c92189a0e8c2b0b2cff75bf4deb98523fd1b7bfa3"
+  },
+  {
+   "episode": 326,
+   "path": "data/chunk-000/episode_000326.parquet",
+   "bytes": 8698268,
+   "sha256": "7b5836ef8588b56063336220a20b6621012ef06a2bb1ec1ae7e5d499cbe1f64a"
+  },
+  {
+   "episode": 327,
+   "path": "data/chunk-000/episode_000327.parquet",
+   "bytes": 5989444,
+   "sha256": "81ed9b252c4c231a39fac47441aadf8420789edf36cf83e489ae73ef328b0155"
+  },
+  {
+   "episode": 328,
+   "path": "data/chunk-000/episode_000328.parquet",
+   "bytes": 7030316,
+   "sha256": "a6c9ae488e2f04cd9091131f61dbbd93c9ae69cc3c18a3312ad5d2a2b5e9905b"
+  },
+  {
+   "episode": 329,
+   "path": "data/chunk-000/episode_000329.parquet",
+   "bytes": 5646668,
+   "sha256": "468a8ebb82ce23b4e39c8be14d224784d27d07ddf243919297a99917bf08b8d3"
+  },
+  {
+   "episode": 330,
+   "path": "data/chunk-000/episode_000330.parquet",
+   "bytes": 4071672,
+   "sha256": "35e35bef4b415ef51e2527b1590fc413e1442a934118bf33eccd96cb8f62c452"
+  },
+  {
+   "episode": 331,
+   "path": "data/chunk-000/episode_000331.parquet",
+   "bytes": 5063668,
+   "sha256": "8ee49d506d976bf5b11fc629b209776614f2b8bd4387b823ce66256048bbb782"
+  },
+  {
+   "episode": 332,
+   "path": "data/chunk-000/episode_000332.parquet",
+   "bytes": 5403762,
+   "sha256": "f28509b8f5702f58ee168759c7d9c22b8af44983dcde23be851c5073be997498"
+  },
+  {
+   "episode": 333,
+   "path": "data/chunk-000/episode_000333.parquet",
+   "bytes": 5295712,
+   "sha256": "754019e52518e7a144e421434a659aeb74ce3895312ed9be75671439c2bd0a2c"
+  },
+  {
+   "episode": 334,
+   "path": "data/chunk-000/episode_000334.parquet",
+   "bytes": 5143202,
+   "sha256": "9a9958a54bbf876c72b0867ff2b567102bbcada5291223b17496605b1836255d"
+  },
+  {
+   "episode": 335,
+   "path": "data/chunk-000/episode_000335.parquet",
+   "bytes": 4863426,
+   "sha256": "8374e01b3544ba2c928ff38be669de9214962d9689f17504cc42d122bb1766db"
+  },
+  {
+   "episode": 336,
+   "path": "data/chunk-000/episode_000336.parquet",
+   "bytes": 6588414,
+   "sha256": "05b178bfdbe4ce8bdff89df1cf9527910af53e97b2cb698baa0297b31ca8c0ae"
+  },
+  {
+   "episode": 337,
+   "path": "data/chunk-000/episode_000337.parquet",
+   "bytes": 4832076,
+   "sha256": "eab0225834ab3b820583f265d7a713ec11b6d9de9cddfc4c0b0b2d9e9c62565d"
+  },
+  {
+   "episode": 338,
+   "path": "data/chunk-000/episode_000338.parquet",
+   "bytes": 6748962,
+   "sha256": "45c89b110a3b6223b91c7c4ea836ac9b587ff581f153bb62229b92207713c8aa"
+  },
+  {
+   "episode": 339,
+   "path": "data/chunk-000/episode_000339.parquet",
+   "bytes": 8491228,
+   "sha256": "030828b722dad3d2bf2a789ecb16882e9586e952547ab24ee9f942b6d84c9135"
+  },
+  {
+   "episode": 340,
+   "path": "data/chunk-000/episode_000340.parquet",
+   "bytes": 5812368,
+   "sha256": "e90a53adfe16ba91ece3bd8a49ee67d9cb95c2dc782e2b960bf0338b30c24d51"
+  },
+  {
+   "episode": 341,
+   "path": "data/chunk-000/episode_000341.parquet",
+   "bytes": 5756138,
+   "sha256": "ec0241d600d69ed6d37ccba69b9983aa0737e5d0b044cba18a83de18c8a0f357"
+  },
+  {
+   "episode": 342,
+   "path": "data/chunk-000/episode_000342.parquet",
+   "bytes": 5297114,
+   "sha256": "49b3094be9d87703c1e711261696738a60690f357eb97da256e597dddac66428"
+  },
+  {
+   "episode": 343,
+   "path": "data/chunk-000/episode_000343.parquet",
+   "bytes": 6392988,
+   "sha256": "cabe232f59d707c131f4129843b6e3290d560cbce45b8f16b4c0fd9631c2bf64"
+  },
+  {
+   "episode": 344,
+   "path": "data/chunk-000/episode_000344.parquet",
+   "bytes": 4157144,
+   "sha256": "0483c6a8260b3faf179187e07e0928db5173cd0adb9ae45ce95e97c2df2eb7d9"
+  },
+  {
+   "episode": 345,
+   "path": "data/chunk-000/episode_000345.parquet",
+   "bytes": 6001548,
+   "sha256": "c4e353b4f2b313c6612a4e14947d91fcc5ad63430eb9d7cb6ede9fdd1d81c8ac"
+  },
+  {
+   "episode": 346,
+   "path": "data/chunk-000/episode_000346.parquet",
+   "bytes": 5470822,
+   "sha256": "d4156d02292b68c1c1f4011257228aabab543e106e3d0332f1698e1ec1592e00"
+  },
+  {
+   "episode": 347,
+   "path": "data/chunk-000/episode_000347.parquet",
+   "bytes": 5563666,
+   "sha256": "809e08765edf3cb9e9a326e4e07a5e170bd069b6dfad1d752e8ae6b280d24611"
+  },
+  {
+   "episode": 348,
+   "path": "data/chunk-000/episode_000348.parquet",
+   "bytes": 5580522,
+   "sha256": "dd37340a0d47d740ede294248ecac2fa6c274fbc60610489d4517c8511391eca"
+  },
+  {
+   "episode": 349,
+   "path": "data/chunk-000/episode_000349.parquet",
+   "bytes": 4073842,
+   "sha256": "ca14881fbb175f44fa44d41d11f658635c850c6fadb1491a2829294f274e2f1e"
+  },
+  {
+   "episode": 350,
+   "path": "data/chunk-000/episode_000350.parquet",
+   "bytes": 3284198,
+   "sha256": "6099caf1174e26ff6691ae2fe3b5543559c8dd610ffe7439686b3bb328591749"
+  },
+  {
+   "episode": 351,
+   "path": "data/chunk-000/episode_000351.parquet",
+   "bytes": 4150822,
+   "sha256": "0e7b5a3c923f8c9d68809dc06203e2d2caa857a5f46dcd7963501ed8d49d6c7d"
+  },
+  {
+   "episode": 352,
+   "path": "data/chunk-000/episode_000352.parquet",
+   "bytes": 5017410,
+   "sha256": "c48075c446ab1e58c1ca8443be029548c34f6bc2db5796ddd10f9e321cff901e"
+  },
+  {
+   "episode": 353,
+   "path": "data/chunk-000/episode_000353.parquet",
+   "bytes": 5510140,
+   "sha256": "cde17bfad4d7e34d1f919c1b8b9908bfd564b597368ca23ca28271778f7ce93f"
+  },
+  {
+   "episode": 354,
+   "path": "data/chunk-000/episode_000354.parquet",
+   "bytes": 4073796,
+   "sha256": "a26a2a7f17aec70aad690ae1c5de5f830c00d348cb2d6432cd5d79d1dab43541"
+  },
+  {
+   "episode": 355,
+   "path": "data/chunk-000/episode_000355.parquet",
+   "bytes": 4976922,
+   "sha256": "dc7813a02bf4decfafafd0df420763e1c0d65bf07716444d5b5e67eaa74600af"
+  },
+  {
+   "episode": 356,
+   "path": "data/chunk-000/episode_000356.parquet",
+   "bytes": 4724016,
+   "sha256": "3155eff08e9ec62d90e4e68e17cdb0d959e05e4e040aaae5101b436acd0243fa"
+  },
+  {
+   "episode": 357,
+   "path": "data/chunk-000/episode_000357.parquet",
+   "bytes": 5084316,
+   "sha256": "f00c5c089981e4ca3346f7f0b3138616996fea666a7d6da5829adcd4b22b9326"
+  },
+  {
+   "episode": 358,
+   "path": "data/chunk-000/episode_000358.parquet",
+   "bytes": 4584106,
+   "sha256": "daad465b3b5348bcce5d84f4077218fce2962b1019d202fe99f5844530e4a26a"
+  },
+  {
+   "episode": 359,
+   "path": "data/chunk-000/episode_000359.parquet",
+   "bytes": 4142970,
+   "sha256": "81b25aa9274f11822270b660eaf906710b6f6322e620acbd7424cfca5c156e68"
+  },
+  {
+   "episode": 360,
+   "path": "data/chunk-000/episode_000360.parquet",
+   "bytes": 7534372,
+   "sha256": "d5877a30b286dab18a628e996f7116e529c9bfff09fa6041906222ba42e8b304"
+  },
+  {
+   "episode": 361,
+   "path": "data/chunk-000/episode_000361.parquet",
+   "bytes": 7857894,
+   "sha256": "4e92bdaa3bde4fb2a58e18d3ba1c4800359ade8854c4ff64f78d6ebd75953560"
+  },
+  {
+   "episode": 362,
+   "path": "data/chunk-000/episode_000362.parquet",
+   "bytes": 7929822,
+   "sha256": "dc7fff110a4546601c97459d1ab3485416e0d41d4e8b511585d288ef6990820d"
+  },
+  {
+   "episode": 363,
+   "path": "data/chunk-000/episode_000363.parquet",
+   "bytes": 7466494,
+   "sha256": "3711cd9909cb7d4ad2f5414a52a4a40cd77f1ba6a1ae76c6bb24c8c65504146c"
+  },
+  {
+   "episode": 364,
+   "path": "data/chunk-000/episode_000364.parquet",
+   "bytes": 9022472,
+   "sha256": "a306ddc0b42a4c387566118f8b107561551d2f56da4affc0c23d21e0a42e03e3"
+  },
+  {
+   "episode": 365,
+   "path": "data/chunk-000/episode_000365.parquet",
+   "bytes": 8115628,
+   "sha256": "c8e1f36e57021377a13071e89219be762322453c6040b97a4f73240e3c0d1425"
+  },
+  {
+   "episode": 366,
+   "path": "data/chunk-000/episode_000366.parquet",
+   "bytes": 8307392,
+   "sha256": "82e079611c7686641c80d2fd1a96406b0432c2e08685e1ec8ef62128320500e1"
+  },
+  {
+   "episode": 367,
+   "path": "data/chunk-000/episode_000367.parquet",
+   "bytes": 6499416,
+   "sha256": "2bf43bdd3639d75bd43d4aef5e4665894ea207200a435331537ae4f93d52daa7"
+  },
+  {
+   "episode": 368,
+   "path": "data/chunk-000/episode_000368.parquet",
+   "bytes": 8418882,
+   "sha256": "4a959c83a4bb2cc33ae41d110dfe2e4a31ea301d8a49f9ba6206e68e207af6ff"
+  },
+  {
+   "episode": 369,
+   "path": "data/chunk-000/episode_000369.parquet",
+   "bytes": 9524852,
+   "sha256": "32fc68d4bd605a5f51fa83dbf9ccd24e9f4686ed670e89f700b369b5cd063cb6"
+  },
+  {
+   "episode": 370,
+   "path": "data/chunk-000/episode_000370.parquet",
+   "bytes": 5963630,
+   "sha256": "47e44f911e4b3809113051c7e6cd2084787dd04155c1d5e8257848fba48049b7"
+  },
+  {
+   "episode": 371,
+   "path": "data/chunk-000/episode_000371.parquet",
+   "bytes": 7271800,
+   "sha256": "d22b85adfa42932b8db1bbc5d02c0fd94b0c120602357e7bcad991592d40ab4a"
+  },
+  {
+   "episode": 372,
+   "path": "data/chunk-000/episode_000372.parquet",
+   "bytes": 8232618,
+   "sha256": "0729ff6ab06402636faf031c92e58f71b64e18de4be238f62152dc8fafe5b9f5"
+  },
+  {
+   "episode": 373,
+   "path": "data/chunk-000/episode_000373.parquet",
+   "bytes": 7629800,
+   "sha256": "6df8bd08d5b4fbce23615c173a76b74ab971fe96d5228e6f3ece791e00f3983d"
+  },
+  {
+   "episode": 374,
+   "path": "data/chunk-000/episode_000374.parquet",
+   "bytes": 9060978,
+   "sha256": "23c9f1f75d26c33ba652d13a61268296726d02f00a5856810ee085197904471b"
+  },
+  {
+   "episode": 375,
+   "path": "data/chunk-000/episode_000375.parquet",
+   "bytes": 7628716,
+   "sha256": "f2e34a740bdeb5412eda6731aa7f1b4326ffc904b36f5ba4abab5fb4145c0afb"
+  },
+  {
+   "episode": 376,
+   "path": "data/chunk-000/episode_000376.parquet",
+   "bytes": 7289778,
+   "sha256": "14fa4ad5d0185ddc475b13d1a99269344aec31629e60ee286d81f210e8963b40"
+  },
+  {
+   "episode": 377,
+   "path": "data/chunk-000/episode_000377.parquet",
+   "bytes": 7450778,
+   "sha256": "3071e48998f25fc2a95dc6a7c5dc54146112a30d9e22d6f1090d0d2371145c5e"
+  },
+  {
+   "episode": 378,
+   "path": "data/chunk-000/episode_000378.parquet",
+   "bytes": 7646982,
+   "sha256": "8c78ef2ada356b7b63b10a4819c8498efd5f85b4e7d48a3eea1a7f3f00008166"
+  },
+  {
+   "episode": 379,
+   "path": "data/chunk-000/episode_000379.parquet",
+   "bytes": 9012670,
+   "sha256": "7cf188fa84b504728e7b47ffb09917f5fb3ec9dd38ea36129f51320c1ae06c35"
+  }
+ ]
+}
